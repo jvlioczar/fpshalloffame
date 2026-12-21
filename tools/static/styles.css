@@ -399,7 +399,8 @@ details.evs[open] summary::before { content: "▼ "; }
 /* the logo keeps its own gold whatever the palette */
 .logo, .footer .logo { --gold: #E8EE3C; }
 /* on lavender paper lime text would vanish: the words take a deeper green, the star stays lime with an indigo edge */
-:root[data-theme="light"] .logo { --gold: #5F8A00; }
+:root[data-theme="light"] .logo { --gold: #DDE43C; }
+:root[data-theme="light"] .logo .wordmark b { color: #1E1C55; background: #DDE43C; padding: 2px 4px; }
 :root[data-theme="light"] .logo-mark path[fill] { fill: #DDE43C; stroke: #1E1C55; stroke-width: .9; stroke-linejoin: round; }
 .kicker::before { content: "→\00a0\00a0"; }
 .hero .kicker { letter-spacing: .2em; }

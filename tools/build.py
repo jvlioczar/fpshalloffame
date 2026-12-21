@@ -27,7 +27,7 @@ STATIC = TOOLS / "static"
 NAME = "FPS Hall of Fame"            # the site name lives only here
 SITE = "https://fpshalloffame.biblioverse.org"
 UPDATED = datetime.date(2026, 12, 21)
-VERSION = "2026-12-21-r15"            # cache-busting ?v=
+VERSION = "2026-12-21-r16"            # cache-busting ?v=
 CF_TOKEN = ""                        # Cloudflare Web Analytics; empty = no beacon
 LINKEDIN = "https://www.linkedin.com/company/biblioverse.org"
 BAR_KEY = "fpshalloffame"
