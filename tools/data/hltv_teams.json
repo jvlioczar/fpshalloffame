@@ -1,0 +1,1466 @@
+{
+ "monthly_first": [
+  {
+   "year": 2011,
+   "month": 8,
+   "team_key": "sk"
+  },
+  {
+   "year": 2011,
+   "month": 9,
+   "team_key": "sk"
+  },
+  {
+   "year": 2011,
+   "month": 10,
+   "team_key": "sk"
+  },
+  {
+   "year": 2011,
+   "month": 11,
+   "team_key": "sk"
+  },
+  {
+   "year": 2011,
+   "month": 12,
+   "team_key": "sk"
+  },
+  {
+   "year": 2012,
+   "month": 11,
+   "team_key": "nip"
+  },
+  {
+   "year": 2012,
+   "month": 12,
+   "team_key": "nip"
+  },
+  {
+   "year": 2013,
+   "month": 1,
+   "team_key": "nip"
+  },
+  {
+   "year": 2013,
+   "month": 2,
+   "team_key": "nip"
+  },
+  {
+   "year": 2013,
+   "month": 3,
+   "team_key": "nip"
+  },
+  {
+   "year": 2015,
+   "month": 8,
+   "team_key": "fnc"
+  },
+  {
+   "year": 2015,
+   "month": 9,
+   "team_key": "fnc"
+  },
+  {
+   "year": 2015,
+   "month": 10,
+   "team_key": "nv"
+  },
+  {
+   "year": 2015,
+   "month": 11,
+   "team_key": "nv"
+  },
+  {
+   "year": 2015,
+   "month": 12,
+   "team_key": "fnc"
+  },
+  {
+   "year": 2016,
+   "month": 1,
+   "team_key": "fnc"
+  },
+  {
+   "year": 2016,
+   "month": 2,
+   "team_key": "fnc"
+  },
+  {
+   "year": 2016,
+   "month": 3,
+   "team_key": "fnc"
+  },
+  {
+   "year": 2016,
+   "month": 4,
+   "team_key": "navi"
+  },
+  {
+   "year": 2016,
+   "month": 5,
+   "team_key": "lg"
+  },
+  {
+   "year": 2016,
+   "month": 6,
+   "team_key": "sk"
+  },
+  {
+   "year": 2016,
+   "month": 7,
+   "team_key": "sk"
+  },
+  {
+   "year": 2016,
+   "month": 8,
+   "team_key": "sk"
+  },
+  {
+   "year": 2016,
+   "month": 9,
+   "team_key": "sk"
+  },
+  {
+   "year": 2016,
+   "month": 10,
+   "team_key": "sk"
+  },
+  {
+   "year": 2016,
+   "month": 11,
+   "team_key": "nip"
+  },
+  {
+   "year": 2016,
+   "month": 12,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2017,
+   "month": 1,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2017,
+   "month": 2,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2017,
+   "month": 3,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2017,
+   "month": 4,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2017,
+   "month": 5,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2017,
+   "month": 6,
+   "team_key": "sk"
+  },
+  {
+   "year": 2017,
+   "month": 7,
+   "team_key": "sk"
+  },
+  {
+   "year": 2017,
+   "month": 8,
+   "team_key": "sk"
+  },
+  {
+   "year": 2017,
+   "month": 9,
+   "team_key": "sk"
+  },
+  {
+   "year": 2017,
+   "month": 10,
+   "team_key": "faze"
+  },
+  {
+   "year": 2017,
+   "month": 11,
+   "team_key": "sk"
+  },
+  {
+   "year": 2017,
+   "month": 12,
+   "team_key": "sk"
+  },
+  {
+   "year": 2018,
+   "month": 1,
+   "team_key": "faze"
+  },
+  {
+   "year": 2018,
+   "month": 2,
+   "team_key": "faze"
+  },
+  {
+   "year": 2018,
+   "month": 3,
+   "team_key": "faze"
+  },
+  {
+   "year": 2018,
+   "month": 4,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2018,
+   "month": 5,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2018,
+   "month": 6,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2018,
+   "month": 7,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2018,
+   "month": 8,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2018,
+   "month": 9,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2018,
+   "month": 10,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2018,
+   "month": 11,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2018,
+   "month": 12,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2019,
+   "month": 1,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2019,
+   "month": 2,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2019,
+   "month": 3,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2019,
+   "month": 4,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2019,
+   "month": 5,
+   "team_key": "tl"
+  },
+  {
+   "year": 2019,
+   "month": 6,
+   "team_key": "tl"
+  },
+  {
+   "year": 2019,
+   "month": 7,
+   "team_key": "tl"
+  },
+  {
+   "year": 2019,
+   "month": 8,
+   "team_key": "tl"
+  },
+  {
+   "year": 2019,
+   "month": 9,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2019,
+   "month": 10,
+   "team_key": "eg"
+  },
+  {
+   "year": 2019,
+   "month": 11,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2019,
+   "month": 12,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2020,
+   "month": 1,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2020,
+   "month": 2,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2020,
+   "month": 3,
+   "team_key": "navi"
+  },
+  {
+   "year": 2020,
+   "month": 4,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2020,
+   "month": 5,
+   "team_key": "navi"
+  },
+  {
+   "year": 2020,
+   "month": 6,
+   "team_key": "big"
+  },
+  {
+   "year": 2020,
+   "month": 7,
+   "team_key": "big"
+  },
+  {
+   "year": 2020,
+   "month": 8,
+   "team_key": "vit"
+  },
+  {
+   "year": 2020,
+   "month": 9,
+   "team_key": "heroic"
+  },
+  {
+   "year": 2020,
+   "month": 10,
+   "team_key": "heroic"
+  },
+  {
+   "year": 2020,
+   "month": 11,
+   "team_key": "vit"
+  },
+  {
+   "year": 2020,
+   "month": 12,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2021,
+   "month": 1,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2021,
+   "month": 2,
+   "team_key": "astralis"
+  },
+  {
+   "year": 2021,
+   "month": 3,
+   "team_key": "navi"
+  },
+  {
+   "year": 2021,
+   "month": 4,
+   "team_key": "gambit"
+  },
+  {
+   "year": 2021,
+   "month": 5,
+   "team_key": "gambit"
+  },
+  {
+   "year": 2021,
+   "month": 6,
+   "team_key": "gambit"
+  },
+  {
+   "year": 2021,
+   "month": 7,
+   "team_key": "navi"
+  },
+  {
+   "year": 2021,
+   "month": 8,
+   "team_key": "navi"
+  },
+  {
+   "year": 2021,
+   "month": 9,
+   "team_key": "navi"
+  },
+  {
+   "year": 2021,
+   "month": 10,
+   "team_key": "navi"
+  },
+  {
+   "year": 2021,
+   "month": 11,
+   "team_key": "navi"
+  },
+  {
+   "year": 2021,
+   "month": 12,
+   "team_key": "navi"
+  },
+  {
+   "year": 2022,
+   "month": 1,
+   "team_key": "navi"
+  },
+  {
+   "year": 2022,
+   "month": 2,
+   "team_key": "navi"
+  },
+  {
+   "year": 2022,
+   "month": 3,
+   "team_key": "navi"
+  },
+  {
+   "year": 2022,
+   "month": 4,
+   "team_key": "faze"
+  },
+  {
+   "year": 2022,
+   "month": 5,
+   "team_key": "faze"
+  },
+  {
+   "year": 2022,
+   "month": 6,
+   "team_key": "faze"
+  },
+  {
+   "year": 2022,
+   "month": 7,
+   "team_key": "faze"
+  },
+  {
+   "year": 2022,
+   "month": 8,
+   "team_key": "faze"
+  },
+  {
+   "year": 2022,
+   "month": 9,
+   "team_key": "faze"
+  },
+  {
+   "year": 2022,
+   "month": 12,
+   "team_key": "heroic"
+  },
+  {
+   "year": 2023,
+   "month": 1,
+   "team_key": "g2"
+  },
+  {
+   "year": 2023,
+   "month": 2,
+   "team_key": "g2"
+  },
+  {
+   "year": 2023,
+   "month": 3,
+   "team_key": "g2"
+  },
+  {
+   "year": 2023,
+   "month": 6,
+   "team_key": "heroic"
+  },
+  {
+   "year": 2023,
+   "month": 7,
+   "team_key": "heroic"
+  },
+  {
+   "year": 2023,
+   "month": 8,
+   "team_key": "vit"
+  },
+  {
+   "year": 2023,
+   "month": 9,
+   "team_key": "vit"
+  },
+  {
+   "year": 2023,
+   "month": 10,
+   "team_key": "faze"
+  },
+  {
+   "year": 2023,
+   "month": 11,
+   "team_key": "faze"
+  },
+  {
+   "year": 2024,
+   "month": 2,
+   "team_key": "faze"
+  },
+  {
+   "year": 2024,
+   "month": 3,
+   "team_key": "faze"
+  },
+  {
+   "year": 2024,
+   "month": 4,
+   "team_key": "faze"
+  },
+  {
+   "year": 2024,
+   "month": 5,
+   "team_key": "mouz"
+  },
+  {
+   "year": 2024,
+   "month": 7,
+   "team_key": "navi"
+  },
+  {
+   "year": 2024,
+   "month": 8,
+   "team_key": "navi"
+  },
+  {
+   "year": 2024,
+   "month": 9,
+   "team_key": "navi"
+  },
+  {
+   "year": 2024,
+   "month": 10,
+   "team_key": "navi"
+  },
+  {
+   "year": 2024,
+   "month": 11,
+   "team_key": "navi"
+  },
+  {
+   "year": 2025,
+   "month": 1,
+   "team_key": "spirit"
+  },
+  {
+   "year": 2025,
+   "month": 2,
+   "team_key": "spirit"
+  },
+  {
+   "year": 2025,
+   "month": 3,
+   "team_key": "vit"
+  },
+  {
+   "year": 2025,
+   "month": 4,
+   "team_key": "vitality"
+  }
+ ],
+ "year_end": {
+  "2011": {
+   "month": 12,
+   "url": "https://www.hltv.org/news/8460/team-ranking-december-2011",
+   "top": [
+    {
+     "pos": 1,
+     "team_key": "sk",
+     "points": null,
+     "team": "SK Gaming"
+    },
+    {
+     "pos": 2,
+     "team_key": "esc",
+     "points": null,
+     "team": "ESC Gaming"
+    },
+    {
+     "pos": 3,
+     "team_key": "navi",
+     "points": null,
+     "team": "Natus Vincere"
+    },
+    {
+     "pos": 4,
+     "team_key": "fnatic",
+     "points": null,
+     "team": "Fnatic"
+    },
+    {
+     "pos": 5,
+     "team_key": "m5",
+     "points": null,
+     "team": "Moscow Five"
+    },
+    {
+     "pos": 6,
+     "team_key": "mouz",
+     "points": null,
+     "team": "MOUZ"
+    },
+    {
+     "pos": 7,
+     "team_key": "winfakt",
+     "points": null,
+     "team": "Team WinFakt"
+    },
+    {
+     "pos": 8,
+     "team_key": "lions",
+     "points": null,
+     "team": "Oslo Lions"
+    },
+    {
+     "pos": 9,
+     "team_key": "dts",
+     "points": null,
+     "team": "DTS Gaming"
+    },
+    {
+     "pos": 10,
+     "team_key": "anexis",
+     "points": null,
+     "team": "Anexis eSports"
+    }
+   ],
+   "source": "liquipedia"
+  },
+  "2012": {
+   "month": 12,
+   "url": "https://www.hltv.org/news/9668/csgo-team-ranking-december-2012",
+   "top": [
+    {
+     "pos": 1,
+     "team_key": "nip",
+     "points": null,
+     "team": "Ninjas in Pyjamas"
+    },
+    {
+     "pos": 2,
+     "team_key": "vg",
+     "points": null,
+     "team": "VeryGames"
+    },
+    {
+     "pos": 3,
+     "team_key": "esc",
+     "points": null,
+     "team": "ESC Gaming"
+    },
+    {
+     "pos": 4,
+     "team_key": "lemondogs",
+     "points": null,
+     "team": "Lemondogs"
+    },
+    {
+     "pos": 5,
+     "team_key": "curse eu",
+     "points": null,
+     "team": "Team Curse.EU"
+    },
+    {
+     "pos": 6,
+     "team_key": "4nothing",
+     "points": null,
+     "team": "TEAM4NOT"
+    },
+    {
+     "pos": 7,
+     "team_key": "vp",
+     "points": null,
+     "team": "Virtus.pro"
+    },
+    {
+     "pos": 8,
+     "team_key": "anexis",
+     "points": null,
+     "team": "Anexis eSports"
+    },
+    {
+     "pos": 9,
+     "team_key": "myDGB.net",
+     "points": null,
+     "team": "myDGB.net"
+    },
+    {
+     "pos": 10,
+     "team_key": "ex-mousesports",
+     "points": null,
+     "team": "ex-mousesports"
+    }
+   ],
+   "source": "liquipedia"
+  },
+  "2015": {
+   "month": 12,
+   "url": "https://www.hltv.org/n/16719",
+   "top": [
+    {
+     "pos": 1,
+     "team_key": "fnc",
+     "points": 1000,
+     "team": "Fnatic"
+    },
+    {
+     "pos": 2,
+     "team_key": "nv",
+     "points": 757,
+     "team": "ENVY"
+    },
+    {
+     "pos": 3,
+     "team_key": "navi",
+     "points": 731,
+     "team": "Natus Vincere"
+    },
+    {
+     "pos": 4,
+     "team_key": "tqm",
+     "points": 684,
+     "team": "? (Danish team)"
+    },
+    {
+     "pos": 5,
+     "team_key": "vp",
+     "points": 571,
+     "team": "Virtus.pro"
+    },
+    {
+     "pos": 6,
+     "team_key": "nip",
+     "points": 352,
+     "team": "Ninjas in Pyjamas"
+    },
+    {
+     "pos": 7,
+     "team_key": "lg",
+     "points": 320,
+     "team": "Luminosity Gaming"
+    },
+    {
+     "pos": 8,
+     "team_key": "g2",
+     "points": 260,
+     "team": "G2 Esports"
+    },
+    {
+     "pos": 9,
+     "team_key": "c9",
+     "points": 214,
+     "team": "Cloud9"
+    },
+    {
+     "pos": 10,
+     "team_key": "tl",
+     "points": 199,
+     "team": "Team Liquid"
+    }
+   ],
+   "source": "liquipedia"
+  },
+  "2016": {
+   "month": 12,
+   "url": "https://www.hltv.org/n/19406",
+   "top": [
+    {
+     "pos": 1,
+     "team_key": "astralis",
+     "points": 857,
+     "team": "Astralis"
+    },
+    {
+     "pos": 2,
+     "team_key": "sk",
+     "points": 840,
+     "team": "SK Gaming"
+    },
+    {
+     "pos": 3,
+     "team_key": "optic",
+     "points": 803,
+     "team": "OpTic Gaming"
+    },
+    {
+     "pos": 4,
+     "team_key": "nip",
+     "points": 633,
+     "team": "Ninjas in Pyjamas"
+    },
+    {
+     "pos": 5,
+     "team_key": "vp",
+     "points": 609,
+     "team": "Virtus.pro"
+    },
+    {
+     "pos": 6,
+     "team_key": "dig",
+     "points": 561,
+     "team": "Dignitas"
+    },
+    {
+     "pos": 7,
+     "team_key": "faze",
+     "points": 529,
+     "team": "FaZe Clan"
+    },
+    {
+     "pos": 8,
+     "team_key": "navi",
+     "points": 482,
+     "team": "Natus Vincere"
+    },
+    {
+     "pos": 9,
+     "team_key": "c9",
+     "points": 412,
+     "team": "Cloud9"
+    },
+    {
+     "pos": 10,
+     "team_key": "g2",
+     "points": 380,
+     "team": "G2 Esports"
+    }
+   ],
+   "source": "liquipedia"
+  },
+  "2017": {
+   "month": 12,
+   "url": "https://www.hltv.org/n/22349",
+   "top": [
+    {
+     "pos": 1,
+     "team_key": "sk",
+     "points": 994,
+     "team": "SK Gaming"
+    },
+    {
+     "pos": 2,
+     "team_key": "faze",
+     "points": 944,
+     "team": "FaZe Clan"
+    },
+    {
+     "pos": 3,
+     "team_key": "astralis",
+     "points": 580,
+     "team": "Astralis"
+    },
+    {
+     "pos": 4,
+     "team_key": "nip",
+     "points": 481,
+     "team": "Ninjas in Pyjamas"
+    },
+    {
+     "pos": 5,
+     "team_key": "c9",
+     "points": 395,
+     "team": "Cloud9"
+    },
+    {
+     "pos": 6,
+     "team_key": "fnc",
+     "points": 372,
+     "team": "Fnatic"
+    },
+    {
+     "pos": 7,
+     "team_key": "g2",
+     "points": 354,
+     "team": "G2 Esports"
+    },
+    {
+     "pos": 8,
+     "team_key": "mouz",
+     "points": 328,
+     "team": "MOUZ"
+    },
+    {
+     "pos": 9,
+     "team_key": "north",
+     "points": 306,
+     "team": "North"
+    },
+    {
+     "pos": 10,
+     "team_key": "vp",
+     "points": 252,
+     "team": "Virtus.pro"
+    }
+   ],
+   "source": "liquipedia"
+  },
+  "2018": {
+   "month": 12,
+   "url": "https://www.hltv.org/n/25778",
+   "top": [
+    {
+     "pos": 1,
+     "team_key": "astralis",
+     "points": 1000,
+     "team": "Astralis"
+    },
+    {
+     "pos": 2,
+     "team_key": "navi",
+     "points": 447,
+     "team": "Natus Vincere"
+    },
+    {
+     "pos": 3,
+     "team_key": "tl",
+     "points": 385,
+     "team": "Team Liquid"
+    },
+    {
+     "pos": 4,
+     "team_key": "mibr",
+     "points": 304,
+     "team": "MIBR"
+    },
+    {
+     "pos": 5,
+     "team_key": "mouz",
+     "points": 281,
+     "team": "MOUZ"
+    },
+    {
+     "pos": 6,
+     "team_key": "nip",
+     "points": 240,
+     "team": "Ninjas in Pyjamas"
+    },
+    {
+     "pos": 7,
+     "team_key": "faze",
+     "points": 224,
+     "team": "FaZe Clan"
+    },
+    {
+     "pos": 8,
+     "team_key": "nrg",
+     "points": 219,
+     "team": "NRG"
+    },
+    {
+     "pos": 9,
+     "team_key": "fnc",
+     "points": 172,
+     "team": "Fnatic"
+    },
+    {
+     "pos": 10,
+     "team_key": "north",
+     "points": 145,
+     "team": "North"
+    }
+   ],
+   "source": "liquipedia"
+  },
+  "2019": {
+   "month": 12,
+   "url": "https://www.hltv.org/n/28780",
+   "top": [
+    {
+     "pos": 1,
+     "team_key": "astralis",
+     "points": 985,
+     "team": "Astralis"
+    },
+    {
+     "pos": 2,
+     "team_key": "mouz",
+     "points": 732,
+     "team": "MOUZ"
+    },
+    {
+     "pos": 3,
+     "team_key": "tl",
+     "points": 614,
+     "team": "Team Liquid"
+    },
+    {
+     "pos": 4,
+     "team_key": "fnc",
+     "points": 554,
+     "team": "Fnatic"
+    },
+    {
+     "pos": 5,
+     "team_key": "eg",
+     "points": 525,
+     "team": "Evil Geniuses"
+    },
+    {
+     "pos": 6,
+     "team_key": "vit",
+     "points": 421,
+     "team": "Team Vitality"
+    },
+    {
+     "pos": 7,
+     "team_key": "100t",
+     "points": 326,
+     "team": "100 Thieves"
+    },
+    {
+     "pos": 8,
+     "team_key": "faze",
+     "points": 303,
+     "team": "FaZe Clan"
+    },
+    {
+     "pos": 9,
+     "team_key": "navi",
+     "points": 289,
+     "team": "Natus Vincere"
+    },
+    {
+     "pos": 10,
+     "team_key": "nip",
+     "points": 267,
+     "team": "Ninjas in Pyjamas"
+    }
+   ],
+   "source": "liquipedia"
+  },
+  "2020": {
+   "month": 12,
+   "url": "https://www.hltv.org/news/30907/team-ranking-december-2020",
+   "top": [
+    {
+     "pos": 1,
+     "team_key": "astralis",
+     "points": 1000,
+     "team": "Astralis"
+    },
+    {
+     "pos": 2,
+     "team_key": "vit",
+     "points": 900,
+     "team": "Team Vitality"
+    },
+    {
+     "pos": 3,
+     "team_key": "navi",
+     "points": 604,
+     "team": "Natus Vincere"
+    },
+    {
+     "pos": 4,
+     "team_key": "big",
+     "points": 580,
+     "team": "BIG"
+    },
+    {
+     "pos": 5,
+     "team_key": "heroic",
+     "points": 447,
+     "team": "HEROIC"
+    },
+    {
+     "pos": 6,
+     "team_key": "furia",
+     "points": 425,
+     "team": "FURIA"
+    },
+    {
+     "pos": 7,
+     "team_key": "og",
+     "points": 372,
+     "team": "OG"
+    },
+    {
+     "pos": 8,
+     "team_key": "g2",
+     "points": 316,
+     "team": "G2 Esports"
+    },
+    {
+     "pos": 9,
+     "team_key": "tl",
+     "points": 313,
+     "team": "Team Liquid"
+    },
+    {
+     "pos": 10,
+     "team_key": "mouz",
+     "points": 309,
+     "team": "MOUZ"
+    }
+   ],
+   "source": "liquipedia"
+  },
+  "2021": {
+   "month": 12,
+   "url": "https://www.hltv.org/news/33048/navi-and-gambit-top-december-team-ranking-godsent-on-the-up",
+   "top": [
+    {
+     "pos": 1,
+     "team_key": "navi",
+     "points": 1000,
+     "team": "Natus Vincere"
+    },
+    {
+     "pos": 2,
+     "team_key": "gambit",
+     "points": 497,
+     "team": "Gambit Esports"
+    },
+    {
+     "pos": 3,
+     "team_key": "vit",
+     "points": 456,
+     "team": "Team Vitality"
+    },
+    {
+     "pos": 4,
+     "team_key": "g2",
+     "points": 402,
+     "team": "G2 Esports"
+    },
+    {
+     "pos": 5,
+     "team_key": "heroic",
+     "points": 267,
+     "team": "HEROIC"
+    },
+    {
+     "pos": 6,
+     "team_key": "nip",
+     "points": 265,
+     "team": "Ninjas in Pyjamas"
+    },
+    {
+     "pos": 7,
+     "team_key": "vp",
+     "points": 245,
+     "team": "Virtus.pro"
+    },
+    {
+     "pos": 8,
+     "team_key": "astralis",
+     "points": 185,
+     "team": "Astralis"
+    },
+    {
+     "pos": 9,
+     "team_key": "entropiq",
+     "points": 145,
+     "team": "Entropiq"
+    },
+    {
+     "pos": 10,
+     "team_key": "furia",
+     "points": 142,
+     "team": "FURIA"
+    }
+   ],
+   "source": "liquipedia"
+  },
+  "2022": {
+   "month": 12,
+   "url": "https://www.hltv.org/news/35318/team-ranking-december-2022",
+   "top": [
+    {
+     "pos": 1,
+     "team_key": "heroic",
+     "points": 975,
+     "team": "HEROIC"
+    },
+    {
+     "pos": 2,
+     "team_key": "outsiders",
+     "points": 862,
+     "team": "Outsiders"
+    },
+    {
+     "pos": 3,
+     "team_key": "g2",
+     "points": 829,
+     "team": "G2 Esports"
+    },
+    {
+     "pos": 4,
+     "team_key": "tl",
+     "points": 792,
+     "team": "Team Liquid"
+    },
+    {
+     "pos": 5,
+     "team_key": "faze",
+     "points": 791,
+     "team": "FaZe Clan"
+    },
+    {
+     "pos": 6,
+     "team_key": "furia",
+     "points": 555,
+     "team": "FURIA"
+    },
+    {
+     "pos": 7,
+     "team_key": "mouz",
+     "points": 551,
+     "team": "MOUZ"
+    },
+    {
+     "pos": 8,
+     "team_key": "c9",
+     "points": 497,
+     "team": "Cloud9"
+    },
+    {
+     "pos": 9,
+     "team_key": "navi",
+     "points": 490,
+     "team": "Natus Vincere"
+    },
+    {
+     "pos": 10,
+     "team_key": "fnc",
+     "points": 415,
+     "team": "Fnatic"
+    }
+   ],
+   "source": "liquipedia"
+  },
+  "2023": {
+   "month": 12,
+   "date": "2023-12-25",
+   "url": "https://cybersport.metaratings.ru/news/navi-vp-i-cloud9-ostalis-v-top-10-v-poslednem-reitinge-hltv-2023-goda-318893/",
+   "top": [
+    {
+     "pos": 1,
+     "team": "Team Vitality"
+    },
+    {
+     "pos": 2,
+     "team": "FaZe Clan"
+    },
+    {
+     "pos": 3,
+     "team": "MOUZ"
+    },
+    {
+     "pos": 4,
+     "team": "Natus Vincere"
+    },
+    {
+     "pos": 5,
+     "team": "Virtus.pro"
+    },
+    {
+     "pos": 6,
+     "team": "G2 Esports"
+    },
+    {
+     "pos": 7,
+     "team": "Monte"
+    },
+    {
+     "pos": 8,
+     "team": "Complexity"
+    },
+    {
+     "pos": 9,
+     "team": "Cloud9"
+    },
+    {
+     "pos": 10,
+     "team": "Team Falcons"
+    }
+   ],
+   "source": "hltv"
+  },
+  "2024": {
+   "month": 12,
+   "date": "2024-12-30",
+   "url": "https://cyber.sports.ru/cs/1116584422-g2-zakonchila-god-na-1-j-strochke-rejtinga-hltv-faze-oboshla-vitality-.html",
+   "top": [
+    {
+     "pos": 1,
+     "team": "G2 Esports"
+    },
+    {
+     "pos": 2,
+     "team": "Team Spirit"
+    },
+    {
+     "pos": 3,
+     "team": "Natus Vincere"
+    },
+    {
+     "pos": 4,
+     "team": "FaZe Clan"
+    },
+    {
+     "pos": 5,
+     "team": "Team Vitality"
+    },
+    {
+     "pos": 6,
+     "team": "MOUZ"
+    },
+    {
+     "pos": 7,
+     "team": "The MongolZ"
+    },
+    {
+     "pos": 8,
+     "team": "Heroic"
+    },
+    {
+     "pos": 9,
+     "team": "Team Liquid"
+    },
+    {
+     "pos": 10,
+     "team": "FURIA"
+    }
+   ],
+   "source": "hltv"
+  },
+  "2025": {
+   "month": 12,
+   "date": "2025-12-29",
+   "url": "https://cybersport.metaratings.ru/news/hltv-vypustil-poslednii-reiting-komand-v-2025-godu-565748/",
+   "top": [
+    {
+     "pos": 1,
+     "team": "Team Vitality"
+    },
+    {
+     "pos": 2,
+     "team": "FURIA"
+    },
+    {
+     "pos": 3,
+     "team": "Team Falcons"
+    },
+    {
+     "pos": 4,
+     "team": "MOUZ"
+    },
+    {
+     "pos": 5,
+     "team": "FaZe Clan"
+    },
+    {
+     "pos": 6,
+     "team": "The MongolZ"
+    },
+    {
+     "pos": 7,
+     "team": "Natus Vincere"
+    },
+    {
+     "pos": 8,
+     "team": "Team Spirit"
+    }
+   ],
+   "source": "hltv"
+  },
+  "2026": {
+   "month": 12,
+   "date": "2026-12-14",
+   "latest": true,
+   "url": "https://esports.ru/counter-strike-2/news/team-falcons-opustilis-na-12-mesto-v-rejtinge-ot-hltv-14-12-2026/",
+   "top": [
+    {
+     "pos": 1,
+     "team": "FURIA",
+     "points": 1000
+    },
+    {
+     "pos": 2,
+     "team": "MOUZ",
+     "points": 576
+    },
+    {
+     "pos": 3,
+     "team": "Team Spirit",
+     "points": 523
+    },
+    {
+     "pos": 4,
+     "team": "Team Vitality",
+     "points": 496
+    },
+    {
+     "pos": 5,
+     "team": "Natus Vincere",
+     "points": 463
+    },
+    {
+     "pos": 6,
+     "team": "G2 Esports",
+     "points": 306
+    },
+    {
+     "pos": 7,
+     "team": "Aurora Gaming",
+     "points": 299
+    },
+    {
+     "pos": 8,
+     "team": "FUT Esports",
+     "points": 299
+    },
+    {
+     "pos": 9,
+     "team": "BetBoom Team",
+     "points": 285
+    },
+    {
+     "pos": 10,
+     "team": "1win",
+     "points": 280
+    }
+   ],
+   "source": "hltv"
+  }
+ }
+}

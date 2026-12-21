@@ -1,0 +1,10 @@
+{
+ "_note": "Fixes for single players. cod roles: Liquipedia gives no role for almost any Call of Duty player, so these come from the first sentence of each player's post in BreakingPoint's Top 20 Players of Black Ops 7 (2026), https://www.breakingpoint.gg/posts/1-simp-top-20-players-of-black-ops-7 and the 19 posts after it.",
+ "cod": {
+  "Simp": {"roles": ["smg"]}, "Dashy": {"roles": ["ar"]}, "Scrap": {"roles": ["ar"]}, "Mercules": {"roles": ["ar"]},
+  "Shotzzy": {"roles": ["smg"]}, "HyDra": {"roles": ["smg"]}, "JoeDeceives": {"roles": ["smg"]}, "Abuzah": {"roles": ["ar"]},
+  "Huke": {"roles": ["smg"]}, "04": {"roles": ["smg"]}, "aBeZy": {"roles": ["smg"]}, "Drazah": {"roles": ["flex"]},
+  "Kremp": {"roles": ["smg"]}, "Kips": {"roles": ["ar"]}, "Cellium": {"roles": ["ar"]}, "Nium": {"roles": ["ar"]},
+  "Ghosty": {"roles": ["ar"]}, "Estreal": {"roles": ["smg"]}, "RenKoR": {"roles": ["ar"]}, "Neptune": {"roles": ["smg"]}
+ }
+}

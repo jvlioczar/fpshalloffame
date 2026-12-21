@@ -1,0 +1,22 @@
+{
+ "_note": "Year-end HLTV world rankings that Liquipedia's HLTV/Team Ranking page does not have (it stops in April 2025 and has no December table for 2023 or 2024). hltv.org blocks automated reading, so these come from news reports of each ranking. 2023: positions 2, 3, 7, 8 and 10 worked out from the first 2024 ranking (1 Jan 2024, metaratings 320641 + dust2.in 43041: only change was Monte up to 6, G2 down to 7). 2025: positions 9 and 10 unconfirmed (Aurora and G2 in some order), so left out. 2026: the latest ranking so far (14 Dec 2026); replace it if HLTV publishes another one before the year ends.",
+ "year_end": {
+  "2023": {"month": 12, "date": "2023-12-25", "url": "https://cybersport.metaratings.ru/news/navi-vp-i-cloud9-ostalis-v-top-10-v-poslednem-reitinge-hltv-2023-goda-318893/", "top": [
+   {"pos": 1, "team": "Team Vitality"}, {"pos": 2, "team": "FaZe Clan"}, {"pos": 3, "team": "MOUZ"},
+   {"pos": 4, "team": "Natus Vincere"}, {"pos": 5, "team": "Virtus.pro"}, {"pos": 6, "team": "G2 Esports"},
+   {"pos": 7, "team": "Monte"}, {"pos": 8, "team": "Complexity"}, {"pos": 9, "team": "Cloud9"}, {"pos": 10, "team": "Team Falcons"}]},
+  "2024": {"month": 12, "date": "2024-12-30", "url": "https://cyber.sports.ru/cs/1116584422-g2-zakonchila-god-na-1-j-strochke-rejtinga-hltv-faze-oboshla-vitality-.html", "top": [
+   {"pos": 1, "team": "G2 Esports"}, {"pos": 2, "team": "Team Spirit"}, {"pos": 3, "team": "Natus Vincere"},
+   {"pos": 4, "team": "FaZe Clan"}, {"pos": 5, "team": "Team Vitality"}, {"pos": 6, "team": "MOUZ"},
+   {"pos": 7, "team": "The MongolZ"}, {"pos": 8, "team": "Heroic"}, {"pos": 9, "team": "Team Liquid"}, {"pos": 10, "team": "FURIA"}]},
+  "2025": {"month": 12, "date": "2025-12-29", "url": "https://cybersport.metaratings.ru/news/hltv-vypustil-poslednii-reiting-komand-v-2025-godu-565748/", "top": [
+   {"pos": 1, "team": "Team Vitality"}, {"pos": 2, "team": "FURIA"}, {"pos": 3, "team": "Team Falcons"},
+   {"pos": 4, "team": "MOUZ"}, {"pos": 5, "team": "FaZe Clan"}, {"pos": 6, "team": "The MongolZ"},
+   {"pos": 7, "team": "Natus Vincere"}, {"pos": 8, "team": "Team Spirit"}]},
+  "2026": {"month": 12, "date": "2026-12-14", "latest": true, "url": "https://esports.ru/counter-strike-2/news/team-falcons-opustilis-na-12-mesto-v-rejtinge-ot-hltv-14-12-2026/", "top": [
+   {"pos": 1, "team": "FURIA", "points": 1000}, {"pos": 2, "team": "MOUZ", "points": 576}, {"pos": 3, "team": "Team Spirit", "points": 523},
+   {"pos": 4, "team": "Team Vitality", "points": 496}, {"pos": 5, "team": "Natus Vincere", "points": 463}, {"pos": 6, "team": "G2 Esports", "points": 306},
+   {"pos": 7, "team": "Aurora Gaming", "points": 299}, {"pos": 8, "team": "FUT Esports", "points": 299}, {"pos": 9, "team": "BetBoom Team", "points": 285},
+   {"pos": 10, "team": "1win", "points": 280}]}
+ }
+}

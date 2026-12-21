@@ -1,0 +1,4280 @@
+{
+ "cod": {
+  "04": {
+   "country": "us",
+   "lp": "04",
+   "pos": [
+    "smg"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "abezy": {
+   "country": "us",
+   "lp": "ABeZy",
+   "pos": [
+    "smg"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "abuzah": {
+   "country": "be",
+   "lp": "Abuzah",
+   "pos": [
+    "ar"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "aches": {
+   "country": "us",
+   "lp": "ACHES",
+   "pos": [],
+   "wp_en": "https://en.wikipedia.org/wiki/Aches_(gamer)",
+   "wp_pt": ""
+  },
+  "afro": {
+   "country": "gb",
+   "lp": "Afro",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "apathy": {
+   "country": "us",
+   "lp": "Apathy",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "arcitys": {
+   "country": "us",
+   "lp": "Arcitys",
+   "pos": [],
+   "wp_en": "https://en.wikipedia.org/wiki/Arcitys",
+   "wp_pt": ""
+  },
+  "asim": {
+   "country": "ca",
+   "lp": "Asim",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "assault": {
+   "country": "us",
+   "lp": "Assault",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "attach": {
+   "country": "us",
+   "lp": "Attach",
+   "pos": [],
+   "wp_en": "https://en.wikipedia.org/wiki/Attach_(gamer)",
+   "wp_pt": ""
+  },
+  "bance": {
+   "country": "gb",
+   "lp": "Bance",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "cammy": {
+   "country": "sct",
+   "lp": "Cammy",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "cellium": {
+   "country": "us",
+   "lp": "Cellium",
+   "pos": [
+    "ar"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "clayster": {
+   "country": "us",
+   "lp": "Clayster",
+   "pos": [],
+   "wp_en": "https://en.wikipedia.org/wiki/Clayster",
+   "wp_pt": ""
+  },
+  "cleanx": {
+   "country": "dk",
+   "lp": "CleanX",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "crimsix": {
+   "country": "us",
+   "lp": "Crimsix",
+   "pos": [],
+   "wp_en": "https://en.wikipedia.org/wiki/Crimsix",
+   "wp_pt": ""
+  },
+  "crowder": {
+   "country": "us",
+   "lp": "Crowder",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "dashy": {
+   "country": "ca",
+   "lp": "Dashy",
+   "pos": [
+    "ar"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "drazah": {
+   "country": "us",
+   "lp": "Drazah",
+   "pos": [
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "envoy": {
+   "country": "us",
+   "lp": "Envoy",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "estreal": {
+   "country": "us",
+   "lp": "Estreal",
+   "pos": [
+    "smg"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "fero": {
+   "country": "us",
+   "lp": "Fero",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "formal": {
+   "country": "us",
+   "lp": "FormaL",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "ghosty": {
+   "country": "us",
+   "lp": "Ghosty",
+   "pos": [
+    "ar"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "gwinn": {
+   "country": "us",
+   "lp": "Gwinn",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "huke": {
+   "country": "us",
+   "lp": "Huke",
+   "pos": [
+    "smg"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "hydra": {
+   "country": "fr",
+   "lp": "HyDra",
+   "pos": [
+    "smg"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "illey": {
+   "country": "ca",
+   "lp": "ILLeY",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "insight": {
+   "country": "gb",
+   "lp": "Insight",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "jkap": {
+   "country": "us",
+   "lp": "JKap",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "joedeceives": {
+   "country": "us",
+   "lp": "JoeDeceives",
+   "pos": [
+    "smg"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "john": {
+   "country": "us",
+   "lp": "John",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "karma": {
+   "country": "ca",
+   "lp": "Karma",
+   "pos": [],
+   "wp_en": "https://en.wikipedia.org/wiki/Karma_%28Call_of_Duty_player%29",
+   "wp_pt": ""
+  },
+  "kenny": {
+   "country": "us",
+   "lp": "Kenny",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "killa": {
+   "country": "us",
+   "lp": "KiLLa",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "kips": {
+   "country": "us",
+   "lp": "Kips",
+   "pos": [
+    "ar"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "kismet": {
+   "country": "us",
+   "lp": "KiSMET",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "kremp": {
+   "country": "us",
+   "lp": "Kremp",
+   "pos": [
+    "smg"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "mack": {
+   "country": "us",
+   "lp": "Mack",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "mercules": {
+   "country": "us",
+   "lp": "Mercules",
+   "pos": [
+    "ar"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "methodz": {
+   "country": "us",
+   "lp": "Methodz",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "mirx": {
+   "country": "us",
+   "lp": "MiRx",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "nastie": {
+   "country": "gb",
+   "lp": "Nastie",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "neptune": {
+   "country": "us",
+   "lp": "Neptune",
+   "pos": [
+    "smg"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "nero": {
+   "country": "us",
+   "lp": "Nero",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "nium": {
+   "country": "us",
+   "lp": "Nium",
+   "pos": [
+    "ar"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "octane": {
+   "country": "us",
+   "lp": "Octane",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "owakening": {
+   "country": "us",
+   "lp": "Owakening",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "parasite": {
+   "country": "us",
+   "lp": "Parasite",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "pred": {
+   "country": "au",
+   "lp": "Pred",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "prestinni": {
+   "country": "us",
+   "lp": "Prestinni",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "priestahh": {
+   "country": "us",
+   "lp": "Priestahh",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "reeal": {
+   "country": "es",
+   "lp": "ReeaL",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "renkor": {
+   "country": "es",
+   "lp": "RenKoR",
+   "pos": [
+    "ar"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "scrap": {
+   "country": "us",
+   "lp": "Scrappy",
+   "pos": [
+    "ar"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "scump": {
+   "country": "us",
+   "lp": "Scump",
+   "pos": [],
+   "wp_en": "https://en.wikipedia.org/wiki/Scump",
+   "wp_pt": ""
+  },
+  "shotzzy": {
+   "country": "us",
+   "lp": "Shotzzy",
+   "pos": [
+    "smg"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "sib": {
+   "country": "us",
+   "lp": "Sib",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "silly": {
+   "country": "us",
+   "lp": "SiLLY",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "simp": {
+   "country": "us",
+   "lp": "Simp",
+   "pos": [
+    "smg"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "skyz": {
+   "country": "us",
+   "lp": "Skyz",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "slasher": {
+   "country": "us",
+   "lp": "SlasheR",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "standy": {
+   "country": "us",
+   "lp": "Standy",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "super": {
+   "country": "es",
+   "lp": "SupeR",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "teepee": {
+   "country": "us",
+   "lp": "TeePee",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "temp": {
+   "country": "us",
+   "lp": "Temp",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "wuskin": {
+   "country": "gb",
+   "lp": "Wuskin",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  }
+ },
+ "cs": {
+  "910": {
+   "country": "mn",
+   "lp": "910",
+   "pos": [
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "adren": {
+   "country": "kz",
+   "lp": "AdreN (Kazakh player)",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "aleksib": {
+   "country": "fi",
+   "lp": "Aleksib",
+   "pos": [
+    "igl"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Aleksib",
+   "wp_pt": "https://pt.wikipedia.org/wiki/Natus_Vincere"
+  },
+  "allu": {
+   "country": "fi",
+   "lp": "Allu",
+   "pos": [],
+   "wp_en": "https://en.wikipedia.org/wiki/Allu_(gamer)",
+   "wp_pt": ""
+  },
+  "apex": {
+   "country": "fr",
+   "lp": "ApEX",
+   "pos": [
+    "igl"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/ApEX_(Counter-Strike)",
+   "wp_pt": ""
+  },
+  "aslak": {
+   "country": "fi",
+   "lp": "Aslak",
+   "pos": [
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "autimatic": {
+   "country": "us",
+   "lp": "Autimatic",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "ax1le": {
+   "country": "ru",
+   "lp": "Ax1Le",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "azk": {
+   "country": "ca",
+   "lp": "AZK",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "b1t": {
+   "country": "ua",
+   "lp": "B1t",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/B1t",
+   "wp_pt": ""
+  },
+  "blamef": {
+   "country": "dk",
+   "lp": "BlameF",
+   "pos": [
+    "rifler",
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "boltz": {
+   "country": "br",
+   "lp": "Boltz",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "boombl4": {
+   "country": "ru",
+   "lp": "Boombl4",
+   "pos": [
+    "igl",
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "brehze": {
+   "country": "us",
+   "lp": "Brehze",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "broky": {
+   "country": "lv",
+   "lp": "Broky",
+   "pos": [
+    "awper"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Broky",
+   "wp_pt": ""
+  },
+  "brollan": {
+   "country": "se",
+   "lp": "Brollan",
+   "pos": [
+    "igl",
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "byali": {
+   "country": "pl",
+   "lp": "Byali",
+   "pos": [
+    "igl",
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "cadian": {
+   "country": "dk",
+   "lp": "CadiaN",
+   "pos": [
+    "igl",
+    "awper",
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "cajunb": {
+   "country": "dk",
+   "lp": "Cajunb",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "cerq": {
+   "country": "bg",
+   "lp": "CeRq",
+   "pos": [
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "chopper": {
+   "country": "ru",
+   "lp": "Chopper",
+   "pos": [
+    "igl",
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "coldzera": {
+   "country": "br",
+   "lp": "Coldzera",
+   "pos": [
+    "rifler",
+    "awper"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Coldzera",
+   "wp_pt": "https://pt.wikipedia.org/wiki/Coldzera"
+  },
+  "degster": {
+   "country": "ru",
+   "lp": "Degster",
+   "pos": [
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "delpan": {
+   "country": "se",
+   "lp": "Delpan",
+   "pos": [
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "dennis": {
+   "country": "se",
+   "lp": "Dennis",
+   "pos": [
+    "igl",
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "dev1ce": {
+   "country": "dk",
+   "lp": "Dev1ce",
+   "pos": [
+    "awper"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Dev1ce",
+   "wp_pt": "https://pt.wikipedia.org/wiki/Dev1ce"
+  },
+  "devilwalk": {
+   "country": "se",
+   "lp": "Devilwalk",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "donk": {
+   "country": "ru",
+   "lp": "Donk",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Donk_(gamer)",
+   "wp_pt": "https://pt.wikipedia.org/wiki/Donk_(jogador)"
+  },
+  "dosia": {
+   "country": "ru",
+   "lp": "Dosia",
+   "pos": [
+    "igl",
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "dsn": {
+   "country": "se",
+   "lp": "Dsn",
+   "pos": [
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "dupreeh": {
+   "country": "dk",
+   "lp": "Dupreeh",
+   "pos": [],
+   "wp_en": "https://en.wikipedia.org/wiki/Dupreeh",
+   "wp_pt": ""
+  },
+  "ed1k": {
+   "country": "ru",
+   "lp": "Ed1k",
+   "pos": [
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "edward": {
+   "country": "ua",
+   "lp": "Edward",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "electronic": {
+   "country": "ru",
+   "lp": "ElectroNic",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "elige": {
+   "country": "us",
+   "lp": "EliGE",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/EliGE",
+   "wp_pt": ""
+  },
+  "ethan": {
+   "country": "us",
+   "lp": "Ethan",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "f0rest": {
+   "country": "se",
+   "lp": "F0rest",
+   "pos": [],
+   "wp_en": "https://en.wikipedia.org/wiki/F0rest",
+   "wp_pt": "https://pt.wikipedia.org/wiki/F0rest"
+  },
+  "face": {
+   "country": "se",
+   "lp": "Face",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "fallen": {
+   "country": "br",
+   "lp": "FalleN",
+   "pos": [
+    "igl",
+    "rifler"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/FalleN",
+   "wp_pt": "https://pt.wikipedia.org/wiki/FalleN"
+  },
+  "fame": {
+   "country": "ru",
+   "lp": "Fame",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "felps": {
+   "country": "br",
+   "lp": "Felps",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "fer": {
+   "country": "br",
+   "lp": "Fer",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "fifflaren": {
+   "country": "se",
+   "lp": "Fifflaren",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "fl1t": {
+   "country": "ru",
+   "lp": "FL1T",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "flamez": {
+   "country": "il",
+   "lp": "FlameZ",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "flamie": {
+   "country": "ru",
+   "lp": "Flamie",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "flusha": {
+   "country": "se",
+   "lp": "Flusha",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Flusha",
+   "wp_pt": ""
+  },
+  "fnx": {
+   "country": "br",
+   "lp": "Fnx",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "friberg": {
+   "country": "se",
+   "lp": "Friberg",
+   "pos": [],
+   "wp_en": "https://en.wikipedia.org/wiki/Friberg_(gamer)",
+   "wp_pt": ""
+  },
+  "friis": {
+   "country": "dk",
+   "lp": "Friis",
+   "pos": [
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "frod": {
+   "country": "us",
+   "lp": "FRoD",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "frozen": {
+   "country": "sk",
+   "lp": "Frozen",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "get_right": {
+   "country": "se",
+   "lp": "GeT RiGhT",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/GeT_RiGhT",
+   "wp_pt": "https://pt.wikipedia.org/wiki/Christopher_Alesund"
+  },
+  "gla1ve": {
+   "country": "dk",
+   "lp": "Gla1ve",
+   "pos": [],
+   "wp_en": "https://en.wikipedia.org/wiki/Gla1ve",
+   "wp_pt": ""
+  },
+  "guardian": {
+   "country": "sk",
+   "lp": "GuardiaN",
+   "pos": [],
+   "wp_en": "https://en.wikipedia.org/wiki/GuardiaN",
+   "wp_pt": ""
+  },
+  "gux": {
+   "country": "se",
+   "lp": "Gux",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "happy": {
+   "country": "fr",
+   "lp": "Happy",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Happy_(gamer)",
+   "wp_pt": ""
+  },
+  "hen1": {
+   "country": "br",
+   "lp": "HEN1",
+   "pos": [
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "hiko": {
+   "country": "us",
+   "lp": "Hiko",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "hobbit": {
+   "country": "kz",
+   "lp": "HObbit",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "hunter-": {
+   "country": "ba",
+   "lp": "HuNter-",
+   "pos": [
+    "igl",
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "im": {
+   "country": "ro",
+   "lp": "IM",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "jabbi": {
+   "country": "dk",
+   "lp": "Jabbi",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "jame": {
+   "country": "ru",
+   "lp": "Jame",
+   "pos": [
+    "igl",
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "jimpphat": {
+   "country": "fi",
+   "lp": "Jimpphat",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "jks": {
+   "country": "au",
+   "lp": "Jks",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "jl": {
+   "country": "lt",
+   "lp": "JL",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "jw": {
+   "country": "se",
+   "lp": "JW",
+   "pos": [
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "k0nfig": {
+   "country": "dk",
+   "lp": "K0nfig",
+   "pos": [
+    "rifler",
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "kalle": {
+   "country": "no",
+   "lp": "Kalle",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "karrigan": {
+   "country": "dk",
+   "lp": "Karrigan",
+   "pos": [
+    "igl",
+    "rifler"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Karrigan",
+   "wp_pt": ""
+  },
+  "kennys": {
+   "country": "fr",
+   "lp": "KennyS",
+   "pos": [
+    "awper"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/KennyS",
+   "wp_pt": ""
+  },
+  "kioshima": {
+   "country": "fr",
+   "lp": "KioShiMa",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/KioShiMa",
+   "wp_pt": ""
+  },
+  "kjaerbye": {
+   "country": "dk",
+   "lp": "Kjaerbye",
+   "pos": [
+    "igl",
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "krimz": {
+   "country": "se",
+   "lp": "KRIMZ",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/KRiMZ",
+   "wp_pt": "https://pt.wikipedia.org/wiki/Fnatic"
+  },
+  "kscerato": {
+   "country": "br",
+   "lp": "KSCERATO",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "kyousuke": {
+   "country": "ru",
+   "lp": "Kyousuke",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "latto": {
+   "country": "br",
+   "lp": "Latto",
+   "pos": [
+    "rifler",
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "m0nesy": {
+   "country": "ru",
+   "lp": "M0NESY",
+   "pos": [
+    "awper"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/M0NESY",
+   "wp_pt": "https://pt.wikipedia.org/wiki/M0NESY"
+  },
+  "magisk": {
+   "country": "dk",
+   "lp": "Magisk",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Magisk_(gamer)",
+   "wp_pt": ""
+  },
+  "magixx": {
+   "country": "ru",
+   "lp": "Magixx",
+   "pos": [
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "makazze": {
+   "country": "xk",
+   "lp": "Makazze",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Makazze",
+   "wp_pt": ""
+  },
+  "malbsmd": {
+   "country": "gt",
+   "lp": "MalbsMd",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "markeloff": {
+   "country": "ua",
+   "lp": "Markeloff",
+   "pos": [
+    "awper",
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "mezii": {
+   "country": "gb",
+   "lp": "Mezii",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "moddii": {
+   "country": "se",
+   "lp": "MODDII",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "molodoy": {
+   "country": "kz",
+   "lp": "Molodoy",
+   "pos": [
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "mou": {
+   "country": "kz",
+   "lp": "Mou",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "msl": {
+   "country": "dk",
+   "lp": "MSL",
+   "pos": [
+    "igl",
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "n0rb3r7": {
+   "country": "ru",
+   "lp": "N0rb3r7",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "n0thing": {
+   "country": "us",
+   "lp": "N0thing",
+   "pos": [],
+   "wp_en": "https://en.wikipedia.org/wiki/N0thing",
+   "wp_pt": ""
+  },
+  "naf": {
+   "country": "ca",
+   "lp": "NAF",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "nbk": {
+   "country": "fr",
+   "lp": "NBK-",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "nbk-": {
+   "country": "fr",
+   "lp": "NBK-",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "neo": {
+   "country": "pl",
+   "lp": "NEO",
+   "pos": [],
+   "wp_en": "https://en.wikipedia.org/wiki/Neo_(gamer)",
+   "wp_pt": ""
+  },
+  "nertz": {
+   "country": "il",
+   "lp": "NertZ",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "nico": {
+   "country": "dk",
+   "lp": "Nico",
+   "pos": [
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "niko": {
+   "country": "ba",
+   "lp": "NiKo",
+   "pos": [
+    "igl",
+    "rifler"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/NiKo",
+   "wp_pt": ""
+  },
+  "olofmeister": {
+   "country": "se",
+   "lp": "Olofmeister",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Olofmeister",
+   "wp_pt": ""
+  },
+  "oskar": {
+   "country": "cz",
+   "lp": "Oskar",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "pashabiceps": {
+   "country": "pl",
+   "lp": "PashaBiceps",
+   "pos": [
+    "rifler",
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "perfecto": {
+   "country": "ru",
+   "lp": "Perfecto",
+   "pos": [
+    "igl",
+    "rifler"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Perfecto_(gamer)",
+   "wp_pt": ""
+  },
+  "peri": {
+   "country": "kr",
+   "lp": "Peri",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "pronax": {
+   "country": "se",
+   "lp": "Pronax",
+   "pos": [
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "qikert": {
+   "country": "kz",
+   "lp": "Qikert",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "rain": {
+   "country": "no",
+   "lp": "Rain",
+   "pos": [
+    "igl",
+    "rifler"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Rain_(gamer)",
+   "wp_pt": ""
+  },
+  "rez": {
+   "country": "se",
+   "lp": "REZ",
+   "pos": [
+    "rifler",
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "roman": {
+   "country": "de",
+   "lp": "Roman",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "ropz": {
+   "country": "ee",
+   "lp": "Ropz",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Ropz",
+   "wp_pt": ""
+  },
+  "rush": {
+   "country": "us",
+   "lp": "RUSH",
+   "pos": [
+    "igl",
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "s1mple": {
+   "country": "ua",
+   "lp": "S1mple",
+   "pos": [
+    "rifler",
+    "awper"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/S1mple",
+   "wp_pt": "https://pt.wikipedia.org/wiki/S1mple"
+  },
+  "scream": {
+   "country": "",
+   "lp": "ScreaM (Belgian player)",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "seized": {
+   "country": "ru",
+   "lp": "Seized",
+   "pos": [
+    "igl",
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "senzu": {
+   "country": "mn",
+   "lp": "Senzu",
+   "pos": [
+    "rifler",
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "sergej": {
+   "country": "fi",
+   "lp": "Sergej",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "sh1ro": {
+   "country": "ru",
+   "lp": "Sh1ro",
+   "pos": [
+    "awper"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Sh1ro",
+   "wp_pt": ""
+  },
+  "shipz": {
+   "country": "bg",
+   "lp": "SHiPZ",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "shox": {
+   "country": "fr",
+   "lp": "Shox",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Shox_(gamer)",
+   "wp_pt": ""
+  },
+  "sixer": {
+   "country": "fr",
+   "lp": "SIXER",
+   "pos": [
+    "rifler",
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "skadoodle": {
+   "country": "us",
+   "lp": "Skadoodle",
+   "pos": [
+    "awper"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Skadoodle",
+   "wp_pt": ""
+  },
+  "smithzz": {
+   "country": "fr",
+   "lp": "SmithZz",
+   "pos": [
+    "rifler",
+    "awper"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/SmithZz",
+   "wp_pt": ""
+  },
+  "snax": {
+   "country": "pl",
+   "lp": "Snax",
+   "pos": [
+    "igl",
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "spinx": {
+   "country": "il",
+   "lp": "Spinx",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "starix": {
+   "country": "ua",
+   "lp": "Starix",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "stavn": {
+   "country": "dk",
+   "lp": "Stavn",
+   "pos": [
+    "rifler",
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "stewie2k": {
+   "country": "us",
+   "lp": "Stewie2K",
+   "pos": [
+    "igl",
+    "rifler"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Stewie2K",
+   "wp_pt": ""
+  },
+  "sunny": {
+   "country": "fi",
+   "lp": "SuNny",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "sunpayus": {
+   "country": "es",
+   "lp": "SunPayus",
+   "pos": [
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "swag": {
+   "country": "us",
+   "lp": "Swag",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "syrson": {
+   "country": "de",
+   "lp": "SyrsoN",
+   "pos": [
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "taco": {
+   "country": "br",
+   "lp": "TACO",
+   "pos": [
+    "igl",
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "tarik": {
+   "country": "us",
+   "lp": "Tarik",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Tarik_%28gamer%29",
+   "wp_pt": ""
+  },
+  "taz": {
+   "country": "pl",
+   "lp": "TaZ",
+   "pos": [],
+   "wp_en": "https://en.wikipedia.org/wiki/TaZ",
+   "wp_pt": ""
+  },
+  "techno4k": {
+   "country": "mn",
+   "lp": "Techno4K",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "teses": {
+   "country": "dk",
+   "lp": "TeSeS",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "torzsi": {
+   "country": "hu",
+   "lp": "Torzsi",
+   "pos": [
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "trace": {
+   "country": "dk",
+   "lp": "Trace",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "twistzz": {
+   "country": "ca",
+   "lp": "Twistzz",
+   "pos": [
+    "igl",
+    "rifler"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Twistzz",
+   "wp_pt": ""
+  },
+  "valde": {
+   "country": "dk",
+   "lp": "Valde",
+   "pos": [
+    "igl",
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "w0nderful": {
+   "country": "ua",
+   "lp": "W0nderful",
+   "pos": [
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "woxic": {
+   "country": "tr",
+   "lp": "Woxic",
+   "pos": [
+    "awper"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "xantares": {
+   "country": "tr",
+   "lp": "XANTARES",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Xantares",
+   "wp_pt": ""
+  },
+  "xertion": {
+   "country": "il",
+   "lp": "XertioN",
+   "pos": [
+    "igl",
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "xizt": {
+   "country": "se",
+   "lp": "Xizt",
+   "pos": [],
+   "wp_en": "https://en.wikipedia.org/wiki/Xizt",
+   "wp_pt": ""
+  },
+  "xyp9x": {
+   "country": "dk",
+   "lp": "Xyp9x",
+   "pos": [],
+   "wp_en": "https://en.wikipedia.org/wiki/Xyp9x",
+   "wp_pt": ""
+  },
+  "yekindar": {
+   "country": "lv",
+   "lp": "YEKINDAR",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "yuurih": {
+   "country": "br",
+   "lp": "Yuurih",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "zeus": {
+   "country": "ua",
+   "lp": "Zeus (Ukrainian player)",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "znajder": {
+   "country": "se",
+   "lp": "Znajder",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "zonic": {
+   "country": "dk",
+   "lp": "Zonic",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "zont1x": {
+   "country": "ua",
+   "lp": "Zont1x",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "zywoo": {
+   "country": "fr",
+   "lp": "ZywOo",
+   "pos": [
+    "awper",
+    "rifler"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/ZywOo",
+   "wp_pt": "https://pt.wikipedia.org/wiki/ZywOo"
+  }
+ },
+ "ow": {
+  "anamo": {
+   "country": "kr",
+   "lp": "Anamo",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "ans": {
+   "country": "kr",
+   "lp": "ANS",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "architect": {
+   "country": "kr",
+   "lp": "Architect",
+   "pos": [
+    "dps",
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "arhan": {
+   "country": "kr",
+   "lp": "ArHaN",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "bdosin": {
+   "country": "kr",
+   "lp": "Bdosin",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "birdring": {
+   "country": "kr",
+   "lp": "Birdring",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Birdring",
+   "wp_pt": ""
+  },
+  "bliss": {
+   "country": "kr",
+   "lp": "Bliss",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "carpe": {
+   "country": "kr",
+   "lp": "Carpe",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Carpe",
+   "wp_pt": ""
+  },
+  "ch0r0ng": {
+   "country": "kr",
+   "lp": "CH0R0NG",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "checkmate": {
+   "country": "kr",
+   "lp": "Checkmate",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "chiyo": {
+   "country": "kr",
+   "lp": "ChiYo",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "choihyobin": {
+   "country": "kr",
+   "lp": "ChoiHyoBin",
+   "pos": [
+    "tank"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/ChoiHyoBin",
+   "wp_pt": ""
+  },
+  "closer": {
+   "country": "kr",
+   "lp": "Closer",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "corey": {
+   "country": "us",
+   "lp": "Corey",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "donghak": {
+   "country": "kr",
+   "lp": "DONGHAK",
+   "pos": [
+    "tank"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "edison": {
+   "country": "kr",
+   "lp": "Edison",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "esca": {
+   "country": "kr",
+   "lp": "EscA",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "fate": {
+   "country": "kr",
+   "lp": "Fate",
+   "pos": [
+    "tank"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "fearless": {
+   "country": "kr",
+   "lp": "Fearless",
+   "pos": [
+    "tank"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Fearless_(gamer)",
+   "wp_pt": ""
+  },
+  "fielder": {
+   "country": "kr",
+   "lp": "Fielder",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "fl0w3r": {
+   "country": "kr",
+   "lp": "Fl0w3R",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "fleta": {
+   "country": "kr",
+   "lp": "Fleta",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Fleta_(gamer)",
+   "wp_pt": ""
+  },
+  "funnyastro": {
+   "country": "gb",
+   "lp": "FunnyAstro",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "fury": {
+   "country": "kr",
+   "lp": "Fury",
+   "pos": [
+    "tank"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "gesture": {
+   "country": "kr",
+   "lp": "Gesture",
+   "pos": [
+    "tank"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "haku": {
+   "country": "sa",
+   "lp": "Haku (Saudi Arabian player)",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "hanbin": {
+   "country": "kr",
+   "lp": "Hanbin",
+   "pos": [
+    "tank"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "happy": {
+   "country": "kr",
+   "lp": "Happy",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "izayaki": {
+   "country": "kr",
+   "lp": "Izayaki",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "jjonak": {
+   "country": "kr",
+   "lp": "JJoNak",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/JJonak",
+   "wp_pt": ""
+  },
+  "ksaa": {
+   "country": "sa",
+   "lp": "KSAA",
+   "pos": [
+    "tank"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "ksf": {
+   "country": "us",
+   "lp": "KSF",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "lbbd7": {
+   "country": "sa",
+   "lp": "LBBD7",
+   "pos": [
+    "dps",
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "leave": {
+   "country": "cn",
+   "lp": "Huang Xin",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Leave_%28gamer%29",
+   "wp_pt": ""
+  },
+  "leejaegon": {
+   "country": "kr",
+   "lp": "LeeJaeGon",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "libero": {
+   "country": "kr",
+   "lp": "Libero",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "lip": {
+   "country": "kr",
+   "lp": "LIP",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "mano": {
+   "country": "kr",
+   "lp": "Mano",
+   "pos": [
+    "tank"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "mer1t": {
+   "country": "kr",
+   "lp": "MER1T",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "miro": {
+   "country": "kr",
+   "lp": "Miro",
+   "pos": [
+    "tank"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "moth": {
+   "country": "us",
+   "lp": "Moth",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "nus": {
+   "country": "kr",
+   "lp": "NUS",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "one": {
+   "country": "sa",
+   "lp": "One",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "profit": {
+   "country": "kr",
+   "lp": "Profit",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Profit_(gamer)",
+   "wp_pt": ""
+  },
+  "proper": {
+   "country": "kr",
+   "lp": "Proper",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "proud": {
+   "country": "kr",
+   "lp": "Proud",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "quartz": {
+   "country": "sa",
+   "lp": "Quartz",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "rascal": {
+   "country": "kr",
+   "lp": "Rascal",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "rawkus": {
+   "country": "us",
+   "lp": "Rawkus",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "rupal": {
+   "country": "us",
+   "lp": "Rupal",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "ryujehong": {
+   "country": "kr",
+   "lp": "Ryujehong",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Ryujehong",
+   "wp_pt": ""
+  },
+  "saebyeolbe": {
+   "country": "kr",
+   "lp": "Saebyeolbe",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Saebyeolbe",
+   "wp_pt": ""
+  },
+  "seicoe": {
+   "country": "at",
+   "lp": "Seicoe",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "simple": {
+   "country": "kr",
+   "lp": "Simple",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "sinatraa": {
+   "country": "us",
+   "lp": "Sinatraa",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Sinatraa",
+   "wp_pt": ""
+  },
+  "sirmajed": {
+   "country": "sa",
+   "lp": "SirMajed",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "skewed": {
+   "country": "kr",
+   "lp": "Skewed",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "smurf": {
+   "country": "kr",
+   "lp": "Smurf",
+   "pos": [
+    "tank"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "someone": {
+   "country": "kr",
+   "lp": "Someone",
+   "pos": [
+    "tank"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "sp9rk1e": {
+   "country": "kr",
+   "lp": "Sp9rk1e",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "space": {
+   "country": "us",
+   "lp": "SPACE",
+   "pos": [
+    "tank"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Space_(gamer)",
+   "wp_pt": ""
+  },
+  "stalk3r": {
+   "country": "kr",
+   "lp": "Stalk3r",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "striker": {
+   "country": "kr",
+   "lp": "Striker",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Striker_(gamer)",
+   "wp_pt": ""
+  },
+  "super": {
+   "country": "us",
+   "lp": "Super",
+   "pos": [
+    "tank"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Supertf",
+   "wp_pt": ""
+  },
+  "tairong": {
+   "country": "kr",
+   "lp": "TaiRong",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "tobi": {
+   "country": "kr",
+   "lp": "Tobi",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "tvnt": {
+   "country": "sa",
+   "lp": "TVNT",
+   "pos": [
+    "tank"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "viol2t": {
+   "country": "kr",
+   "lp": "Viol2t",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "void": {
+   "country": "kr",
+   "lp": "Void",
+   "pos": [
+    "tank"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "youbi": {
+   "country": "sa",
+   "lp": "Youbi",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "zest": {
+   "country": "kr",
+   "lp": "ZEST",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "zunba": {
+   "country": "kr",
+   "lp": "Zunba",
+   "pos": [
+    "tank"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  }
+ },
+ "r6": {
+  "aceez": {
+   "country": "de",
+   "lp": "AceeZ",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "achieved": {
+   "country": "us",
+   "lp": "Achieved",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "adrian": {
+   "country": "pl",
+   "lp": "Adrian",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "alem4o": {
+   "country": "br",
+   "lp": "Alem4o",
+   "pos": [
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "ambi": {
+   "country": "us",
+   "lp": "Ambi",
+   "pos": [
+    "entry"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "astro": {
+   "country": "br",
+   "lp": "Astro",
+   "pos": [
+    "support",
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "beaulo": {
+   "country": "us",
+   "lp": "Beaulo",
+   "pos": [
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "benjamaster": {
+   "country": "dk",
+   "lp": "Benjamaster",
+   "pos": [
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "blurr": {
+   "country": "gb",
+   "lp": "Blurr",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "bosco": {
+   "country": "us",
+   "lp": "Bosco",
+   "pos": [
+    "support",
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "brid": {
+   "country": "fr",
+   "lp": "BriD",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "bullet1": {
+   "country": "br",
+   "lp": "Bullet1",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "cameram4n": {
+   "country": "br",
+   "lp": "Cameram4n",
+   "pos": [
+    "igl",
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "canadian": {
+   "country": "ca",
+   "lp": "Canadian",
+   "pos": [
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "chala": {
+   "country": "us",
+   "lp": "Chala",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "cryn": {
+   "country": "de",
+   "lp": "Cryn",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "ctzn": {
+   "country": "gb",
+   "lp": "CTZN",
+   "pos": [
+    "flex",
+    "entry"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "cyber": {
+   "country": "br",
+   "lp": "Cyber",
+   "pos": [
+    "entry"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "d4sh": {
+   "country": "br",
+   "lp": "Dash",
+   "pos": [
+    "flex",
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "dan": {
+   "country": "ru",
+   "lp": "Dan",
+   "pos": [
+    "entry"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "deapek": {
+   "country": "nl",
+   "lp": "Deapek",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "dfuzr": {
+   "country": "us",
+   "lp": "Dfuzr",
+   "pos": [
+    "flex",
+    "entry"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "dodez": {
+   "country": "br",
+   "lp": "Dodez",
+   "pos": [
+    "entry"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "doki": {
+   "country": "gb",
+   "lp": "Doki",
+   "pos": [
+    "entry"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "dotz": {
+   "country": "br",
+   "lp": "Dotz",
+   "pos": [
+    "support",
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "ecl9pse": {
+   "country": "us",
+   "lp": "Ecl9pse",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "elemzje": {
+   "country": "fr",
+   "lp": "Elemzje",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "fabian": {
+   "country": "se",
+   "lp": "Fabian",
+   "pos": [
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "felipox": {
+   "country": "br",
+   "lp": "FelipoX",
+   "pos": [
+    "igl",
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "fultz": {
+   "country": "us",
+   "lp": "Fultz",
+   "pos": [
+    "support",
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "gaveni": {
+   "country": "us",
+   "lp": "Gaveni",
+   "pos": [
+    "entry"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "geometrics": {
+   "country": "mx",
+   "lp": "Geometrics",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "goga": {
+   "country": "es",
+   "lp": "Goga",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "gryxr": {
+   "country": "mx",
+   "lp": "Gryxr",
+   "pos": [
+    "flex",
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "gunnar": {
+   "country": "us",
+   "lp": "Gunnar",
+   "pos": [
+    "flex",
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "handyy": {
+   "country": "br",
+   "lp": "Handyy",
+   "pos": [
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "herdsz": {
+   "country": "br",
+   "lp": "HerdsZ",
+   "pos": [
+    "entry"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "hotancold": {
+   "country": "us",
+   "lp": "Hotancold",
+   "pos": [
+    "igl",
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "hyper": {
+   "country": "us",
+   "lp": "Hyper",
+   "pos": [
+    "entry",
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "j9o": {
+   "country": "us",
+   "lp": "J9O",
+   "pos": [
+    "support",
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "jigsaw": {
+   "country": "au",
+   "lp": "Jigsaw",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "jnszki": {
+   "country": "fi",
+   "lp": "JNSzki",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "joonas": {
+   "country": "fi",
+   "lp": "JNSzki",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "joystick": {
+   "country": "ru",
+   "lp": "JoyStiCK",
+   "pos": [
+    "entry"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "julio": {
+   "country": "br",
+   "lp": "Julio",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "jume": {
+   "country": "de",
+   "lp": "Jume",
+   "pos": [
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "jv92": {
+   "country": "br",
+   "lp": "Jv92",
+   "pos": [
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "kamikaze": {
+   "country": "br",
+   "lp": "Kamikaze",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "kantoraketti": {
+   "country": "fi",
+   "lp": "Kantoraketti",
+   "pos": [
+    "entry"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "kanzen": {
+   "country": "us",
+   "lp": "Kanzen",
+   "pos": [
+    "entry",
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "karzheka": {
+   "country": "ee",
+   "lp": "Karzheka",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "kds": {
+   "country": "br",
+   "lp": "KDS",
+   "pos": [
+    "entry"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "kheyze": {
+   "country": "br",
+   "lp": "Kheyze",
+   "pos": [
+    "entry"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "kinggeorge": {
+   "country": "us",
+   "lp": "KingGeorge",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "kyno": {
+   "country": "br",
+   "lp": "Kyno",
+   "pos": [
+    "support",
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "l0bin": {
+   "country": "br",
+   "lp": "L0BIN",
+   "pos": [
+    "flex",
+    "entry"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "lagonis": {
+   "country": "br",
+   "lp": "Lagonis",
+   "pos": [
+    "igl",
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "leongids": {
+   "country": "gb",
+   "lp": "LeonGids",
+   "pos": [
+    "igl",
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "levy": {
+   "country": "br",
+   "lp": "Levy",
+   "pos": [
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "likefac": {
+   "country": "fr",
+   "lp": "LikEfac",
+   "pos": [
+    "igl",
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "loira": {
+   "country": "br",
+   "lp": "Loira",
+   "pos": [
+    "entry"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "merc": {
+   "country": "us",
+   "lp": "Merc",
+   "pos": [
+    "entry"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "muzi": {
+   "country": "br",
+   "lp": "Muzi",
+   "pos": [
+    "entry"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "nade": {
+   "country": "br",
+   "lp": "Nade",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "necrox": {
+   "country": "us",
+   "lp": "Necrox",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "nesk": {
+   "country": "br",
+   "lp": "Nesk",
+   "pos": [
+    "entry"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "neskin": {
+   "country": "br",
+   "lp": "Neskin",
+   "pos": [
+    "flex",
+    "entry"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "njr": {
+   "country": "us",
+   "lp": "Njr",
+   "pos": [
+    "flex",
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "noa": {
+   "country": "se",
+   "lp": "Noa",
+   "pos": [
+    "entry",
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "nuers": {
+   "country": "us",
+   "lp": "Nuers",
+   "pos": [
+    "entry",
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "nvk": {
+   "country": "us",
+   "lp": "NvK",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "paluh": {
+   "country": "br",
+   "lp": "Paluh",
+   "pos": [
+    "entry",
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "panbazou": {
+   "country": "us",
+   "lp": "Panbazou",
+   "pos": [
+    "entry",
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "pengu": {
+   "country": "dk",
+   "lp": "Pengu",
+   "pos": [
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "pino": {
+   "country": "br",
+   "lp": "Pino",
+   "pos": [
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "psycho": {
+   "country": "br",
+   "lp": "Psycho",
+   "pos": [
+    "igl",
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "rampy": {
+   "country": "us",
+   "lp": "Rampy",
+   "pos": [
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "reeps96": {
+   "country": "cn",
+   "lp": "Reeps96",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "renshiro": {
+   "country": "fr",
+   "lp": "Renshiro",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "savage": {
+   "country": "pt",
+   "lp": "Savage",
+   "pos": [
+    "igl",
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "scyther": {
+   "country": "ru",
+   "lp": "Scyther",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "sha77e": {
+   "country": "fi",
+   "lp": "SHA77E",
+   "pos": [
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "shaiiko": {
+   "country": "fr",
+   "lp": "Shaiiko",
+   "pos": [
+    "entry"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "sheppard": {
+   "country": "ru",
+   "lp": "ShepparD",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "solotov": {
+   "country": "tr",
+   "lp": "Solotov",
+   "pos": [
+    "flex",
+    "entry"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "soulz1": {
+   "country": "br",
+   "lp": "Soulz1",
+   "pos": [
+    "support",
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "spiritz": {
+   "country": "ca",
+   "lp": "Spiritz",
+   "pos": [
+    "entry",
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "spoit": {
+   "country": "se",
+   "lp": "Spoit",
+   "pos": [
+    "entry"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "stompn": {
+   "country": "us",
+   "lp": "Stompn",
+   "pos": [
+    "support",
+    "flex"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "thinkingnade": {
+   "country": "us",
+   "lp": "Thinkingnade",
+   "pos": [
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "vertcl": {
+   "country": "us",
+   "lp": "VertcL",
+   "pos": [
+    "entry"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "virtue": {
+   "country": "au",
+   "lp": "Virtue",
+   "pos": [
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "vitaking": {
+   "country": "br",
+   "lp": "VITAKING",
+   "pos": [
+    "igl",
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "volpz": {
+   "country": "br",
+   "lp": "Volpz",
+   "pos": [
+    "igl",
+    "support"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "yass": {
+   "country": "kr",
+   "lp": "Yass",
+   "pos": [
+    "flex",
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "yung": {
+   "country": "us",
+   "lp": "Yung",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  }
+ },
+ "valorant": {
+  "alfajer": {
+   "country": "tr",
+   "lp": "Alfajer",
+   "pos": [
+    "sentinel",
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "ange1": {
+   "country": "ua",
+   "lp": "ANGE1",
+   "pos": [
+    "controller",
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "ardiis": {
+   "country": "lv",
+   "lp": "Ardiis",
+   "pos": [
+    "initiator",
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "aspas": {
+   "country": "br",
+   "lp": "Aspas",
+   "pos": [
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "asuna": {
+   "country": "us",
+   "lp": "Asuna",
+   "pos": [
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "benjyfishy": {
+   "country": "gb",
+   "lp": "Benjyfishy",
+   "pos": [
+    "sentinel"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/Benjyfishy",
+   "wp_pt": ""
+  },
+  "blowz": {
+   "country": "br",
+   "lp": "Blowz",
+   "pos": [
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "boaster": {
+   "country": "gb",
+   "lp": "Boaster",
+   "pos": [
+    "controller",
+    "initiator",
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "bonecold": {
+   "country": "fi",
+   "lp": "BONECOLD",
+   "pos": [
+    "controller",
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "boostio": {
+   "country": "us",
+   "lp": "Boostio",
+   "pos": [
+    "duelist",
+    "sentinel",
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "brawk": {
+   "country": "us",
+   "lp": "Brawk",
+   "pos": [
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "buzz": {
+   "country": "kr",
+   "lp": "BuZz",
+   "pos": [
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "c0m": {
+   "country": "us",
+   "lp": "C0M",
+   "pos": [
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "chichoo": {
+   "country": "cn",
+   "lp": "CHICHOO",
+   "pos": [
+    "sentinel",
+    "controller"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "chronicle": {
+   "country": "ru",
+   "lp": "Chronicle",
+   "pos": [
+    "initiator",
+    "controller"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "cned": {
+   "country": "tr",
+   "lp": "CNed",
+   "pos": [
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "crashies": {
+   "country": "us",
+   "lp": "Crashies",
+   "pos": [
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "cryocells": {
+   "country": "us",
+   "lp": "Cryocells",
+   "pos": [
+    "duelist",
+    "sentinel",
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "d3ffo": {
+   "country": "ru",
+   "lp": "D3ffo",
+   "pos": [
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "d4v41": {
+   "country": "my",
+   "lp": "D4v41",
+   "pos": [
+    "sentinel",
+    "initiator",
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "dambi": {
+   "country": "kr",
+   "lp": "Dambi",
+   "pos": [
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "dapr": {
+   "country": "us",
+   "lp": "Dapr",
+   "pos": [
+    "sentinel"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "darker": {
+   "country": "co",
+   "lp": "Darker",
+   "pos": [
+    "initiator",
+    "controller"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "davih": {
+   "country": "pt",
+   "lp": "DaviH",
+   "pos": [
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "demon1": {
+   "country": "us",
+   "lp": "Demon1",
+   "pos": [
+    "sentinel",
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "derke": {
+   "country": "fi",
+   "lp": "Derke",
+   "pos": [
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "erde": {
+   "country": "cl",
+   "lp": "Erde",
+   "pos": [
+    "controller",
+    "initiator",
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "ethan": {
+   "country": "us",
+   "lp": "Ethan",
+   "pos": [
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "f0rsaken": {
+   "country": "id",
+   "lp": "F0rsakeN",
+   "pos": [
+    "duelist",
+    "controller"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "fns": {
+   "country": "ca",
+   "lp": "FNS",
+   "pos": [
+    "sentinel"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "francis": {
+   "country": "kr",
+   "lp": "Francis",
+   "pos": [
+    "duelist",
+    "initiator",
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "ivy": {
+   "country": "kr",
+   "lp": "Ivy (Korean player)",
+   "pos": [
+    "sentinel",
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "izu": {
+   "country": "kr",
+   "lp": "IZu",
+   "pos": [
+    "duelist",
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "jawgemo": {
+   "country": "us",
+   "lp": "Jawgemo",
+   "pos": [
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "jinggg": {
+   "country": "sg",
+   "lp": "Jinggg",
+   "pos": [
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "johnqt": {
+   "country": "ma",
+   "lp": "Johnqt",
+   "pos": [
+    "sentinel",
+    "controller",
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "kaajak": {
+   "country": "pl",
+   "lp": "Kaajak",
+   "pos": [
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "karon": {
+   "country": "kr",
+   "lp": "Karon",
+   "pos": [
+    "controller"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "keiko": {
+   "country": "gb",
+   "lp": "Keiko",
+   "pos": [
+    "duelist",
+    "controller"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "kiles": {
+   "country": "ua",
+   "lp": "Kiles",
+   "pos": [
+    "sentinel",
+    "controller"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "kingg": {
+   "country": "cl",
+   "lp": "KiNgg",
+   "pos": [
+    "controller",
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "lakia": {
+   "country": "kr",
+   "lp": "Lakia",
+   "pos": [
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "leaf": {
+   "country": "us",
+   "lp": "Leaf",
+   "pos": [
+    "duelist",
+    "controller",
+    "sentinel"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "leo": {
+   "country": "se",
+   "lp": "Leo",
+   "pos": [
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "less": {
+   "country": "br",
+   "lp": "Less",
+   "pos": [
+    "sentinel",
+    "controller"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "lukxo": {
+   "country": "br",
+   "lp": "Lukxo",
+   "pos": [
+    "controller",
+    "sentinel"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "mada": {
+   "country": "ca",
+   "lp": "Mada",
+   "pos": [
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "marteen": {
+   "country": "cz",
+   "lp": "Marteen",
+   "pos": [
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "marved": {
+   "country": "ca",
+   "lp": "Marved",
+   "pos": [
+    "controller"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "meteor": {
+   "country": "kr",
+   "lp": "Meteor",
+   "pos": [
+    "sentinel",
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "miniboo": {
+   "country": "lt",
+   "lp": "MiniBoo",
+   "pos": [
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "munchkin": {
+   "country": "kr",
+   "lp": "Munchkin",
+   "pos": [
+    "controller",
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "n4rrate": {
+   "country": "us",
+   "lp": "N4RRATE",
+   "pos": [
+    "initiator",
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "nats": {
+   "country": "ru",
+   "lp": "NAts",
+   "pos": [
+    "sentinel",
+    "controller",
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "neon": {
+   "country": "ar",
+   "lp": "Neon (Argentine player)",
+   "pos": [
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "nobody": {
+   "country": "cn",
+   "lp": "Nobody",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "pancada": {
+   "country": "br",
+   "lp": "PANcada",
+   "pos": [
+    "controller"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "patmen": {
+   "country": "ph",
+   "lp": "PatMen",
+   "pos": [
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "rb": {
+   "country": "kr",
+   "lp": "Rb",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "redgar": {
+   "country": "ru",
+   "lp": "Redgar",
+   "pos": [
+    "initiator",
+    "controller",
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "riens": {
+   "country": "tr",
+   "lp": "RieNs",
+   "pos": [
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "s0m": {
+   "country": "us",
+   "lp": "S0m",
+   "pos": [
+    "controller",
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "s0pp": {
+   "country": "tr",
+   "lp": "S0pp",
+   "pos": [
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "s1mon": {
+   "country": "tw",
+   "lp": "S1Mon",
+   "pos": [
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "saadhak": {
+   "country": "ar",
+   "lp": "Saadhak",
+   "pos": [
+    "initiator",
+    "sentinel",
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "sacy": {
+   "country": "br",
+   "lp": "Sacy",
+   "pos": [
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "sato": {
+   "country": "br",
+   "lp": "Sato",
+   "pos": [
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "sayonara": {
+   "country": "md",
+   "lp": "Sayonara",
+   "pos": [
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "shahzam": {
+   "country": "us",
+   "lp": "ShahZaM",
+   "pos": [
+    "initiator",
+    "duelist"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/ShahZaM",
+   "wp_pt": ""
+  },
+  "shao": {
+   "country": "",
+   "lp": "Shao",
+   "pos": [
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "sheydos": {
+   "country": "ru",
+   "lp": "Sheydos",
+   "pos": [
+    "sentinel",
+    "initiator",
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "sick": {
+   "country": "us",
+   "lp": "SicK",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "skuba": {
+   "country": "us",
+   "lp": "Skuba",
+   "pos": [
+    "controller"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "slowly": {
+   "country": "cn",
+   "lp": "Slowly",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "smoggy": {
+   "country": "cn",
+   "lp": "Smoggy",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "something": {
+   "country": "ru",
+   "lp": "Something",
+   "pos": [
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "spikezin": {
+   "country": "br",
+   "lp": "SpikeziN",
+   "pos": [
+    "duelist",
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "spring": {
+   "country": "tw",
+   "lp": "Spring",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "starxo": {
+   "country": "pl",
+   "lp": "Starxo",
+   "pos": [
+    "initiator",
+    "igl"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "stax": {
+   "country": "kr",
+   "lp": "Stax",
+   "pos": [
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "suygetsu": {
+   "country": "",
+   "lp": "SUYGETSU",
+   "pos": [
+    "sentinel",
+    "controller"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "sylvan": {
+   "country": "kr",
+   "lp": "Sylvan",
+   "pos": [
+    "controller"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "t3xture": {
+   "country": "kr",
+   "lp": "T3xture",
+   "pos": [
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "tenz": {
+   "country": "ca",
+   "lp": "TenZ",
+   "pos": [
+    "duelist"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/TenZ",
+   "wp_pt": ""
+  },
+  "tkzin": {
+   "country": "br",
+   "lp": "Tkzin",
+   "pos": [
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "trent": {
+   "country": "us",
+   "lp": "Trent",
+   "pos": [
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "victor": {
+   "country": "us",
+   "lp": "Victor",
+   "pos": [
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "whzy": {
+   "country": "cn",
+   "lp": "Whz",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "wo0t": {
+   "country": "tr",
+   "lp": "Wo0t",
+   "pos": [
+    "duelist",
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "xross": {
+   "country": "kr",
+   "lp": "Xross",
+   "pos": [
+    "initiator",
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "yay": {
+   "country": "us",
+   "lp": "Yay",
+   "pos": [
+    "duelist",
+    "sentinel"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "zeek": {
+   "country": "pl",
+   "lp": "Zeek",
+   "pos": [
+    "initiator",
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "zekken": {
+   "country": "us",
+   "lp": "Zekken",
+   "pos": [
+    "duelist",
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "zellsis": {
+   "country": "us",
+   "lp": "Zellsis",
+   "pos": [
+    "sentinel",
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "zmjjkk": {
+   "country": "cn",
+   "lp": "ZmjjKK",
+   "pos": [
+    "duelist"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "zombs": {
+   "country": "us",
+   "lp": "Zombs",
+   "pos": [],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "zyppan": {
+   "country": "se",
+   "lp": "Zyppan",
+   "pos": [
+    "duelist",
+    "initiator"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  }
+ }
+}

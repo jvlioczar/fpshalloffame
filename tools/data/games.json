@@ -1,0 +1,356 @@
+{
+ "checked": "2026-12-21",
+ "note": "Every number read on the linked page on 2026-12-21. Steam Charts dates all-time peaks by month. Player metrics differ by game (MAU, DAU, lifetime players, downloads) and are not ranked against each other.",
+ "games": [
+  {
+   "name": "Counter-Strike 2",
+   "year": 2023,
+   "publisher": "Valve",
+   "model": "f2p",
+   "perspective": "first",
+   "steam_peak": {
+    "value": 1818368,
+    "date": "March 2025",
+    "url": "https://steamcharts.com/app/730"
+   },
+   "steam_avg_recent": {
+    "value": 776890,
+    "period": "last 30 days",
+    "url": "https://steamcharts.com/app/730"
+   },
+   "note": "On Steam only, so Steam covers almost all of its players. Valve publishes no player totals. Steam app 730 includes the CS:GO years.",
+   "note_pt": "Só existe no Steam, então o Steam cobre quase todos os jogadores. A Valve não divulga totais. O app 730 do Steam inclui os anos de CS:GO."
+  },
+  {
+   "name": "Valorant",
+   "year": 2020,
+   "publisher": "Riot Games",
+   "model": "f2p",
+   "perspective": "first",
+   "official_players": {
+    "value": 35000000,
+    "kind": "MAU",
+    "date": "Oct 2024",
+    "url": "https://esports-news.co.uk/?p=76802"
+   },
+   "note": "Not on Steam. Riot's latest public figure: over 35 million players a month (Anna Donlon, Unreal Fest 2024).",
+   "note_pt": "Fora do Steam. O número mais recente da Riot: mais de 35 milhões de jogadores por mês (Anna Donlon, Unreal Fest 2024)."
+  },
+  {
+   "name": "Free Fire",
+   "year": 2017,
+   "publisher": "Garena",
+   "model": "f2p",
+   "perspective": "third",
+   "official_players": {
+    "value": 100000000,
+    "kind": "DAU",
+    "date": "Q2 2026",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-8-11-sea-limited-reports-second-quarter-2026-results"
+   },
+   "note": "Mobile only. Sea Limited: over 100 million average daily active users.",
+   "note_pt": "Só no celular. Sea Limited: mais de 100 milhões de usuários ativos por dia, em média."
+  },
+  {
+   "name": "PUBG: Battlegrounds",
+   "year": 2017,
+   "publisher": "Krafton",
+   "model": "f2p",
+   "perspective": "both",
+   "steam_peak": {
+    "value": 3236027,
+    "date": "January 2018",
+    "url": "https://steamcharts.com/app/578080"
+   },
+   "steam_avg_recent": {
+    "value": 331261,
+    "period": "last 30 days",
+    "url": "https://steamcharts.com/app/578080"
+   },
+   "official_players": {
+    "value": 150700000,
+    "kind": "total players",
+    "date": "Mar 2023",
+    "url": "https://80.lv/articles/pubg-battlegrounds-surpasses-75-million-units-sold-and-16-3-billion-hours-played"
+   },
+   "sales": {
+    "value": 75000000,
+    "date": "Mar 2023",
+    "url": "https://80.lv/articles/pubg-battlegrounds-surpasses-75-million-units-sold-and-16-3-billion-hours-played"
+   },
+   "note": "Holds Steam's all-time concurrent record for any game. Paid until January 2022, free-to-play since.",
+   "note_pt": "Tem o recorde de jogadores simultâneos de todos os tempos no Steam. Pago até janeiro de 2022, gratuito desde então."
+  },
+  {
+   "name": "PUBG Mobile",
+   "year": 2018,
+   "publisher": "Tencent / Krafton",
+   "model": "f2p",
+   "perspective": "both",
+   "official_players": {
+    "value": 1000000000,
+    "kind": "downloads",
+    "date": "Mar 2021",
+    "url": "https://www.pocketgamer.biz/pubg-mobile-shoots-through-one-billion-downloads/"
+   },
+   "note": "Mobile only. The figure counts downloads, not active players.",
+   "note_pt": "Só no celular. O número conta downloads, não jogadores ativos."
+  },
+  {
+   "name": "Fortnite",
+   "year": 2017,
+   "publisher": "Epic Games",
+   "model": "f2p",
+   "perspective": "third",
+   "official_players": {
+    "value": 44700000,
+    "kind": "players in one day",
+    "date": "4 Nov 2023",
+    "url": "https://fortune.com/2023/11/06/fortnite-record-players-epic-games-fortniteog/"
+   },
+   "note": "Not on Steam. Epic's record day, the Fortnite OG launch. Epic publishes no monthly player count.",
+   "note_pt": "Fora do Steam. Recorde de um dia, no lançamento do Fortnite OG. A Epic não divulga jogadores por mês."
+  },
+  {
+   "name": "Call of Duty",
+   "year": 2003,
+   "publisher": "Activision",
+   "model": "paid",
+   "perspective": "first",
+   "steam_peak": {
+    "value": 488897,
+    "date": "November 2022",
+    "url": "https://steamcharts.com/app/1938090"
+   },
+   "steam_avg_recent": {
+    "value": 74521,
+    "period": "last 30 days",
+    "url": "https://steamcharts.com/app/1938090"
+   },
+   "note": "The series. Since 2022 every release and Warzone (free-to-play) share one Steam app; Battle.net and consoles, where most play, are not counted.",
+   "note_pt": "A série. Desde 2022 todos os lançamentos e o Warzone (gratuito) dividem um app no Steam; Battle.net e consoles, onde está a maioria, ficam de fora."
+  },
+  {
+   "name": "Call of Duty: Mobile",
+   "year": 2019,
+   "publisher": "Activision",
+   "model": "f2p",
+   "perspective": "both",
+   "official_players": {
+    "value": 1000000000,
+    "kind": "downloads",
+    "date": "Nov 2024",
+    "url": "https://www.engadget.com/gaming/call-of-duty-mobile-passes-1-billion-downloads-133012839.html"
+   },
+   "note": "Mobile only. The figure counts downloads, not active players.",
+   "note_pt": "Só no celular. O número conta downloads, não jogadores ativos."
+  },
+  {
+   "name": "Apex Legends",
+   "year": 2019,
+   "publisher": "Electronic Arts",
+   "model": "f2p",
+   "perspective": "first",
+   "steam_peak": {
+    "value": 624473,
+    "date": "February 2023",
+    "url": "https://steamcharts.com/app/1172470"
+   },
+   "steam_avg_recent": {
+    "value": 97205,
+    "period": "last 30 days",
+    "url": "https://steamcharts.com/app/1172470"
+   },
+   "official_players": {
+    "value": 100000000,
+    "kind": "total players",
+    "date": "Apr 2021",
+    "url": "https://www.engadget.com/apex-legends-100-million-players-193445914.html"
+   }
+  },
+  {
+   "name": "Rainbow Six Siege",
+   "year": 2015,
+   "publisher": "Ubisoft",
+   "model": "paid",
+   "perspective": "first",
+   "steam_peak": {
+    "value": 200476,
+    "date": "March 2024",
+    "url": "https://steamcharts.com/app/359550"
+   },
+   "steam_avg_recent": {
+    "value": 55462,
+    "period": "last 30 days",
+    "url": "https://steamcharts.com/app/359550"
+   },
+   "official_players": {
+    "value": 10000000,
+    "kind": "MAU",
+    "date": "Mar 2026",
+    "url": "https://siege.gg/news/ubisoft-reports-over-10-million-unique-active-rainbow-six-siege-players-in-march-2026"
+   },
+   "note": "Siege X (June 2025) added a free tier. Most players are on consoles and Ubisoft Connect, outside Steam.",
+   "note_pt": "O Siege X (junho de 2025) criou um acesso gratuito. A maioria joga no console e no Ubisoft Connect, fora do Steam."
+  },
+  {
+   "name": "Delta Force",
+   "year": 2024,
+   "publisher": "Tencent",
+   "model": "f2p",
+   "perspective": "first",
+   "steam_peak": {
+    "value": 246418,
+    "date": "September 2025",
+    "url": "https://steamcharts.com/app/2507950"
+   },
+   "steam_avg_recent": {
+    "value": 46365,
+    "period": "last 30 days",
+    "url": "https://steamcharts.com/app/2507950"
+   },
+   "official_players": {
+    "value": 50000000,
+    "kind": "DAU",
+    "date": "Mar 2026",
+    "url": "https://kr-asia.com/tencent-says-ai-will-reshape-games-but-evergreen-titles-still-drive-the-business"
+   },
+   "note": "Tencent's figure most likely joins PC and mobile and is mostly China.",
+   "note_pt": "O número da Tencent provavelmente soma PC e celular, e é quase todo da China."
+  },
+  {
+   "name": "Marvel Rivals",
+   "year": 2024,
+   "publisher": "NetEase Games",
+   "model": "f2p",
+   "perspective": "third",
+   "steam_peak": {
+    "value": 642333,
+    "date": "January 2025",
+    "url": "https://steamcharts.com/app/2767030"
+   },
+   "steam_avg_recent": {
+    "value": 48444,
+    "period": "last 30 days",
+    "url": "https://steamcharts.com/app/2767030"
+   },
+   "official_players": {
+    "value": 40000000,
+    "kind": "total players",
+    "date": "Feb 2025",
+    "url": "https://www.videogameschronicle.com/news/marvel-rivals-has-passed-40-million-players-as-netease-reports-net-revenue-of-2-9-billion"
+   }
+  },
+  {
+   "name": "Battlefield 6",
+   "year": 2025,
+   "publisher": "Electronic Arts",
+   "model": "paid",
+   "perspective": "first",
+   "steam_peak": {
+    "value": 656067,
+    "date": "October 2025",
+    "url": "https://steamcharts.com/app/2807960"
+   },
+   "steam_avg_recent": {
+    "value": 22515,
+    "period": "last 30 days",
+    "url": "https://steamcharts.com/app/2807960"
+   },
+   "sales": {
+    "value": 7000000,
+    "date": "first 3 days",
+    "url": "https://www.ea.com/news/battlefield-6-shatters-records"
+   }
+  },
+  {
+   "name": "Overwatch",
+   "year": 2016,
+   "publisher": "Blizzard Entertainment",
+   "model": "f2p",
+   "perspective": "first",
+   "steam_peak": {
+    "value": 164636,
+    "date": "February 2026",
+    "url": "https://steamcharts.com/app/2357570"
+   },
+   "steam_avg_recent": {
+    "value": 42254,
+    "period": "last 30 days",
+    "url": "https://steamcharts.com/app/2357570"
+   },
+   "note": "Called Overwatch 2 from 2022 until February 2026. Most players are on Battle.net and consoles; Blizzard publishes no player counts.",
+   "note_pt": "Chamado Overwatch 2 de 2022 até fevereiro de 2026. A maioria joga no Battle.net e no console; a Blizzard não divulga jogadores."
+  },
+  {
+   "name": "CrossFire",
+   "year": 2007,
+   "publisher": "Smilegate",
+   "model": "f2p",
+   "perspective": "first",
+   "official_players": {
+    "value": 1100000000,
+    "kind": "registered",
+    "date": "Smilegate fact sheet",
+    "url": "https://newsroom.smilegate.com/main/fact_eng.html"
+   },
+   "note": "Most players are in China, through Tencent. Registered accounts, counted since 2007.",
+   "note_pt": "A maioria dos jogadores está na China, pela Tencent. Contas registradas desde 2007."
+  },
+  {
+   "name": "Standoff 2",
+   "year": 2017,
+   "publisher": "Axlebolt",
+   "model": "f2p",
+   "perspective": "first",
+   "official_players": {
+    "value": 300000000,
+    "kind": "downloads",
+    "date": "App Store page",
+    "url": "https://apps.apple.com/app/standoff-2/id1359706682"
+   },
+   "note": "Mobile only. The developer's own figure.",
+   "note_pt": "Só no celular. Número do próprio desenvolvedor."
+  },
+  {
+   "name": "Team Fortress 2",
+   "year": 2007,
+   "publisher": "Valve",
+   "model": "f2p",
+   "perspective": "first",
+   "steam_peak": {
+    "value": 253225,
+    "date": "July 2023",
+    "url": "https://steamcharts.com/app/440"
+   },
+   "steam_avg_recent": {
+    "value": 99519,
+    "period": "last 30 days",
+    "url": "https://steamcharts.com/app/440"
+   }
+  },
+  {
+   "name": "Halo Infinite",
+   "year": 2021,
+   "publisher": "Xbox Game Studios",
+   "model": "f2p",
+   "perspective": "first",
+   "steam_peak": {
+    "value": 256619,
+    "date": "November 2021",
+    "url": "https://steamcharts.com/app/1240440"
+   },
+   "steam_avg_recent": {
+    "value": 1108,
+    "period": "last 30 days",
+    "url": "https://steamcharts.com/app/1240440"
+   },
+   "official_players": {
+    "value": 20000000,
+    "kind": "total players",
+    "date": "Jan 2022",
+    "url": "https://videogameschronicle.com/news/halo-infinite-had-the-biggest-launch-in-series-history-with-over-20-million-players"
+   }
+  }
+ ]
+}

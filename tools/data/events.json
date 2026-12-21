@@ -1,0 +1,3830 @@
+{
+ "valorant": {
+  "champions": [
+   {
+    "page": "VALORANT Champions Tour/2021/Champions",
+    "name": "VALORANT Champions 2021",
+    "year": 2021,
+    "date": "2021-12-12",
+    "location": "Berlin, Germany",
+    "winner": "Acend",
+    "roster": [
+     {
+      "player": "BONECOLD",
+      "page": "BONECOLD",
+      "country": "Finland",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "cNed",
+      "page": "CNed",
+      "country": "Turkey",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Kiles",
+      "page": "Kiles",
+      "country": "Ukraine",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "starxo",
+      "page": "Starxo",
+      "country": "Poland",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "zeek",
+      "page": "Zeek",
+      "country": "Poland",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "zeek",
+      "page": "Zeek",
+      "country": "Poland",
+      "team": "Acend"
+     }
+    ]
+   },
+   {
+    "page": "VCT/2022/Champions",
+    "name": "VALORANT Champions 2022",
+    "year": 2022,
+    "date": "2022-09-18",
+    "location": "Istanbul, Turkey",
+    "winner": "LOUD",
+    "roster": [
+     {
+      "player": "pANcada",
+      "page": "PANcada",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Sacy",
+      "page": "Sacy",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Saadhak",
+      "page": "Saadhak",
+      "country": "Argentina",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "aspas",
+      "page": "Aspas",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Less",
+      "page": "Less",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "aspas",
+      "page": "Aspas",
+      "country": "Brazil",
+      "team": "LOUD"
+     }
+    ]
+   },
+   {
+    "page": "VCT/2023/Champions",
+    "name": "VALORANT Champions 2023",
+    "year": 2023,
+    "date": "2023-08-26",
+    "location": "Los Angeles, United States",
+    "winner": "Evil Geniuses",
+    "roster": [
+     {
+      "player": "Boostio",
+      "page": "Boostio",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Ethan",
+      "page": "Ethan",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "jawgemo",
+      "page": "Jawgemo",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "C0M",
+      "page": "C0M",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Demon1",
+      "page": "Demon1",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Demon1",
+      "page": "Demon1",
+      "country": "United States",
+      "team": "Evil Geniuses"
+     }
+    ]
+   },
+   {
+    "page": "VCT/2024/Champions",
+    "name": "VALORANT Champions 2024",
+    "year": 2024,
+    "date": "2024-08-25",
+    "location": "Seoul, South Korea",
+    "winner": "EDward Gaming",
+    "roster": [
+     {
+      "player": "CHICHOO",
+      "page": "CHICHOO",
+      "country": "China",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "nobody",
+      "page": "Nobody",
+      "country": "China",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "ZmjjKK",
+      "page": "ZmjjKK",
+      "country": "China",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Smoggy",
+      "page": "Smoggy",
+      "country": "China",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "S1Mon",
+      "page": "S1Mon",
+      "country": "Taiwan",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "ZmjjKK",
+      "page": "ZmjjKK",
+      "country": "China",
+      "team": "EDward Gaming"
+     }
+    ]
+   },
+   {
+    "page": "VCT/2025/Champions",
+    "name": "VALORANT Champions 2025",
+    "year": 2025,
+    "date": "2025-10-05",
+    "location": "Paris, France",
+    "winner": "NRG",
+    "roster": [
+     {
+      "player": "Ethan",
+      "page": "Ethan",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "s0m",
+      "page": "S0m",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "mada",
+      "page": "Mada",
+      "country": "Canada",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "brawk",
+      "page": "Brawk",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "skuba",
+      "page": "Skuba",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "brawk",
+      "page": "Brawk",
+      "country": "United States",
+      "team": "NRG"
+     }
+    ]
+   },
+   {
+    "page": "VCT/2026/Champions",
+    "name": "VALORANT Champions 2026",
+    "year": 2026,
+    "date": "2026-10-18",
+    "location": "Shanghai, China",
+    "winner": "LOUD",
+    "roster": [
+     {
+      "player": "lukxo",
+      "page": "Lukxo",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Darker",
+      "page": "Darker",
+      "country": "Colombia",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "erde",
+      "page": "Erde",
+      "country": "Chile",
+      "role": "Captain",
+      "dnp": false
+     },
+     {
+      "player": "tkzin",
+      "page": "Tkzin",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "DaviH",
+      "page": "DaviH",
+      "country": "Portugal",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "erde",
+      "page": "Erde",
+      "country": "Chile",
+      "team": "LOUD"
+     }
+    ]
+   }
+  ],
+  "masters": [
+   {
+    "page": "VALORANT Champions Tour/2021/Stage 2/Masters",
+    "name": "VALORANT Masters Reykjavík 2021",
+    "year": 2021,
+    "date": "2021-05-30",
+    "location": "Reykjavík, Iceland",
+    "winner": "Sentinels",
+    "roster": [
+     {
+      "player": "ShahZaM",
+      "page": "ShahZaM",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "SicK",
+      "page": "SicK",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "zombs",
+      "page": "Zombs",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "dapr",
+      "page": "Dapr",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "TenZ",
+      "page": "TenZ",
+      "country": "Canada",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": []
+   },
+   {
+    "page": "VALORANT Champions Tour/2021/Stage 3/Masters",
+    "name": "VALORANT Masters Berlin 2021",
+    "year": 2021,
+    "date": "2021-09-19",
+    "location": "Berlin, Germany",
+    "winner": "Gambit Esports",
+    "roster": [
+     {
+      "player": "d3ffo",
+      "page": "D3ffo",
+      "country": "Russia",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Chronicle",
+      "page": "Chronicle",
+      "country": "Russia",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "nAts",
+      "page": "NAts",
+      "country": "Russia",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Redgar",
+      "page": "Redgar",
+      "country": "Russia",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Sheydos",
+      "page": "Sheydos",
+      "country": "Russia",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": []
+   },
+   {
+    "page": "VCT/2022/Stage 1/Masters",
+    "name": "VALORANT Masters Reykjavík 2022",
+    "year": 2022,
+    "date": "2022-04-24",
+    "location": "Reykjavík, Iceland",
+    "winner": "OpTic Gaming",
+    "roster": [
+     {
+      "player": "FNS",
+      "page": "FNS",
+      "country": "Canada",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Victor",
+      "page": "Victor",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "crashies",
+      "page": "Crashies",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "yay",
+      "page": "Yay",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Marved",
+      "page": "Marved",
+      "country": "Canada",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": []
+   },
+   {
+    "page": "VCT/2022/Stage 2/Masters",
+    "name": "VALORANT Masters Copenhagen 2022",
+    "year": 2022,
+    "date": "2022-07-24",
+    "location": "Copenhagen, Denmark",
+    "winner": "FunPlus Phoenix",
+    "roster": [
+     {
+      "player": "ANGE1",
+      "page": "ANGE1",
+      "country": "Ukraine",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Shao",
+      "page": "Shao",
+      "country": "Non-representing",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Zyppan",
+      "page": "Zyppan",
+      "country": "Sweden",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "SUYGETSU",
+      "page": "SUYGETSU",
+      "country": "Non-representing",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "ardiis",
+      "page": "Ardiis",
+      "country": "Latvia",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": []
+   },
+   {
+    "page": "VCT/2023/Masters",
+    "name": "VALORANT Masters Tokyo 2023",
+    "year": 2023,
+    "date": "2023-06-25",
+    "location": "Chiba, Japan",
+    "winner": "Fnatic",
+    "roster": [
+     {
+      "player": "Boaster",
+      "page": "Boaster",
+      "country": "United Kingdom",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Derke",
+      "page": "Derke",
+      "country": "Finland",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Alfajer",
+      "page": "Alfajer",
+      "country": "Turkey",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Leo",
+      "page": "Leo",
+      "country": "Sweden",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Chronicle",
+      "page": "Chronicle",
+      "country": "Russia",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": []
+   },
+   {
+    "page": "VCT/2024/Stage 1/Masters",
+    "name": "VALORANT Masters Madrid 2024",
+    "year": 2024,
+    "date": "2024-03-24",
+    "location": "Madrid, Spain",
+    "winner": "Sentinels",
+    "roster": [
+     {
+      "player": "zekken",
+      "page": "Zekken",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Sacy",
+      "page": "Sacy",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "TenZ",
+      "page": "TenZ",
+      "country": "Canada",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "johnqt",
+      "page": "Johnqt",
+      "country": "Morocco",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Zellsis",
+      "page": "Zellsis",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": []
+   },
+   {
+    "page": "VCT/2024/Stage 2/Masters",
+    "name": "VALORANT Masters Shanghai 2024",
+    "year": 2024,
+    "date": "2024-06-09",
+    "location": "Shanghai, China",
+    "winner": "Gen.G Esports",
+    "roster": [
+     {
+      "player": "Meteor",
+      "page": "Meteor",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "t3xture",
+      "page": "T3xture",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Lakia",
+      "page": "Lakia",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Munchkin",
+      "page": "Munchkin",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Karon",
+      "page": "Karon",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": []
+   },
+   {
+    "page": "VCT/2025/Stage 1/Masters",
+    "name": "VALORANT Masters Bangkok 2025",
+    "year": 2025,
+    "date": "2025-03-02",
+    "location": "Bangkok, Thailand",
+    "winner": "T1",
+    "roster": [
+     {
+      "player": "iZu",
+      "page": "IZu",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "stax",
+      "page": "Stax",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Sylvan",
+      "page": "Sylvan",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Meteor",
+      "page": "Meteor",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "BuZz",
+      "page": "BuZz",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Meteor",
+      "page": "Meteor",
+      "country": "South Korea",
+      "team": "T1"
+     }
+    ]
+   },
+   {
+    "page": "VCT/2025/Stage 2/Masters",
+    "name": "VALORANT Masters Toronto 2025",
+    "year": 2025,
+    "date": "2025-06-22",
+    "location": "Toronto, Canada",
+    "winner": "Paper Rex",
+    "roster": [
+     {
+      "player": "d4v41",
+      "page": "D4v41",
+      "country": "Malaysia",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "f0rsakeN",
+      "page": "F0rsakeN",
+      "country": "Indonesia",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "something",
+      "page": "Something",
+      "country": "Russia",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Jinggg",
+      "page": "Jinggg",
+      "country": "Singapore",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "PatMen",
+      "page": "PatMen",
+      "country": "Philippines",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "f0rsakeN",
+      "page": "F0rsakeN",
+      "country": "Indonesia",
+      "team": "Paper Rex"
+     }
+    ]
+   },
+   {
+    "page": "VCT/2026/Stage 1/Masters",
+    "name": "VALORANT Masters Santiago 2026",
+    "year": 2026,
+    "date": "2026-03-15",
+    "location": "Santiago, Chile",
+    "winner": "Nongshim RedForce",
+    "roster": [
+     {
+      "player": "Xross",
+      "page": "Xross",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Rb",
+      "page": "Rb",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Ivy",
+      "page": "Ivy (Korean player)",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Francis",
+      "page": "Francis",
+      "country": "South Korea",
+      "role": "Captain",
+      "dnp": false
+     },
+     {
+      "player": "Dambi",
+      "page": "Dambi",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Dambi",
+      "page": "Dambi",
+      "country": "South Korea",
+      "team": "Nongshim RedForce"
+     }
+    ]
+   },
+   {
+    "page": "VCT/2026/Stage 2/Masters",
+    "name": "VALORANT Masters London 2026",
+    "year": 2026,
+    "date": "2026-06-21",
+    "location": "London, Great Britain",
+    "winner": "Leviatán",
+    "roster": [
+     {
+      "player": "spikeziN",
+      "page": "SpikeziN",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Sato",
+      "page": "Sato",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Neon",
+      "page": "Neon (Argentine player)",
+      "country": "Argentina",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "kiNgg",
+      "page": "KiNgg",
+      "country": "Chile",
+      "role": "Captain",
+      "dnp": false
+     },
+     {
+      "player": "blowz",
+      "page": "Blowz",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Neon",
+      "page": "Neon (Argentine player)",
+      "country": "Argentina",
+      "team": "Leviatán"
+     }
+    ]
+   }
+  ]
+ },
+ "r6": {
+  "invitational": [
+   {
+    "page": "Six Invitational/2017/PC",
+    "name": "Six Invitational 2017",
+    "year": 2017,
+    "date": "2017-02-05",
+    "location": "Montreal, Canada",
+    "winner": "Continuum",
+    "roster": [
+     {
+      "player": "Canadian",
+      "page": "Canadian",
+      "country": "Canada",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Necrox",
+      "page": "Necrox",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Yung",
+      "page": "Yung",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "KingGeorge",
+      "page": "KingGeorge",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "nvK",
+      "page": "NvK",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Canadian",
+      "page": "Canadian",
+      "country": "",
+      "team": "",
+      "award": "SiegeGG's MVP"
+     }
+    ]
+   },
+   {
+    "page": "Six Invitational/2018",
+    "name": "Six Invitational 2018",
+    "year": 2018,
+    "date": "2018-02-18",
+    "location": "Montreal, Canada",
+    "winner": "PENTA Sports",
+    "roster": [
+     {
+      "player": "Goga",
+      "page": "Goga",
+      "country": "Spain",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Fabian",
+      "page": "Fabian",
+      "country": "Sweden",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "jOONAS",
+      "page": "JNSzki",
+      "country": "Finland",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Pengu",
+      "page": "Pengu",
+      "country": "Denmark",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "SHA77E",
+      "page": "SHA77E",
+      "country": "Finland",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Pengu",
+      "page": "Pengu",
+      "country": "",
+      "team": "",
+      "award": "SiegeGG's MVP"
+     }
+    ]
+   },
+   {
+    "page": "Six Invitational/2019",
+    "name": "Six Invitational 2019",
+    "year": 2019,
+    "date": "2019-02-17",
+    "location": "Montreal, Canada",
+    "winner": "G2 Esports",
+    "roster": [
+     {
+      "player": "Pengu",
+      "page": "Pengu",
+      "country": "Denmark",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "jNSzki",
+      "page": "JNSzki",
+      "country": "Finland",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Goga",
+      "page": "Goga",
+      "country": "Spain",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Fabian",
+      "page": "Fabian",
+      "country": "Sweden",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Kantoraketti",
+      "page": "Kantoraketti",
+      "country": "Finland",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Kantoraketti",
+      "page": "Kantoraketti",
+      "country": "",
+      "team": "",
+      "award": "SiegeGG's MVP"
+     }
+    ]
+   },
+   {
+    "page": "Six Invitational/2020",
+    "name": "Six Invitational 2020",
+    "year": 2020,
+    "date": "2020-02-16",
+    "location": "Montreal, Canada",
+    "winner": "Spacestation Gaming",
+    "roster": [
+     {
+      "player": "Thinkingnade",
+      "page": "Thinkingnade",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Bosco",
+      "page": "Bosco",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Rampy",
+      "page": "Rampy",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Fultz",
+      "page": "Fultz",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Canadian",
+      "page": "Canadian",
+      "country": "Canada",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Rampy",
+      "page": "Rampy",
+      "country": "",
+      "team": "",
+      "award": "SiegeGG's MVP"
+     }
+    ]
+   },
+   {
+    "page": "Six Invitational/2021",
+    "name": "Six Invitational 2021",
+    "year": 2021,
+    "date": "2021-05-23",
+    "location": "Paris, France",
+    "winner": "Ninjas in Pyjamas",
+    "roster": [
+     {
+      "player": "Kamikaze",
+      "page": "Kamikaze",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Psycho",
+      "page": "Psycho",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "julio",
+      "page": "Julio",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Muzi",
+      "page": "Muzi",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "pino",
+      "page": "Pino",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Paluh",
+      "page": "Paluh",
+      "country": "",
+      "team": "",
+      "award": "SiegeGG's MVP"
+     }
+    ]
+   },
+   {
+    "page": "Six Invitational/2022",
+    "name": "Six Invitational 2022",
+    "year": 2022,
+    "date": "2022-02-20",
+    "location": "Stockholm, Sweden",
+    "winner": "TSM",
+    "roster": [
+     {
+      "player": "Achieved",
+      "page": "Achieved",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Merc",
+      "page": "Merc",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Beaulo",
+      "page": "Beaulo",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Geometrics",
+      "page": "Geometrics",
+      "country": "Mexico",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Chala",
+      "page": "Chala",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Achieved",
+      "page": "Achieved",
+      "country": "",
+      "team": "",
+      "award": "Tournament MVP"
+     }
+    ]
+   },
+   {
+    "page": "Six Invitational/2023",
+    "name": "Six Invitational 2023",
+    "year": 2023,
+    "date": "2023-02-19",
+    "location": "Montreal, Canada",
+    "winner": "G2 Esports",
+    "roster": [
+     {
+      "player": "Virtue",
+      "page": "Virtue",
+      "country": "Australia",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Alem4o",
+      "page": "Alem4o",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Doki",
+      "page": "Doki",
+      "country": "United Kingdom",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Blurr",
+      "page": "Blurr",
+      "country": "United Kingdom",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Benjamaster",
+      "page": "Benjamaster",
+      "country": "Denmark",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Benjamaster",
+      "page": "Benjamaster",
+      "country": "",
+      "team": "",
+      "award": "Tournament MVP"
+     }
+    ]
+   },
+   {
+    "page": "Six Invitational/2024",
+    "name": "Six Invitational 2024",
+    "year": 2024,
+    "date": "2024-02-25",
+    "location": "São Paulo, Brazil",
+    "winner": "W7m esports",
+    "roster": [
+     {
+      "player": "HerdsZ",
+      "page": "HerdsZ",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Kheyze",
+      "page": "Kheyze",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Jv92",
+      "page": "Jv92",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "FelipoX",
+      "page": "FelipoX",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "nade",
+      "page": "Nade",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Kheyze",
+      "page": "Kheyze",
+      "country": "",
+      "team": "w7m",
+      "award": "Tournament MVP"
+     }
+    ]
+   },
+   {
+    "page": "Six Invitational/2025",
+    "name": "Six Invitational 2025",
+    "year": 2025,
+    "date": "2025-02-16",
+    "location": "Boston, united states",
+    "winner": "FaZe Clan",
+    "roster": [
+     {
+      "player": "Cyber",
+      "page": "Cyber",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "soulz1",
+      "page": "Soulz1",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "VITAKING",
+      "page": "VITAKING",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Handyy",
+      "page": "Handyy",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "KDS",
+      "page": "KDS",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Handyy",
+      "page": "Handyy",
+      "country": "",
+      "team": "FaZe",
+      "award": "Tournament MVP",
+      "flag": "br"
+     }
+    ]
+   },
+   {
+    "page": "Six Invitational/2026",
+    "name": "Six Invitational 2026",
+    "year": 2026,
+    "date": "2026-02-15",
+    "location": "Paris, France",
+    "winner": "FaZe Clan",
+    "roster": [
+     {
+      "player": "VITAKING",
+      "page": "VITAKING",
+      "country": "Brazil",
+      "role": "Captain",
+      "dnp": false
+     },
+     {
+      "player": "soulz1",
+      "page": "Soulz1",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "KDS",
+      "page": "KDS",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Handyy",
+      "page": "Handyy",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Cyber",
+      "page": "Cyber",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Handyy",
+      "page": "Handyy",
+      "country": "",
+      "team": "",
+      "award": "Tournament MVP"
+     }
+    ]
+   }
+  ],
+  "majors": [
+   {
+    "page": "Six Major/2018",
+    "name": "Six Major Paris 2018",
+    "year": 2018,
+    "date": "2018-08-19",
+    "location": "Paris, France",
+    "winner": "G2 Esports",
+    "roster": [
+     {
+      "player": "Pengu",
+      "page": "Pengu",
+      "country": "Denmark",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "jOONAS",
+      "page": "JNSzki",
+      "country": "Finland",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Goga",
+      "page": "Goga",
+      "country": "Spain",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Fabian",
+      "page": "Fabian",
+      "country": "Sweden",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Kantoraketti",
+      "page": "Kantoraketti",
+      "country": "Finland",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Kantoraketti",
+      "page": "Kantoraketti",
+      "country": "",
+      "team": "",
+      "award": "SiegeGG's MVP"
+     }
+    ]
+   },
+   {
+    "page": "Six Major/2019",
+    "name": "Six Major Raleigh 2019",
+    "year": 2019,
+    "date": "2019-08-18",
+    "location": "Raleigh, United States",
+    "winner": "Team Empire",
+    "roster": [
+     {
+      "player": "ShepparD",
+      "page": "ShepparD",
+      "country": "Russia",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "JoyStiCK",
+      "page": "JoyStiCK",
+      "country": "Russia",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "karzheka",
+      "page": "Karzheka",
+      "country": "Estonia",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Scyther",
+      "page": "Scyther",
+      "country": "Russia",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Dan",
+      "page": "Dan",
+      "country": "Russia",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "ShepparD",
+      "page": "ShepparD",
+      "country": "",
+      "team": "",
+      "award": "SiegeGG's MVP"
+     }
+    ]
+   },
+   {
+    "page": "Six Major/2021/Stage 2",
+    "name": "Six Mexico Major 2021",
+    "year": 2021,
+    "date": "2021-08-22",
+    "location": "Mexico City, Mexico",
+    "winner": "Team oNe eSports",
+    "roster": [
+     {
+      "player": "Lagonis",
+      "page": "Lagonis",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "KDS",
+      "page": "KDS",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Neskin",
+      "page": "Neskin",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Alem4o",
+      "page": "Alem4o",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Levy",
+      "page": "Levy",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Levy",
+      "page": "Levy",
+      "country": "",
+      "team": "",
+      "award": "Tournament MVP"
+     }
+    ]
+   },
+   {
+    "page": "Six Major/2021/Stage 3",
+    "name": "Six Sweden Major 2021",
+    "year": 2021,
+    "date": "2021-11-14",
+    "location": "Gävle, Sweden",
+    "winner": "FaZe Clan",
+    "roster": [
+     {
+      "player": "Astro",
+      "page": "Astro",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "cameram4n",
+      "page": "Cameram4n",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Bullet1",
+      "page": "Bullet1",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Cyber",
+      "page": "Cyber",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "soulz1",
+      "page": "Soulz1",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Cyber",
+      "page": "Cyber",
+      "country": "",
+      "team": "",
+      "award": "Tournament MVP"
+     }
+    ]
+   },
+   {
+    "page": "Six Major/2022/Stage 1",
+    "name": "Six Charlotte Major 2022",
+    "year": 2022,
+    "date": "2022-05-22",
+    "location": "Charlotte, US",
+    "winner": "DarkZero Esports",
+    "roster": [
+     {
+      "player": "Hyper",
+      "page": "Hyper",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Ecl9pse",
+      "page": "Ecl9pse",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "njr",
+      "page": "Njr",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Panbazou",
+      "page": "Panbazou",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Canadian",
+      "page": "Canadian",
+      "country": "Canada",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Panbazou",
+      "page": "Panbazou",
+      "country": "",
+      "team": "",
+      "award": "Tournament MVP"
+     }
+    ]
+   },
+   {
+    "page": "Six Major/2022/Stage 2",
+    "name": "Six Berlin Major 2022",
+    "year": 2022,
+    "date": "2022-08-21",
+    "location": "Berlin, Germany",
+    "winner": "Rogue",
+    "roster": [
+     {
+      "player": "Cryn",
+      "page": "Cryn",
+      "country": "Germany",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "LeonGids",
+      "page": "LeonGids",
+      "country": "United Kingdom",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Kantoraketti",
+      "page": "Kantoraketti",
+      "country": "Finland",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Deapek",
+      "page": "Deapek",
+      "country": "Netherlands",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Spoit",
+      "page": "Spoit",
+      "country": "Sweden",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Spoit",
+      "page": "Spoit",
+      "country": "",
+      "team": "",
+      "award": "Tournament MVP"
+     }
+    ]
+   },
+   {
+    "page": "Six Major/2022/Stage 3",
+    "name": "Six Jönköping Major 2022",
+    "year": 2022,
+    "date": "2022-11-27",
+    "location": "Jönköping, Sweden",
+    "winner": "Team BDS",
+    "roster": [
+     {
+      "player": "Renshiro",
+      "page": "Renshiro",
+      "country": "France",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Shaiiko",
+      "page": "Shaiiko",
+      "country": "France",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Elemzje",
+      "page": "Elemzje",
+      "country": "France",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "BriD",
+      "page": "BriD",
+      "country": "France",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "LikEfac",
+      "page": "LikEfac",
+      "country": "France",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Shaiiko",
+      "page": "Shaiiko",
+      "country": "",
+      "team": "",
+      "award": "Tournament MVP"
+     }
+    ]
+   },
+   {
+    "page": "BLAST Major/2023/Stage 1",
+    "name": "BLAST R6 Major Copenhagen 2023",
+    "year": 2023,
+    "date": "2023-05-07",
+    "location": "Copenhagen, Denmark",
+    "winner": "W7m esports",
+    "roster": [
+     {
+      "player": "HerdsZ",
+      "page": "HerdsZ",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Kheyze",
+      "page": "Kheyze",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Jv92",
+      "page": "Jv92",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "FelipoX",
+      "page": "FelipoX",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "nade",
+      "page": "Nade",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "HerdsZ",
+      "page": "HerdsZ",
+      "country": "",
+      "team": "",
+      "award": "Tournament MVP"
+     }
+    ]
+   },
+   {
+    "page": "BLAST Major/2023/Stage 2",
+    "name": "BLAST R6 Major Atlanta 2023",
+    "year": 2023,
+    "date": "2023-11-12",
+    "location": "Atlanta, USA",
+    "winner": "W7m esports",
+    "roster": [
+     {
+      "player": "HerdsZ",
+      "page": "HerdsZ",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Kheyze",
+      "page": "Kheyze",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Jv92",
+      "page": "Jv92",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "FelipoX",
+      "page": "FelipoX",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "nade",
+      "page": "Nade",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "HerdsZ",
+      "page": "HerdsZ",
+      "country": "",
+      "team": "w7m",
+      "award": "Tournament MVP",
+      "flag": "br"
+     }
+    ]
+   },
+   {
+    "page": "BLAST Major/2024/Stage 1",
+    "name": "BLAST R6 Major Manchester 2024",
+    "year": 2024,
+    "date": "2024-05-26",
+    "location": "Manchester, United Kingdom",
+    "winner": "Beastcoast",
+    "roster": [
+     {
+      "player": "dfuzr",
+      "page": "Dfuzr",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Gaveni",
+      "page": "Gaveni",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Gunnar",
+      "page": "Gunnar",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Hotancold",
+      "page": "Hotancold",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "SpiriTz",
+      "page": "Spiritz",
+      "country": "Canada",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Gunnar",
+      "page": "Gunnar",
+      "country": "",
+      "team": "beastcoast",
+      "award": "Tournament MVP",
+      "flag": "us"
+     }
+    ]
+   },
+   {
+    "page": "BLAST Major/2024/Stage 2",
+    "name": "BLAST R6 Major Montreal 2024",
+    "year": 2024,
+    "date": "2024-11-17",
+    "location": "Montreal, Canada",
+    "winner": "W7m esports",
+    "roster": [
+     {
+      "player": "d4sh",
+      "page": "Dash",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Dodez",
+      "page": "Dodez",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Dotz",
+      "page": "Dotz",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "L0BIN",
+      "page": "L0BIN",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "volpz",
+      "page": "Volpz",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Dodez",
+      "page": "Dodez",
+      "country": "",
+      "team": "w7m esports",
+      "award": "Tournament MVP",
+      "flag": "Brazil"
+     }
+    ]
+   },
+   {
+    "page": "BLAST Major/2025",
+    "name": "BLAST R6 Major Munich 2025",
+    "year": 2025,
+    "date": "2025-11-16",
+    "location": "Munich, Germany",
+    "winner": "M80",
+    "roster": [
+     {
+      "player": "Kyno",
+      "page": "Kyno",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "dfuzr",
+      "page": "Dfuzr",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Gunnar",
+      "page": "Gunnar",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Gaveni",
+      "page": "Gaveni",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Hotancold",
+      "page": "Hotancold",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Solotov",
+      "page": "Solotov",
+      "country": "",
+      "team": "Team Falcons",
+      "award": "SiegeGG's MVP",
+      "flag": "turkey"
+     }
+    ]
+   },
+   {
+    "page": "BLAST Major/2026/May",
+    "name": "BLAST R6 Major Salt Lake City 2026",
+    "year": 2026,
+    "date": "2026-05-17",
+    "location": "Salt Lake City, United States",
+    "winner": "DarkZero",
+    "roster": [
+     {
+      "player": "Nuers",
+      "page": "Nuers",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "J9O",
+      "page": "J9O",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Fultz",
+      "page": "Fultz",
+      "country": "United States",
+      "role": "Captain",
+      "dnp": false
+     },
+     {
+      "player": "njr",
+      "page": "Njr",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Kyno",
+      "page": "Kyno",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "njr",
+      "page": "njr",
+      "country": "",
+      "team": "DarkZero",
+      "award": "Tournament MVP",
+      "flag": "us"
+     }
+    ]
+   },
+   {
+    "page": "BLAST Major/2026/November",
+    "name": "BLAST R6 Major Osaka 2026",
+    "year": 2026,
+    "date": "2026-11-15",
+    "location": "Osaka, Japan",
+    "winner": "FaZe Clan",
+    "roster": [
+     {
+      "player": "VITAKING",
+      "page": "VITAKING",
+      "country": "Brazil",
+      "role": "Captain",
+      "dnp": false
+     },
+     {
+      "player": "Handyy",
+      "page": "Handyy",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Cyber",
+      "page": "Cyber",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "KDS",
+      "page": "KDS",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "soulz1",
+      "page": "Soulz1",
+      "country": "Brazil",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Cyber",
+      "page": "Cyber",
+      "country": "",
+      "team": "Faze Clan",
+      "award": "Tournament MVP",
+      "flag": "br"
+     }
+    ]
+   }
+  ]
+ },
+ "cod": {
+  "champs": [
+   {
+    "page": "Call of Duty Championship/2013",
+    "name": "Call of Duty Championship 2013",
+    "year": 2013,
+    "date": "2013-04-07",
+    "location": "Los Angeles, United States",
+    "winner": "Fariko Impact",
+    "roster": [
+     {
+      "player": "KiLLa",
+      "page": "KiLLa",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "MiRx",
+      "page": "MiRx",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Parasite",
+      "page": "Parasite",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Karma",
+      "page": "Karma",
+      "country": "Canada",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": []
+   },
+   {
+    "page": "Call of Duty Championship/2014",
+    "name": "Call of Duty Championship 2014",
+    "year": 2014,
+    "date": "2014-03-30",
+    "location": "Los Angeles |venue=Los Angeles Convention Center, United States",
+    "winner": "Complexity Gaming",
+    "roster": [
+     {
+      "player": "ACHES",
+      "page": "ACHES",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "TeePee",
+      "page": "TeePee",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Crimsix",
+      "page": "Crimsix",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Karma",
+      "page": "Karma",
+      "country": "Canada",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": []
+   },
+   {
+    "page": "Call of Duty Championship/2015",
+    "name": "Call of Duty Championship 2015",
+    "year": 2015,
+    "date": "2015-03-29",
+    "location": "Los Angeles, United States",
+    "winner": "Denial Esports",
+    "roster": [
+     {
+      "player": "Crowder",
+      "page": "Crowder",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Attach",
+      "page": "Attach",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Clayster",
+      "page": "Clayster",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "JKap",
+      "page": "JKap",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Clayster",
+      "page": "Clayster",
+      "country": "United States",
+      "team": "Denial Esports"
+     }
+    ]
+   },
+   {
+    "page": "Call of Duty World League/2016/Championship",
+    "name": "Call of Duty World League Championship 2016",
+    "year": 2016,
+    "date": "2016-09-04",
+    "location": "Inglewood, United States",
+    "winner": "ENVY",
+    "roster": [
+     {
+      "player": "JKap",
+      "page": "JKap",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "SlasheR",
+      "page": "SlasheR",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Apathy",
+      "page": "Apathy",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "John",
+      "page": "John",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "John",
+      "page": "John",
+      "country": "United States",
+      "team": "Team EnVyUs"
+     }
+    ]
+   },
+   {
+    "page": "Call of Duty World League/2017/Championship",
+    "name": "Call of Duty World League Championship 2017",
+    "year": 2017,
+    "date": "2017-08-13",
+    "location": "Orlando, United States",
+    "winner": "OpTic Gaming",
+    "roster": [
+     {
+      "player": "Scump",
+      "page": "Scump",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "FormaL",
+      "page": "FormaL",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Crimsix",
+      "page": "Crimsix",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Karma",
+      "page": "Karma",
+      "country": "Canada",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "FormaL",
+      "page": "FormaL",
+      "country": "United States",
+      "team": "OpTic Gaming"
+     }
+    ]
+   },
+   {
+    "page": "Call of Duty World League/2018/Championship",
+    "name": "Call of Duty World League Championship 2018",
+    "year": 2018,
+    "date": "2018-08-19",
+    "location": "Columbus, United States",
+    "winner": "Evil Geniuses",
+    "roster": [
+     {
+      "player": "ACHES",
+      "page": "ACHES",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Apathy",
+      "page": "Apathy",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Assault",
+      "page": "Assault",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "SiLLY",
+      "page": "SiLLY",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Assault",
+      "page": "Assault",
+      "country": "United States",
+      "team": "Evil Geniuses"
+     }
+    ]
+   },
+   {
+    "page": "Call of Duty World League/2019/Championship",
+    "name": "Call of Duty World League Championship 2019",
+    "year": 2019,
+    "date": "2019-08-18",
+    "location": "Los Angeles, United States",
+    "winner": "EUnited",
+    "roster": [
+     {
+      "player": "Arcitys",
+      "page": "Arcitys",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Prestinni",
+      "page": "Prestinni",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Clayster",
+      "page": "Clayster",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Simp",
+      "page": "Simp",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "aBeZy",
+      "page": "ABeZy",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Simp",
+      "page": "Simp",
+      "country": "United States",
+      "team": "eUnited"
+     }
+    ]
+   },
+   {
+    "page": "Call of Duty League/Season 1/Playoffs",
+    "name": "Call of Duty League 2020: Playoffs",
+    "year": 2020,
+    "date": "2020-08-30",
+    "location": "World",
+    "winner": "Dallas Empire",
+    "roster": [
+     {
+      "player": "Clayster",
+      "page": "Clayster",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Shotzzy",
+      "page": "Shotzzy",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Huke",
+      "page": "Huke",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "iLLeY",
+      "page": "ILLeY",
+      "country": "Canada",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Crimsix",
+      "page": "Crimsix",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Crimsix",
+      "page": "Crimsix",
+      "country": "United States",
+      "team": "Dallas Empire"
+     }
+    ]
+   },
+   {
+    "page": "Call of Duty League/Season 2/Playoffs",
+    "name": "Call of Duty League 2021: Playoffs",
+    "year": 2021,
+    "date": "2021-08-22",
+    "location": "United States|city=Los Angeles",
+    "winner": "Atlanta FaZe",
+    "roster": [
+     {
+      "player": "aBeZy",
+      "page": "ABeZy",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Simp",
+      "page": "Simp",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Cellium",
+      "page": "Cellium",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Arcitys",
+      "page": "Arcitys",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "aBeZy",
+      "page": "ABeZy",
+      "country": "United States",
+      "team": "Atlanta FaZe"
+     }
+    ]
+   },
+   {
+    "page": "Call of Duty League/Season 3/Playoffs",
+    "name": "Call of Duty League 2022: Playoffs",
+    "year": 2022,
+    "date": "2022-08-07",
+    "location": "United States|city=Los Angeles",
+    "winner": "Los Angeles Thieves",
+    "roster": [
+     {
+      "player": "Drazah",
+      "page": "Drazah",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Envoy",
+      "page": "Envoy",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Kenny",
+      "page": "Kenny",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Octane",
+      "page": "Octane",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Kenny",
+      "page": "Kenny",
+      "country": "United States",
+      "team": "Los Angeles Thieves"
+     }
+    ]
+   },
+   {
+    "page": "Call of Duty League/Season 4/Playoffs",
+    "name": "Call of Duty League 2023: Playoffs",
+    "year": 2023,
+    "date": "2023-06-18",
+    "location": "United States|city=Las Vegas",
+    "winner": "New York Subliners",
+    "roster": [
+     {
+      "player": "HyDra",
+      "page": "HyDra",
+      "country": "France",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "KiSMET",
+      "page": "KiSMET",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Priestahh",
+      "page": "Priestahh",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Skyz",
+      "page": "Skyz",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "KiSMET",
+      "page": "KiSMET",
+      "country": "United States",
+      "team": "New York Subliners"
+     }
+    ]
+   },
+   {
+    "page": "Call of Duty League/Season 5/Playoffs",
+    "name": "Call of Duty League 2024: Playoffs",
+    "year": 2024,
+    "date": "2024-07-21",
+    "location": "United States|city=Allen",
+    "winner": "OpTic Texas",
+    "roster": [
+     {
+      "player": "Dashy",
+      "page": "Dashy",
+      "country": "Canada",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Kenny",
+      "page": "Kenny",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Pred",
+      "page": "Pred",
+      "country": "Australia",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Shotzzy",
+      "page": "Shotzzy",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Shotzzy",
+      "page": "Shotzzy",
+      "country": "United States",
+      "team": "OpTic Texas"
+     }
+    ]
+   },
+   {
+    "page": "Call of Duty League/Season 6/Playoffs",
+    "name": "Call of Duty League 2025: Playoffs",
+    "year": 2025,
+    "date": "2025-06-29",
+    "location": "Canada|city=Kitchener",
+    "winner": "OpTic Texas",
+    "roster": [
+     {
+      "player": "Dashy",
+      "page": "Dashy",
+      "country": "Canada",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Huke",
+      "page": "Huke",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Mercules",
+      "page": "Mercules",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Shotzzy",
+      "page": "Shotzzy",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Mercules",
+      "page": "Mercules",
+      "country": "United States",
+      "team": "OpTic Texas"
+     }
+    ]
+   },
+   {
+    "page": "Call of Duty League/Season 7/Playoffs",
+    "name": "Call of Duty League 2026: Playoffs",
+    "year": 2026,
+    "date": "2026-07-19",
+    "location": "Las Vegas, Nevada, United States",
+    "winner": "FaZe Vegas",
+    "roster": [
+     {
+      "player": "04",
+      "page": "04",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Abuzah",
+      "page": "Abuzah",
+      "country": "Belgium",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Drazah",
+      "page": "Drazah",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Simp",
+      "page": "Simp",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": [
+     {
+      "player": "Simp",
+      "page": "Simp",
+      "country": "United States",
+      "team": "FaZe Vegas"
+     }
+    ]
+   }
+  ]
+ },
+ "ow": {
+  "league": [
+   {
+    "page": "Overwatch League/2018/Playoffs",
+    "name": "Overwatch League 2018 - Season Playoffs",
+    "year": 2018,
+    "date": "2018-07-28",
+    "location": "Los Angeles, United States",
+    "winner": "London Spitfire",
+    "roster": [
+     {
+      "player": "birdring",
+      "page": "Birdring",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Profit",
+      "page": "Profit",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Gesture",
+      "page": "Gesture",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Closer",
+      "page": "Closer",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Bdosin",
+      "page": "Bdosin",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "NUS",
+      "page": "NUS",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Fury",
+      "page": "Fury",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": []
+   },
+   {
+    "page": "Overwatch League/2019/Playoffs",
+    "name": "Overwatch League 2019 - Playoffs",
+    "year": 2019,
+    "date": "2019-09-29",
+    "location": "Los Angeles, CA, United States",
+    "winner": "San Francisco Shock",
+    "roster": [
+     {
+      "player": "Architect",
+      "page": "Architect",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "sinatraa",
+      "page": "Sinatraa",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Rascal",
+      "page": "Rascal",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Striker",
+      "page": "Striker",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "ChoiHyoBin",
+      "page": "ChoiHyoBin",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "smurf",
+      "page": "Smurf",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "moth",
+      "page": "Moth",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Viol2t",
+      "page": "Viol2t",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [
+     {
+      "player": "Nevix",
+      "page": "Nevix",
+      "country": "Sweden",
+      "role": "DNP",
+      "dnp": true
+     },
+     {
+      "player": "super",
+      "page": "Super",
+      "country": "United States",
+      "role": "DNP",
+      "dnp": true
+     }
+    ],
+    "mvp": []
+   },
+   {
+    "page": "Overwatch League/2020/Playoffs",
+    "name": "Overwatch League 2020 - Playoffs - Grand Finals",
+    "year": 2020,
+    "date": "2020-10-10",
+    "location": "World",
+    "winner": "San Francisco Shock",
+    "roster": [
+     {
+      "player": "Striker",
+      "page": "Striker",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "ANS",
+      "page": "ANS",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "super",
+      "page": "Super",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "ChoiHyoBin",
+      "page": "ChoiHyoBin",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "smurf",
+      "page": "Smurf",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "moth",
+      "page": "Moth",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Viol2t",
+      "page": "Viol2t",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [
+     {
+      "player": "Rascal",
+      "page": "Rascal",
+      "country": "South Korea",
+      "role": "DNP",
+      "dnp": true
+     },
+     {
+      "player": "Ta1yo",
+      "page": "Ta1yo",
+      "country": "Japan",
+      "role": "DNP",
+      "dnp": true
+     },
+     {
+      "player": "Twilight",
+      "page": "Twilight",
+      "country": "South Korea",
+      "role": "DNP",
+      "dnp": true
+     }
+    ],
+    "mvp": []
+   },
+   {
+    "page": "Overwatch League/2021/Playoffs",
+    "name": "Overwatch League 2021 - Playoffs",
+    "year": 2021,
+    "date": "2021-09-25",
+    "location": "World",
+    "winner": "Shanghai Dragons",
+    "roster": [
+     {
+      "player": "LIP",
+      "page": "LIP",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Fleta",
+      "page": "Fleta",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Fate",
+      "page": "Fate",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Void",
+      "page": "Void",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "LeeJaeGon",
+      "page": "LeeJaeGon",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Izayaki",
+      "page": "Izayaki",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [
+     {
+      "player": "WhoRU",
+      "page": "WhoRU",
+      "country": "South Korea",
+      "role": "DNP",
+      "dnp": true
+     },
+     {
+      "player": "Develop",
+      "page": "Develop",
+      "country": "South Korea",
+      "role": "DNP",
+      "dnp": true
+     },
+     {
+      "player": "Molly",
+      "page": "He Chengzhi",
+      "country": "China",
+      "role": "DNP",
+      "dnp": true
+     }
+    ],
+    "mvp": [
+     {
+      "player": "LIP",
+      "page": "LIP",
+      "country": "",
+      "team": "shd",
+      "award": "Grand Finals MVP",
+      "flag": "kr"
+     }
+    ]
+   },
+   {
+    "page": "Overwatch League/2022/Playoffs",
+    "name": "Overwatch League 2022 - Playoffs",
+    "year": 2022,
+    "date": "2022-11-04",
+    "location": "Anaheim, CA, United States",
+    "winner": "Dallas Fuel",
+    "roster": [
+     {
+      "player": "Edison",
+      "page": "Edison",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Sp9rk1e",
+      "page": "Sp9rk1e",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Fearless",
+      "page": "Fearless",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "ChiYo",
+      "page": "ChiYo",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Fielder",
+      "page": "Fielder",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [
+     {
+      "player": "guriyo",
+      "page": "Guriyo",
+      "country": "South Korea",
+      "role": "DNP",
+      "dnp": true
+     },
+     {
+      "player": "Doha",
+      "page": "Doha",
+      "country": "South Korea",
+      "role": "DNP",
+      "dnp": true
+     },
+     {
+      "player": "Hanbin",
+      "page": "Hanbin",
+      "country": "South Korea",
+      "role": "DNP",
+      "dnp": true
+     }
+    ],
+    "mvp": []
+   },
+   {
+    "page": "Overwatch League/2023/Playoffs",
+    "name": "Overwatch League 2023 - Playoffs",
+    "year": 2023,
+    "date": "2023-10-01",
+    "location": "Toronto, Canada",
+    "winner": "Florida Mayhem",
+    "roster": [
+     {
+      "player": "MER1T",
+      "page": "MER1T",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Checkmate",
+      "page": "Checkmate",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "SOMEONE",
+      "page": "Someone",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "CH0R0NG",
+      "page": "CH0R0NG",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Rupal",
+      "page": "Rupal",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [
+     {
+      "player": "WhoRU",
+      "page": "WhoRU",
+      "country": "South Korea",
+      "role": "DNP",
+      "dnp": true
+     },
+     {
+      "player": "MAKA",
+      "page": "MAKA",
+      "country": "South Korea",
+      "role": "DNP",
+      "dnp": true
+     }
+    ],
+    "mvp": [
+     {
+      "player": "MER1T",
+      "page": "MER1T",
+      "country": "",
+      "team": "FLA",
+      "award": "Grand Finals MVP",
+      "flag": "kr"
+     }
+    ]
+   },
+   {
+    "page": "Overwatch Champions Series/2024/World Finals",
+    "name": "Overwatch Champions Series 2024 World Finals",
+    "year": 2024,
+    "date": "2024-11-24",
+    "location": "Stockholm, Sweden",
+    "winner": "Team Falcons",
+    "roster": [
+     {
+      "player": "Happy",
+      "page": "Happy",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Proper",
+      "page": "Proper",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Stalk3r",
+      "page": "Stalk3r",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "smurf",
+      "page": "Smurf",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Hanbin",
+      "page": "Hanbin",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "ChiYo",
+      "page": "ChiYo",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Fielder",
+      "page": "Fielder",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [
+     {
+      "player": "SirMajed",
+      "page": "SirMajed",
+      "country": "Saudi Arabia",
+      "role": "DNP",
+      "dnp": true
+     }
+    ],
+    "mvp": [
+     {
+      "player": "Stalk3r",
+      "page": "Stalk3r",
+      "country": "",
+      "team": "Team Falcons",
+      "award": "Tournament MVP",
+      "flag": "kr"
+     }
+    ]
+   },
+   {
+    "page": "Overwatch Champions Series/2025/World Finals",
+    "name": "Overwatch Champions Series 2025 World Finals",
+    "year": 2025,
+    "date": "2025-11-30",
+    "location": "Stockholm, Sweden",
+    "winner": "Twisted Minds",
+    "roster": [
+     {
+      "player": "Quartz",
+      "page": "Quartz",
+      "country": "Saudi Arabia",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Youbi",
+      "page": "Youbi",
+      "country": "Saudi Arabia",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Seicoe",
+      "page": "Seicoe",
+      "country": "Austria",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "TVNT",
+      "page": "TVNT",
+      "country": "Saudi Arabia",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "FunnyAstro",
+      "page": "FunnyAstro",
+      "country": "United Kingdom",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Simple",
+      "page": "Simple",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [
+     {
+      "player": "KSAA",
+      "page": "KSAA",
+      "country": "Saudi Arabia",
+      "role": "DNP",
+      "dnp": true
+     }
+    ],
+    "mvp": [
+     {
+      "player": "Quartz",
+      "page": "Quartz",
+      "country": "Saudi Arabia",
+      "team": "Twisted Minds"
+     }
+    ]
+   },
+   {
+    "page": "Overwatch Champions Series/2026/World Finals",
+    "name": "Overwatch Champions Series 2026 World Finals",
+    "year": 2026,
+    "date": "2026-12-06",
+    "location": "Guangzhou, China",
+    "winner": "T1",
+    "roster": [
+     {
+      "player": "Proud",
+      "page": "Proud",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "ZEST",
+      "page": "ZEST",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "DONGHAK",
+      "page": "DONGHAK",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "skewed",
+      "page": "Skewed",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Bliss",
+      "page": "Bliss",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [
+     {
+      "player": "Jasm1ne",
+      "page": "Jasm1ne",
+      "country": "South Korea",
+      "role": "DNP",
+      "dnp": true
+     }
+    ],
+    "mvp": [
+     {
+      "player": "Proud",
+      "page": "Proud",
+      "country": "South Korea",
+      "team": "T1"
+     }
+    ]
+   }
+  ],
+  "worldcup": [
+   {
+    "page": "Overwatch World Cup/2016",
+    "name": "Overwatch World Cup 2016",
+    "year": 2016,
+    "date": "2016-11-05",
+    "location": "Anaheim, CA, United States",
+    "winner": "South Korea",
+    "roster": [
+     {
+      "player": "Miro",
+      "page": "Miro",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "zunba",
+      "page": "Zunba",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Ryujehong",
+      "page": "Ryujehong",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "EscA",
+      "page": "EscA",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "TaiRong",
+      "page": "TaiRong",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "ArHaN",
+      "page": "ArHaN",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": []
+   },
+   {
+    "page": "Overwatch World Cup/2017",
+    "name": "Overwatch World Cup 2017",
+    "year": 2017,
+    "date": "2017-11-04",
+    "location": "Anaheim, CA, United States",
+    "winner": "South Korea",
+    "roster": [
+     {
+      "player": "Saebyeolbe",
+      "page": "Saebyeolbe",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Fl0w3R",
+      "page": "Fl0w3R",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Mano",
+      "page": "Mano",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "ryujehong",
+      "page": "Ryujehong",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "tobi",
+      "page": "Tobi",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "zunba",
+      "page": "Zunba",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": []
+   },
+   {
+    "page": "Overwatch World Cup/2018",
+    "name": "Overwatch World Cup 2018",
+    "year": 2018,
+    "date": "2018-11-03",
+    "location": "Anaheim, United States",
+    "winner": "South Korea",
+    "roster": [
+     {
+      "player": "Fleta",
+      "page": "Fleta",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Libero",
+      "page": "Libero",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Carpe",
+      "page": "Carpe",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Fate",
+      "page": "Fate",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "JJoNak",
+      "page": "JJoNak",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Anamo",
+      "page": "Anamo",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Fury",
+      "page": "Fury",
+      "country": "South Korea",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": []
+   },
+   {
+    "page": "Overwatch World Cup/2019",
+    "name": "Overwatch World Cup 2019",
+    "year": 2019,
+    "date": "2019-11-02",
+    "location": "Anaheim, United States",
+    "winner": "United States",
+    "roster": [
+     {
+      "player": "Corey",
+      "page": "Corey",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "KSF",
+      "page": "KSF",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "sinatraa",
+      "page": "Sinatraa",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "SPACE",
+      "page": "SPACE",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "super",
+      "page": "Super",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "moth",
+      "page": "Moth",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Rawkus",
+      "page": "Rawkus",
+      "country": "United States",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": []
+   },
+   {
+    "page": "Overwatch World Cup/2023",
+    "name": "Overwatch World Cup 2023",
+    "year": 2023,
+    "date": "2023-11-04",
+    "location": "Anaheim, CA, United States",
+    "winner": "Saudi Arabia",
+    "roster": [
+     {
+      "player": "Youbi",
+      "page": "Youbi",
+      "country": "Saudi Arabia",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Quartz",
+      "page": "Quartz",
+      "country": "Saudi Arabia",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "KSAA",
+      "page": "KSAA",
+      "country": "Saudi Arabia",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "Haku",
+      "page": "Haku (Saudi Arabian player)",
+      "country": "Saudi Arabia",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "SirMajed",
+      "page": "SirMajed",
+      "country": "Saudi Arabia",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "One",
+      "page": "One",
+      "country": "Saudi Arabia",
+      "role": "",
+      "dnp": false
+     },
+     {
+      "player": "LBBD7",
+      "page": "LBBD7",
+      "country": "Saudi Arabia",
+      "role": "",
+      "dnp": false
+     }
+    ],
+    "excluded": [],
+    "mvp": []
+   }
+  ]
+ }
+}

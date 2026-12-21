@@ -1,0 +1,49 @@
+{
+ "_note": "VALORANT has no HLTV-style reference ranking and VLR.gg publishes no annual list (its 'Top 20' pages are forum threads). bo3.gg's year-end Top 20 (published 30 December) is the only complete, ordered yearly list found; Sheep Esports' 2026 list is a panel vote of players at Champions. Teams left blank where the article does not name them.",
+ "bo3": {
+  "2024": {"url": "https://bo3.gg/valorant/articles/top-20-best-valorant-players-in-2024", "published": "2024-12-30", "list": [
+   {"pos": 1, "player": "ZmjjKK", "team": "EDward Gaming"}, {"pos": 2, "player": "aspas", "team": "Leviatán"},
+   {"pos": 3, "player": "t3xture", "team": "Gen.G"}, {"pos": 4, "player": "zekken", "team": "Sentinels"},
+   {"pos": 5, "player": "Meteor", "team": "Gen.G"}, {"pos": 6, "player": "Derke", "team": "Fnatic"},
+   {"pos": 7, "player": "Jinggg", "team": "Paper Rex"}, {"pos": 8, "player": "something", "team": "Paper Rex"},
+   {"pos": 9, "player": "benjyfishy", "team": "Team Heretics"}, {"pos": 10, "player": "Alfajer", "team": "Fnatic"},
+   {"pos": 11, "player": "RieNs", "team": "Team Heretics"}, {"pos": 12, "player": "CHICHOO", "team": "EDward Gaming"},
+   {"pos": 13, "player": "Chronicle", "team": "Fnatic"}, {"pos": 14, "player": "TenZ", "team": "Sentinels"},
+   {"pos": 15, "player": "Karon", "team": "Gen.G"}, {"pos": 16, "player": "f0rsakeN", "team": "Paper Rex"},
+   {"pos": 17, "player": "MiniBoo", "team": "Team Heretics"}, {"pos": 18, "player": "leaf", "team": "G2 Esports"},
+   {"pos": 19, "player": "Smoggy", "team": "EDward Gaming"}, {"pos": 20, "player": "Munchkin", "team": "Gen.G"}]},
+  "2025": {"url": "https://bo3.gg/valorant/articles/chronicle-named-player-of-the-year", "published": "2025-12-30", "list": [
+   {"pos": 1, "player": "Chronicle", "team": "Fnatic"}, {"pos": 2, "player": "kaajak", "team": "Fnatic"},
+   {"pos": 3, "player": "Alfajer", "team": "Fnatic"}, {"pos": 4, "player": "t3xture", "team": ""},
+   {"pos": 5, "player": "f0rsakeN", "team": ""}, {"pos": 6, "player": "brawk", "team": "NRG"},
+   {"pos": 7, "player": "Spring", "team": "Wolves Esports"}, {"pos": 8, "player": "Meteor", "team": "T1"},
+   {"pos": 9, "player": "Wo0t", "team": ""}, {"pos": 10, "player": "Jinggg", "team": ""},
+   {"pos": 11, "player": "leaf", "team": ""}, {"pos": 12, "player": "Derke", "team": ""},
+   {"pos": 13, "player": "something", "team": "Paper Rex"}, {"pos": 14, "player": "skuba", "team": ""},
+   {"pos": 15, "player": "crashies", "team": ""}, {"pos": 16, "player": "ZmjjKK", "team": "EDward Gaming"},
+   {"pos": 17, "player": "RieNs", "team": ""}, {"pos": 18, "player": "zekken", "team": ""},
+   {"pos": 19, "player": "d4v41", "team": "Paper Rex"}, {"pos": 20, "player": "mada", "team": "NRG"}]}
+ },
+ "sheep": {
+  "2026": {"url": "https://www.sheepesports.com/en/articles/top-20-players-at-valorant-champions-2026/en", "published": "2026-09-22", "list": [
+   {"pos": 1, "player": "something", "team": "Paper Rex"}, {"pos": 2, "player": "Asuna", "team": "100 Thieves"},
+   {"pos": 3, "player": "N4RRATE", "team": "Karmine Corp"}, {"pos": 4, "player": "lukxo", "team": "LOUD"},
+   {"pos": 5, "player": "f0rsakeN", "team": "Paper Rex"}, {"pos": 6, "player": "erde", "team": "LOUD"},
+   {"pos": 7, "player": "ZmjjKK", "team": "EDward Gaming"}, {"pos": 8, "player": "Dambi", "team": "Nongshim RedForce"},
+   {"pos": 9, "player": "nAts", "team": "Team Liquid"}, {"pos": 10, "player": "brawk", "team": "NRG"},
+   {"pos": 11, "player": "Cryocells", "team": "100 Thieves"}, {"pos": 12, "player": "Jinggg", "team": "Paper Rex"},
+   {"pos": 13, "player": "Francis", "team": "Nongshim RedForce"}, {"pos": 14, "player": "Chronicle", "team": "Team Vitality"},
+   {"pos": 15, "player": "s0pp", "team": "FUT Esports"}, {"pos": 16, "player": "slowly", "team": "TYLOO"},
+   {"pos": 17, "player": "keiko", "team": "NRG"}, {"pos": 18, "player": "d4v41", "team": "Paper Rex"},
+   {"pos": 19, "player": "Sayonara", "team": "Team Vitality"}, {"pos": 20, "player": "trent", "team": "G2 Esports"}]}
+ },
+ "vct_awards": {
+  "_note": "Riot's official VCT Season Awards: one Player of the Year per international league (no global award).",
+  "2025": {"url": "https://www.thespike.gg/valorant/news/2025-vct-season-awards-winners/7325", "list": [
+   {"region": "Americas", "player": "aspas", "team": ""}, {"region": "EMEA", "player": "kaajak", "team": ""},
+   {"region": "Pacific", "player": "f0rsakeN", "team": ""}, {"region": "China", "player": "whzy", "team": ""}]},
+  "2026": {"url": "https://www.thespike.gg/valorant/news/all-2026-vct-awards-winners-the-best-players-of-the-year-are-here/9373", "list": [
+   {"region": "Americas", "player": "erde", "team": "LOUD"}, {"region": "EMEA", "player": "marteen", "team": "Gentle Mates"},
+   {"region": "Pacific", "player": "Dambi", "team": "Nongshim RedForce"}, {"region": "China", "player": "slowly", "team": "TYLOO"}]}
+ }
+}

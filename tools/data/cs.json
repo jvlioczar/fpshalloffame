@@ -1,0 +1,6431 @@
+{
+ "game": "cs",
+ "flags": {
+  "ZywOo": "fr",
+  "s1mple": "ua",
+  "dev1ce": "dk",
+  "donk": "ru",
+  "GeT_RiGhT": "se",
+  "kennyS": "fr",
+  "NiKo": "ba",
+  "f0rest": "se",
+  "coldzera": "br",
+  "GuardiaN": "sk",
+  "Snax": "pl",
+  "m0NESY": "ru",
+  "olofmeister": "se",
+  "ropz": "ee",
+  "KRIMZ": "se",
+  "NAF": "ca",
+  "NBK-": "fr",
+  "shox": "fr",
+  "flusha": "se",
+  "Happy": "fr",
+  "FalleN": "br",
+  "EliGE": "us",
+  "sh1ro": "ru",
+  "rain": "no",
+  "JW": "se",
+  "pashaBiceps": "pl",
+  "Brehze": "us",
+  "yuurih": "br",
+  "HObbit": "kz",
+  "Ax1Le": "ru",
+  "Jame": "ru",
+  "broky": "lv",
+  "latto": "br",
+  "KSCERATO": "br",
+  "molodoy": "kz",
+  "Xizt": "se",
+  "Dosia": "ru",
+  "kioShiMa": "fr",
+  "flamie": "ru",
+  "NEO": "pl",
+  "k0nfig": "dk",
+  "Stewie2K": "us",
+  "oskar": "cz",
+  "Magisk": "dk",
+  "Twistzz": "ca",
+  "dupreeh": "dk",
+  "CeRq": "bg",
+  "valde": "dk",
+  "Ethan": "us",
+  "syrsoN": "de",
+  "huNter-": "ba",
+  "jL": "lt",
+  "XANTARES": "tr"
+ },
+ "majors_by_player": [
+  {
+   "player": "dupreeh",
+   "flag": "dk",
+   "titles": 5,
+   "events": [
+    {
+     "page": "ELEAGUE/2017/Major",
+     "event": "ELEAGUE Atlanta 2017",
+     "team_key": "astralis",
+     "date": "2017-01-22"
+    },
+    {
+     "page": "FACEIT/2018/Major",
+     "event": "FACEIT London 2018",
+     "team_key": "astralis",
+     "date": "2018-09-05"
+    },
+    {
+     "page": "Intel Extreme Masters/Season XIII/World Championship",
+     "event": "IEM Katowice 2019",
+     "team_key": "astralis",
+     "date": "2019-02-13"
+    },
+    {
+     "page": "StarLadder/2019/Major",
+     "event": "StarLadder Berlin 2019",
+     "team_key": "astralis",
+     "date": "2019-08-23"
+    },
+    {
+     "page": "BLAST/Major/2023/Paris",
+     "event": "BLAST Paris 2023",
+     "team_key": "vitality",
+     "date": "2023-05-08"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "apEX",
+   "flag": "fr",
+   "titles": 4,
+   "events": [
+    {
+     "page": "DreamHack/2015/Cluj-Napoca",
+     "event": "DreamHack Cluj-Napoca 2015",
+     "team_key": "envyus",
+     "date": "2015-10-28"
+    },
+    {
+     "page": "BLAST/Major/2023/Paris",
+     "event": "BLAST Paris 2023",
+     "team_key": "vitality",
+     "date": "2023-05-08"
+    },
+    {
+     "page": "BLAST/Major/2025/Austin",
+     "event": "BLAST Austin 2025",
+     "team_key": "vitality",
+     "date": "2025-06-03"
+    },
+    {
+     "page": "StarLadder/2025/Major",
+     "event": "StarLadder Budapest 2025",
+     "team_key": "vitality",
+     "date": "2025-11-24"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "dev1ce",
+   "flag": "dk",
+   "titles": 4,
+   "events": [
+    {
+     "page": "ELEAGUE/2017/Major",
+     "event": "ELEAGUE Atlanta 2017",
+     "team_key": "astralis",
+     "date": "2017-01-22"
+    },
+    {
+     "page": "FACEIT/2018/Major",
+     "event": "FACEIT London 2018",
+     "team_key": "astralis",
+     "date": "2018-09-05"
+    },
+    {
+     "page": "Intel Extreme Masters/Season XIII/World Championship",
+     "event": "IEM Katowice 2019",
+     "team_key": "astralis",
+     "date": "2019-02-13"
+    },
+    {
+     "page": "StarLadder/2019/Major",
+     "event": "StarLadder Berlin 2019",
+     "team_key": "astralis",
+     "date": "2019-08-23"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "Xyp9x",
+   "flag": "dk",
+   "titles": 4,
+   "events": [
+    {
+     "page": "ELEAGUE/2017/Major",
+     "event": "ELEAGUE Atlanta 2017",
+     "team_key": "astralis",
+     "date": "2017-01-22"
+    },
+    {
+     "page": "FACEIT/2018/Major",
+     "event": "FACEIT London 2018",
+     "team_key": "astralis",
+     "date": "2018-09-05"
+    },
+    {
+     "page": "Intel Extreme Masters/Season XIII/World Championship",
+     "event": "IEM Katowice 2019",
+     "team_key": "astralis",
+     "date": "2019-02-13"
+    },
+    {
+     "page": "StarLadder/2019/Major",
+     "event": "StarLadder Berlin 2019",
+     "team_key": "astralis",
+     "date": "2019-08-23"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "gla1ve",
+   "flag": "dk",
+   "titles": 4,
+   "events": [
+    {
+     "page": "ELEAGUE/2017/Major",
+     "event": "ELEAGUE Atlanta 2017",
+     "team_key": "astralis",
+     "date": "2017-01-22"
+    },
+    {
+     "page": "FACEIT/2018/Major",
+     "event": "FACEIT London 2018",
+     "team_key": "astralis",
+     "date": "2018-09-05"
+    },
+    {
+     "page": "Intel Extreme Masters/Season XIII/World Championship",
+     "event": "IEM Katowice 2019",
+     "team_key": "astralis",
+     "date": "2019-02-13"
+    },
+    {
+     "page": "StarLadder/2019/Major",
+     "event": "StarLadder Berlin 2019",
+     "team_key": "astralis",
+     "date": "2019-08-23"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "Magisk",
+   "flag": "dk",
+   "titles": 4,
+   "events": [
+    {
+     "page": "FACEIT/2018/Major",
+     "event": "FACEIT London 2018",
+     "team_key": "astralis",
+     "date": "2018-09-05"
+    },
+    {
+     "page": "Intel Extreme Masters/Season XIII/World Championship",
+     "event": "IEM Katowice 2019",
+     "team_key": "astralis",
+     "date": "2019-02-13"
+    },
+    {
+     "page": "StarLadder/2019/Major",
+     "event": "StarLadder Berlin 2019",
+     "team_key": "astralis",
+     "date": "2019-08-23"
+    },
+    {
+     "page": "BLAST/Major/2023/Paris",
+     "event": "BLAST Paris 2023",
+     "team_key": "vitality",
+     "date": "2023-05-08"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "flusha",
+   "flag": "se",
+   "titles": 3,
+   "events": [
+    {
+     "page": "DreamHack/2013/Winter",
+     "event": "DreamHack Winter 2013",
+     "team_key": "fnatic",
+     "date": "2013-11-28"
+    },
+    {
+     "page": "ESL/One/2015/Katowice",
+     "event": "ESL One Katowice 2015",
+     "team_key": "fnatic",
+     "date": "2015-03-12"
+    },
+    {
+     "page": "ESL/One/2015/Cologne",
+     "event": "ESL One Cologne 2015",
+     "team_key": "fnatic",
+     "date": "2015-08-20"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "JW",
+   "flag": "se",
+   "titles": 3,
+   "events": [
+    {
+     "page": "DreamHack/2013/Winter",
+     "event": "DreamHack Winter 2013",
+     "team_key": "fnatic",
+     "date": "2013-11-28"
+    },
+    {
+     "page": "ESL/One/2015/Katowice",
+     "event": "ESL One Katowice 2015",
+     "team_key": "fnatic",
+     "date": "2015-03-12"
+    },
+    {
+     "page": "ESL/One/2015/Cologne",
+     "event": "ESL One Cologne 2015",
+     "team_key": "fnatic",
+     "date": "2015-08-20"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "pronax",
+   "flag": "se",
+   "titles": 3,
+   "events": [
+    {
+     "page": "DreamHack/2013/Winter",
+     "event": "DreamHack Winter 2013",
+     "team_key": "fnatic",
+     "date": "2013-11-28"
+    },
+    {
+     "page": "ESL/One/2015/Katowice",
+     "event": "ESL One Katowice 2015",
+     "team_key": "fnatic",
+     "date": "2015-03-12"
+    },
+    {
+     "page": "ESL/One/2015/Cologne",
+     "event": "ESL One Cologne 2015",
+     "team_key": "fnatic",
+     "date": "2015-08-20"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "FalleN",
+   "flag": "br",
+   "titles": 3,
+   "events": [
+    {
+     "page": "MLG/2016/Columbus",
+     "event": "MLG Columbus 2016",
+     "team_key": "luminosity",
+     "date": "2016-03-29"
+    },
+    {
+     "page": "ESL/One/2016/Cologne",
+     "event": "ESL One Cologne 2016",
+     "team_key": "sk",
+     "date": "2016-07-05"
+    },
+    {
+     "page": "PGL/2026/Singapore",
+     "event": "PGL Singapore 2026",
+     "team_key": "furia",
+     "date": "2026-11-24",
+     "players": [
+      "yuurih",
+      "KSCERATO",
+      "FalleN",
+      "molodoy",
+      "YEKINDAR"
+     ],
+     "note": "Winner FURIA; Liquipedia PGL/2026/Singapore participants list and Titles Won per Player table"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "ropz",
+   "flag": "ee",
+   "titles": 3,
+   "events": [
+    {
+     "page": "PGL/2022/Antwerp",
+     "event": "PGL Antwerp 2022",
+     "team_key": "faze",
+     "date": "2022-05-09"
+    },
+    {
+     "page": "BLAST/Major/2025/Austin",
+     "event": "BLAST Austin 2025",
+     "team_key": "vitality",
+     "date": "2025-06-03"
+    },
+    {
+     "page": "StarLadder/2025/Major",
+     "event": "StarLadder Budapest 2025",
+     "team_key": "vitality",
+     "date": "2025-11-24"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "ZywOo",
+   "flag": "fr",
+   "titles": 3,
+   "events": [
+    {
+     "page": "BLAST/Major/2023/Paris",
+     "event": "BLAST Paris 2023",
+     "team_key": "vitality",
+     "date": "2023-05-08"
+    },
+    {
+     "page": "BLAST/Major/2025/Austin",
+     "event": "BLAST Austin 2025",
+     "team_key": "vitality",
+     "date": "2025-06-03"
+    },
+    {
+     "page": "StarLadder/2025/Major",
+     "event": "StarLadder Budapest 2025",
+     "team_key": "vitality",
+     "date": "2025-11-24"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "Happy",
+   "flag": "fr",
+   "titles": 2,
+   "events": [
+    {
+     "page": "DreamHack/2014/Winter",
+     "event": "DreamHack Winter 2014",
+     "team_key": "ldlc",
+     "date": "2014-11-27"
+    },
+    {
+     "page": "DreamHack/2015/Cluj-Napoca",
+     "event": "DreamHack Cluj-Napoca 2015",
+     "team_key": "envyus",
+     "date": "2015-10-28"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "NBK-",
+   "flag": "fr",
+   "titles": 2,
+   "events": [
+    {
+     "page": "DreamHack/2014/Winter",
+     "event": "DreamHack Winter 2014",
+     "team_key": "ldlc",
+     "date": "2014-11-27"
+    },
+    {
+     "page": "DreamHack/2015/Cluj-Napoca",
+     "event": "DreamHack Cluj-Napoca 2015",
+     "team_key": "envyus",
+     "date": "2015-10-28"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "kioShiMa",
+   "flag": "fr",
+   "titles": 2,
+   "events": [
+    {
+     "page": "DreamHack/2014/Winter",
+     "event": "DreamHack Winter 2014",
+     "team_key": "ldlc",
+     "date": "2014-11-27"
+    },
+    {
+     "page": "DreamHack/2015/Cluj-Napoca",
+     "event": "DreamHack Cluj-Napoca 2015",
+     "team_key": "envyus",
+     "date": "2015-10-28"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "olofmeister",
+   "flag": "se",
+   "titles": 2,
+   "events": [
+    {
+     "page": "ESL/One/2015/Katowice",
+     "event": "ESL One Katowice 2015",
+     "team_key": "fnatic",
+     "date": "2015-03-12"
+    },
+    {
+     "page": "ESL/One/2015/Cologne",
+     "event": "ESL One Cologne 2015",
+     "team_key": "fnatic",
+     "date": "2015-08-20"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "KRIMZ",
+   "flag": "se",
+   "titles": 2,
+   "events": [
+    {
+     "page": "ESL/One/2015/Katowice",
+     "event": "ESL One Katowice 2015",
+     "team_key": "fnatic",
+     "date": "2015-03-12"
+    },
+    {
+     "page": "ESL/One/2015/Cologne",
+     "event": "ESL One Cologne 2015",
+     "team_key": "fnatic",
+     "date": "2015-08-20"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "fer",
+   "flag": "br",
+   "titles": 2,
+   "events": [
+    {
+     "page": "MLG/2016/Columbus",
+     "event": "MLG Columbus 2016",
+     "team_key": "luminosity",
+     "date": "2016-03-29"
+    },
+    {
+     "page": "ESL/One/2016/Cologne",
+     "event": "ESL One Cologne 2016",
+     "team_key": "sk",
+     "date": "2016-07-05"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "coldzera",
+   "flag": "br",
+   "titles": 2,
+   "events": [
+    {
+     "page": "MLG/2016/Columbus",
+     "event": "MLG Columbus 2016",
+     "team_key": "luminosity",
+     "date": "2016-03-29"
+    },
+    {
+     "page": "ESL/One/2016/Cologne",
+     "event": "ESL One Cologne 2016",
+     "team_key": "sk",
+     "date": "2016-07-05"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "fnx",
+   "flag": "br",
+   "titles": 2,
+   "events": [
+    {
+     "page": "MLG/2016/Columbus",
+     "event": "MLG Columbus 2016",
+     "team_key": "luminosity",
+     "date": "2016-03-29"
+    },
+    {
+     "page": "ESL/One/2016/Cologne",
+     "event": "ESL One Cologne 2016",
+     "team_key": "sk",
+     "date": "2016-07-05"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "TACO",
+   "flag": "br",
+   "titles": 2,
+   "events": [
+    {
+     "page": "MLG/2016/Columbus",
+     "event": "MLG Columbus 2016",
+     "team_key": "luminosity",
+     "date": "2016-03-29"
+    },
+    {
+     "page": "ESL/One/2016/Cologne",
+     "event": "ESL One Cologne 2016",
+     "team_key": "sk",
+     "date": "2016-07-05"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "b1t",
+   "flag": "ua",
+   "titles": 2,
+   "events": [
+    {
+     "page": "PGL/2021/Stockholm",
+     "event": "PGL Stockholm 2021",
+     "team_key": "natus vincere",
+     "date": "2021-10-26"
+    },
+    {
+     "page": "PGL/2024/Copenhagen",
+     "event": "PGL Copenhagen 2024",
+     "team_key": "natus vincere",
+     "date": "2024-03-17"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "karrigan",
+   "flag": "dk",
+   "titles": 2,
+   "events": [
+    {
+     "page": "PGL/2022/Antwerp",
+     "event": "PGL Antwerp 2022",
+     "team_key": "faze",
+     "date": "2022-05-09"
+    },
+    {
+     "page": "Intel Extreme Masters/2026/Cologne",
+     "event": "IEM Cologne 2026",
+     "team_key": "falcons",
+     "date": "2026-06-02"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "mezii",
+   "flag": "uk",
+   "titles": 2,
+   "events": [
+    {
+     "page": "BLAST/Major/2025/Austin",
+     "event": "BLAST Austin 2025",
+     "team_key": "vitality",
+     "date": "2025-06-03"
+    },
+    {
+     "page": "StarLadder/2025/Major",
+     "event": "StarLadder Budapest 2025",
+     "team_key": "vitality",
+     "date": "2025-11-24"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "flameZ",
+   "flag": "il",
+   "titles": 2,
+   "events": [
+    {
+     "page": "BLAST/Major/2025/Austin",
+     "event": "BLAST Austin 2025",
+     "team_key": "vitality",
+     "date": "2025-06-03"
+    },
+    {
+     "page": "StarLadder/2025/Major",
+     "event": "StarLadder Budapest 2025",
+     "team_key": "vitality",
+     "date": "2025-11-24"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "Devilwalk",
+   "flag": "se",
+   "titles": 1,
+   "events": [
+    {
+     "page": "DreamHack/2013/Winter",
+     "event": "DreamHack Winter 2013",
+     "team_key": "fnatic",
+     "date": "2013-11-28"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "znajder",
+   "flag": "se",
+   "titles": 1,
+   "events": [
+    {
+     "page": "DreamHack/2013/Winter",
+     "event": "DreamHack Winter 2013",
+     "team_key": "fnatic",
+     "date": "2013-11-28"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "TaZ",
+   "flag": "pl",
+   "titles": 1,
+   "events": [
+    {
+     "page": "ESL/Major Series One/2014/Katowice",
+     "event": "EMS One Katowice 2014",
+     "team_key": "virtus.pro",
+     "date": "2014-03-13"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "NEO",
+   "flag": "pl",
+   "titles": 1,
+   "events": [
+    {
+     "page": "ESL/Major Series One/2014/Katowice",
+     "event": "EMS One Katowice 2014",
+     "team_key": "virtus.pro",
+     "date": "2014-03-13"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "pashaBiceps",
+   "flag": "pl",
+   "titles": 1,
+   "events": [
+    {
+     "page": "ESL/Major Series One/2014/Katowice",
+     "event": "EMS One Katowice 2014",
+     "team_key": "virtus.pro",
+     "date": "2014-03-13"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "Snax",
+   "flag": "pl",
+   "titles": 1,
+   "events": [
+    {
+     "page": "ESL/Major Series One/2014/Katowice",
+     "event": "EMS One Katowice 2014",
+     "team_key": "virtus.pro",
+     "date": "2014-03-13"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "byali",
+   "flag": "pl",
+   "titles": 1,
+   "events": [
+    {
+     "page": "ESL/Major Series One/2014/Katowice",
+     "event": "EMS One Katowice 2014",
+     "team_key": "virtus.pro",
+     "date": "2014-03-13"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "f0rest",
+   "flag": "se",
+   "titles": 1,
+   "events": [
+    {
+     "page": "ESL/One/2014/Cologne",
+     "event": "ESL One Cologne 2014",
+     "team_key": "ninjas in pyjamas",
+     "date": "2014-08-14"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "GeT_RiGhT",
+   "flag": "se",
+   "titles": 1,
+   "events": [
+    {
+     "page": "ESL/One/2014/Cologne",
+     "event": "ESL One Cologne 2014",
+     "team_key": "ninjas in pyjamas",
+     "date": "2014-08-14"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "Xizt",
+   "flag": "se",
+   "titles": 1,
+   "events": [
+    {
+     "page": "ESL/One/2014/Cologne",
+     "event": "ESL One Cologne 2014",
+     "team_key": "ninjas in pyjamas",
+     "date": "2014-08-14"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "friberg",
+   "flag": "se",
+   "titles": 1,
+   "events": [
+    {
+     "page": "ESL/One/2014/Cologne",
+     "event": "ESL One Cologne 2014",
+     "team_key": "ninjas in pyjamas",
+     "date": "2014-08-14"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "Fifflaren",
+   "flag": "se",
+   "titles": 1,
+   "events": [
+    {
+     "page": "ESL/One/2014/Cologne",
+     "event": "ESL One Cologne 2014",
+     "team_key": "ninjas in pyjamas",
+     "date": "2014-08-14"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "shox",
+   "flag": "fr",
+   "titles": 1,
+   "events": [
+    {
+     "page": "DreamHack/2014/Winter",
+     "event": "DreamHack Winter 2014",
+     "team_key": "ldlc",
+     "date": "2014-11-27"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "SmithZz",
+   "flag": "fr",
+   "titles": 1,
+   "events": [
+    {
+     "page": "DreamHack/2014/Winter",
+     "event": "DreamHack Winter 2014",
+     "team_key": "ldlc",
+     "date": "2014-11-27"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "kennyS",
+   "flag": "fr",
+   "titles": 1,
+   "events": [
+    {
+     "page": "DreamHack/2015/Cluj-Napoca",
+     "event": "DreamHack Cluj-Napoca 2015",
+     "team_key": "envyus",
+     "date": "2015-10-28"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "Kjaerbye",
+   "flag": "dk",
+   "titles": 1,
+   "events": [
+    {
+     "page": "ELEAGUE/2017/Major",
+     "event": "ELEAGUE Atlanta 2017",
+     "team_key": "astralis",
+     "date": "2017-01-22"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "AdreN",
+   "flag": "kz",
+   "titles": 1,
+   "events": [
+    {
+     "page": "PGL/2017/Krakow",
+     "event": "PGL Krakow 2017",
+     "team_key": "gambit",
+     "date": "2017-07-16"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "mou",
+   "flag": "kz",
+   "titles": 1,
+   "events": [
+    {
+     "page": "PGL/2017/Krakow",
+     "event": "PGL Krakow 2017",
+     "team_key": "gambit",
+     "date": "2017-07-16"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "HObbit",
+   "flag": "kz",
+   "titles": 1,
+   "events": [
+    {
+     "page": "PGL/2017/Krakow",
+     "event": "PGL Krakow 2017",
+     "team_key": "gambit",
+     "date": "2017-07-16"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "Dosia",
+   "flag": "ru",
+   "titles": 1,
+   "events": [
+    {
+     "page": "PGL/2017/Krakow",
+     "event": "PGL Krakow 2017",
+     "team_key": "gambit",
+     "date": "2017-07-16"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "Zeus",
+   "flag": "ua",
+   "titles": 1,
+   "events": [
+    {
+     "page": "PGL/2017/Krakow",
+     "event": "PGL Krakow 2017",
+     "team_key": "gambit",
+     "date": "2017-07-16"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "Skadoodle",
+   "flag": "us",
+   "titles": 1,
+   "events": [
+    {
+     "page": "ELEAGUE/2018/Major",
+     "event": "ELEAGUE Boston 2018",
+     "team_key": "cloud9",
+     "date": "2018-01-12"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "Stewie2K",
+   "flag": "us",
+   "titles": 1,
+   "events": [
+    {
+     "page": "ELEAGUE/2018/Major",
+     "event": "ELEAGUE Boston 2018",
+     "team_key": "cloud9",
+     "date": "2018-01-12"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "autimatic",
+   "flag": "us",
+   "titles": 1,
+   "events": [
+    {
+     "page": "ELEAGUE/2018/Major",
+     "event": "ELEAGUE Boston 2018",
+     "team_key": "cloud9",
+     "date": "2018-01-12"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "RUSH",
+   "flag": "us",
+   "titles": 1,
+   "events": [
+    {
+     "page": "ELEAGUE/2018/Major",
+     "event": "ELEAGUE Boston 2018",
+     "team_key": "cloud9",
+     "date": "2018-01-12"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "tarik",
+   "flag": "us",
+   "titles": 1,
+   "events": [
+    {
+     "page": "ELEAGUE/2018/Major",
+     "event": "ELEAGUE Boston 2018",
+     "team_key": "cloud9",
+     "date": "2018-01-12"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "s1mple",
+   "flag": "ua",
+   "titles": 1,
+   "events": [
+    {
+     "page": "PGL/2021/Stockholm",
+     "event": "PGL Stockholm 2021",
+     "team_key": "natus vincere",
+     "date": "2021-10-26"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "electroNic",
+   "flag": "ru",
+   "titles": 1,
+   "events": [
+    {
+     "page": "PGL/2021/Stockholm",
+     "event": "PGL Stockholm 2021",
+     "team_key": "natus vincere",
+     "date": "2021-10-26"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "Boombl4",
+   "flag": "ru",
+   "titles": 1,
+   "events": [
+    {
+     "page": "PGL/2021/Stockholm",
+     "event": "PGL Stockholm 2021",
+     "team_key": "natus vincere",
+     "date": "2021-10-26"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "Perfecto",
+   "flag": "ru",
+   "titles": 1,
+   "events": [
+    {
+     "page": "PGL/2021/Stockholm",
+     "event": "PGL Stockholm 2021",
+     "team_key": "natus vincere",
+     "date": "2021-10-26"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "rain",
+   "flag": "no",
+   "titles": 1,
+   "events": [
+    {
+     "page": "PGL/2022/Antwerp",
+     "event": "PGL Antwerp 2022",
+     "team_key": "faze",
+     "date": "2022-05-09"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "broky",
+   "flag": "lv",
+   "titles": 1,
+   "events": [
+    {
+     "page": "PGL/2022/Antwerp",
+     "event": "PGL Antwerp 2022",
+     "team_key": "faze",
+     "date": "2022-05-09"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "Twistzz",
+   "flag": "ca",
+   "titles": 1,
+   "events": [
+    {
+     "page": "PGL/2022/Antwerp",
+     "event": "PGL Antwerp 2022",
+     "team_key": "faze",
+     "date": "2022-05-09"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "Qikert",
+   "flag": "kz",
+   "titles": 1,
+   "events": [
+    {
+     "page": "Intel Extreme Masters/2022/Rio",
+     "event": "IEM Rio 2022",
+     "team_key": "outsiders",
+     "date": "2022-10-31"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "Jame",
+   "flag": "ru",
+   "titles": 1,
+   "events": [
+    {
+     "page": "Intel Extreme Masters/2022/Rio",
+     "event": "IEM Rio 2022",
+     "team_key": "outsiders",
+     "date": "2022-10-31"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "FL1T",
+   "flag": "ru",
+   "titles": 1,
+   "events": [
+    {
+     "page": "Intel Extreme Masters/2022/Rio",
+     "event": "IEM Rio 2022",
+     "team_key": "outsiders",
+     "date": "2022-10-31"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "n0rb3r7",
+   "flag": "ru",
+   "titles": 1,
+   "events": [
+    {
+     "page": "Intel Extreme Masters/2022/Rio",
+     "event": "IEM Rio 2022",
+     "team_key": "outsiders",
+     "date": "2022-10-31"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "fame",
+   "flag": "ru",
+   "titles": 1,
+   "events": [
+    {
+     "page": "Intel Extreme Masters/2022/Rio",
+     "event": "IEM Rio 2022",
+     "team_key": "outsiders",
+     "date": "2022-10-31"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "Spinx",
+   "flag": "il",
+   "titles": 1,
+   "events": [
+    {
+     "page": "BLAST/Major/2023/Paris",
+     "event": "BLAST Paris 2023",
+     "team_key": "vitality",
+     "date": "2023-05-08"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "Aleksib",
+   "flag": "fi",
+   "titles": 1,
+   "events": [
+    {
+     "page": "PGL/2024/Copenhagen",
+     "event": "PGL Copenhagen 2024",
+     "team_key": "natus vincere",
+     "date": "2024-03-17"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "jL",
+   "flag": "lt",
+   "titles": 1,
+   "events": [
+    {
+     "page": "PGL/2024/Copenhagen",
+     "event": "PGL Copenhagen 2024",
+     "team_key": "natus vincere",
+     "date": "2024-03-17"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "iM",
+   "flag": "ro",
+   "titles": 1,
+   "events": [
+    {
+     "page": "PGL/2024/Copenhagen",
+     "event": "PGL Copenhagen 2024",
+     "team_key": "natus vincere",
+     "date": "2024-03-17"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "w0nderful",
+   "flag": "ua",
+   "titles": 1,
+   "events": [
+    {
+     "page": "PGL/2024/Copenhagen",
+     "event": "PGL Copenhagen 2024",
+     "team_key": "natus vincere",
+     "date": "2024-03-17"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "magixx",
+   "flag": "ru",
+   "titles": 1,
+   "events": [
+    {
+     "page": "Perfect World/Major/2024/Shanghai",
+     "event": "Perfect World Shanghai 2024",
+     "team_key": "spirit",
+     "date": "2024-11-30"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "chopper",
+   "flag": "ru",
+   "titles": 1,
+   "events": [
+    {
+     "page": "Perfect World/Major/2024/Shanghai",
+     "event": "Perfect World Shanghai 2024",
+     "team_key": "spirit",
+     "date": "2024-11-30"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "zont1x",
+   "flag": "ua",
+   "titles": 1,
+   "events": [
+    {
+     "page": "Perfect World/Major/2024/Shanghai",
+     "event": "Perfect World Shanghai 2024",
+     "team_key": "spirit",
+     "date": "2024-11-30"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "donk",
+   "flag": "ru",
+   "titles": 1,
+   "events": [
+    {
+     "page": "Perfect World/Major/2024/Shanghai",
+     "event": "Perfect World Shanghai 2024",
+     "team_key": "spirit",
+     "date": "2024-11-30"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "sh1ro",
+   "flag": "ru",
+   "titles": 1,
+   "events": [
+    {
+     "page": "Perfect World/Major/2024/Shanghai",
+     "event": "Perfect World Shanghai 2024",
+     "team_key": "spirit",
+     "date": "2024-11-30"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "NiKo",
+   "flag": "ba",
+   "titles": 1,
+   "events": [
+    {
+     "page": "Intel Extreme Masters/2026/Cologne",
+     "event": "IEM Cologne 2026",
+     "team_key": "falcons",
+     "date": "2026-06-02"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "TeSeS",
+   "flag": "dk",
+   "titles": 1,
+   "events": [
+    {
+     "page": "Intel Extreme Masters/2026/Cologne",
+     "event": "IEM Cologne 2026",
+     "team_key": "falcons",
+     "date": "2026-06-02"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "m0NESY",
+   "flag": "ru",
+   "titles": 1,
+   "events": [
+    {
+     "page": "Intel Extreme Masters/2026/Cologne",
+     "event": "IEM Cologne 2026",
+     "team_key": "falcons",
+     "date": "2026-06-02"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "kyousuke",
+   "flag": "ru",
+   "titles": 1,
+   "events": [
+    {
+     "page": "Intel Extreme Masters/2026/Cologne",
+     "event": "IEM Cologne 2026",
+     "team_key": "falcons",
+     "date": "2026-06-02"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "yuurih",
+   "flag": "br",
+   "titles": 1,
+   "events": [
+    {
+     "page": "PGL/2026/Singapore",
+     "event": "PGL Singapore 2026",
+     "team_key": "furia",
+     "date": "2026-11-24",
+     "players": [
+      "yuurih",
+      "KSCERATO",
+      "FalleN",
+      "molodoy",
+      "YEKINDAR"
+     ],
+     "note": "Winner FURIA; Liquipedia PGL/2026/Singapore participants list and Titles Won per Player table"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "KSCERATO",
+   "flag": "br",
+   "titles": 1,
+   "events": [
+    {
+     "page": "PGL/2026/Singapore",
+     "event": "PGL Singapore 2026",
+     "team_key": "furia",
+     "date": "2026-11-24",
+     "players": [
+      "yuurih",
+      "KSCERATO",
+      "FalleN",
+      "molodoy",
+      "YEKINDAR"
+     ],
+     "note": "Winner FURIA; Liquipedia PGL/2026/Singapore participants list and Titles Won per Player table"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "molodoy",
+   "flag": "kz",
+   "titles": 1,
+   "events": [
+    {
+     "page": "PGL/2026/Singapore",
+     "event": "PGL Singapore 2026",
+     "team_key": "furia",
+     "date": "2026-11-24",
+     "players": [
+      "yuurih",
+      "KSCERATO",
+      "FalleN",
+      "molodoy",
+      "YEKINDAR"
+     ],
+     "note": "Winner FURIA; Liquipedia PGL/2026/Singapore participants list and Titles Won per Player table"
+    }
+   ],
+   "check": true
+  },
+  {
+   "player": "YEKINDAR",
+   "flag": "lv",
+   "titles": 1,
+   "events": [
+    {
+     "page": "PGL/2026/Singapore",
+     "event": "PGL Singapore 2026",
+     "team_key": "furia",
+     "date": "2026-11-24",
+     "players": [
+      "yuurih",
+      "KSCERATO",
+      "FalleN",
+      "molodoy",
+      "YEKINDAR"
+     ],
+     "note": "Winner FURIA; Liquipedia PGL/2026/Singapore participants list and Titles Won per Player table"
+    }
+   ],
+   "check": true
+  }
+ ],
+ "major_mvps": [
+  {
+   "event": "DH Winter 2013",
+   "page": "DreamHack/2013/Winter",
+   "player": "JW",
+   "flag": "se",
+   "date": "2013-11-30",
+   "team_key": "FNC"
+  },
+  {
+   "event": "ESL Katowice 2014",
+   "page": "ESL/Major Series One/2014/Katowice",
+   "player": "pashaBiceps",
+   "flag": "pl",
+   "date": "2014-03-16",
+   "team_key": "VP"
+  },
+  {
+   "event": "ESL Cologne 2014",
+   "page": "ESL/One/2014/Cologne",
+   "player": "friberg",
+   "flag": "se",
+   "date": "2014-08-17",
+   "team_key": "NIP"
+  },
+  {
+   "event": "DH Winter 2014",
+   "page": "DreamHack/2014/Winter",
+   "player": "Happy",
+   "flag": "fr",
+   "date": "2014-11-29",
+   "team_key": "LDLC"
+  },
+  {
+   "event": "ESL Katowice 2015",
+   "page": "ESL/One/2015/Katowice",
+   "player": "olofmeister",
+   "flag": "se",
+   "date": "2015-03-15",
+   "team_key": "FNC"
+  },
+  {
+   "event": "ESL Cologne 2015",
+   "page": "ESL/One/2015/Cologne",
+   "player": "flusha",
+   "flag": "se",
+   "date": "2015-08-23",
+   "team_key": "FNC"
+  },
+  {
+   "event": "DH Cluj-Napoca 2015",
+   "page": "DreamHack/2015/Cluj-Napoca",
+   "player": "kennyS",
+   "flag": "fr",
+   "date": "2015-11-01",
+   "team_key": "nV"
+  },
+  {
+   "event": "MLG Columbus 2016",
+   "page": "MLG/2016/Columbus",
+   "player": "coldzera",
+   "flag": "br",
+   "date": "2016-04-03",
+   "team_key": "LG"
+  },
+  {
+   "event": "ESL Cologne 2016",
+   "page": "ESL/One/2016/Cologne",
+   "player": "coldzera",
+   "flag": "br",
+   "date": "2016-07-10",
+   "team_key": "SK"
+  },
+  {
+   "event": "EL Atlanta 2017",
+   "page": "ELEAGUE/2017/Major",
+   "player": "Kjaerbye",
+   "flag": "dk",
+   "date": "2017-01-29",
+   "team_key": "Astralis"
+  },
+  {
+   "event": "PGL Kraków 2017",
+   "page": "PGL/2017/Krakow",
+   "player": "AdreN",
+   "flag": "kz",
+   "date": "2017-07-23",
+   "team_key": "Gambit"
+  },
+  {
+   "event": "EL Boston 2018",
+   "page": "ELEAGUE/2018/Major",
+   "player": "tarik",
+   "flag": "us",
+   "date": "2018-01-28",
+   "team_key": "C9"
+  },
+  {
+   "event": "FACEIT London 2018",
+   "page": "FACEIT/2018/Major",
+   "player": "dev1ce",
+   "flag": "dk",
+   "date": "2018-09-23",
+   "team_key": "Astralis"
+  },
+  {
+   "event": "IEM Katowice 2019",
+   "page": "Intel Extreme Masters/Season XIII/World Championship",
+   "player": "Magisk",
+   "flag": "dk",
+   "date": "2019-03-03",
+   "team_key": "Astralis"
+  },
+  {
+   "event": "SL Berlin 2019",
+   "page": "StarLadder/2019/Major",
+   "player": "dev1ce",
+   "flag": "dk",
+   "date": "2019-09-08",
+   "team_key": "Astralis"
+  },
+  {
+   "event": "PGL Stockholm 2021",
+   "page": "PGL/2021/Stockholm",
+   "player": "s1mple",
+   "flag": "ua",
+   "date": "2021-11-07",
+   "team_key": "NAVI"
+  },
+  {
+   "event": "PGL Antwerp 2022",
+   "page": "PGL/2022/Antwerp",
+   "player": "rain",
+   "flag": "no",
+   "date": "2022-05-22",
+   "team_key": "FaZe"
+  },
+  {
+   "event": "IEM Rio 2022",
+   "page": "Intel Extreme Masters/2022/Rio",
+   "player": "Jame",
+   "flag": "ru",
+   "date": "2022-11-13",
+   "team_key": "Outsiders"
+  },
+  {
+   "event": "BLAST Paris 2023",
+   "page": "BLAST/Major/2023/Paris",
+   "player": "ZywOo",
+   "flag": "fr",
+   "date": "2023-05-21",
+   "team_key": "vit"
+  },
+  {
+   "event": "PGL Copenhagen 2024",
+   "page": "PGL/2024/Copenhagen",
+   "player": "jL",
+   "flag": "lt",
+   "date": "2024-03-31",
+   "team_key": "navi"
+  },
+  {
+   "event": "PW Shanghai 2024",
+   "page": "Perfect World/Major/2024/Shanghai",
+   "player": "donk",
+   "flag": "ru",
+   "date": "2024-12-15",
+   "team_key": "spirit"
+  },
+  {
+   "event": "BLAST Austin 2025",
+   "page": "BLAST/Major/2025/Austin",
+   "player": "ZywOo",
+   "flag": "fr",
+   "date": "2025-06-22",
+   "team_key": "vit"
+  },
+  {
+   "event": "SL Budapest 2025",
+   "page": "StarLadder/2025/Major",
+   "player": "ZywOo",
+   "flag": "fr",
+   "date": "2025-11-24",
+   "team_key": "vit"
+  },
+  {
+   "event": "IEM Cologne 2026",
+   "page": "Intel Extreme Masters/2026/Cologne",
+   "player": "m0NESY",
+   "flag": "ru",
+   "date": "2026-06-21",
+   "team_key": "falcons"
+  },
+  {
+   "event": "PGL Singapore 2026",
+   "page": "PGL/2026/Singapore",
+   "player": "molodoy",
+   "flag": "kz",
+   "date": "2026-12-13",
+   "team_key": "furia"
+  }
+ ],
+ "hltv_mvps_stier": [
+  {
+   "event": "PGL Major Singapore 2026",
+   "page": "PGL/2026/Singapore",
+   "date": "2026-12-13",
+   "player": "molodoy",
+   "team_key": "furia",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "IEM Beijing 2026",
+   "page": "Intel Extreme Masters/2026/Beijing",
+   "date": "2026-11-08",
+   "player": "xertioN",
+   "team_key": "mouz",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "PGL Masters Bucharest 2026",
+   "page": "PGL/2026/Masters",
+   "date": "2026-10-31",
+   "player": "YEKINDAR",
+   "team_key": "furia",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "Thunderpick World Championship 2026",
+   "page": "Thunderpick/World Championship/2026",
+   "date": "2026-10-18",
+   "player": "KSCERATO",
+   "team_key": "furia",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 24",
+   "page": "ESL/Pro League/Season 24",
+   "date": "2026-10-11",
+   "player": "ZywOo",
+   "team_key": "vitality",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "StarLadder StarSeries Fall 2026",
+   "page": "StarLadder/StarSeries/2026/Fall",
+   "date": "2026-09-20",
+   "player": "ZywOo",
+   "team_key": "vitality",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "FISSURE Playground #3",
+   "page": "FISSURE/Playground/3",
+   "date": "2026-09-13",
+   "player": "latto",
+   "team_key": "legacy",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "Esports World Cup 2026",
+   "page": "Esports World Cup/2026",
+   "date": "2026-08-23",
+   "player": "donk",
+   "team_key": "spirit",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Cologne Major 2026",
+   "page": "Intel Extreme Masters/2026/Cologne",
+   "date": "2026-06-21",
+   "player": "m0NESY",
+   "team_key": "falcons",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "CS Asia Championships 2026",
+   "page": "CS Asia Championships/2026",
+   "date": "2026-05-24",
+   "player": "latto",
+   "team_key": "legacy",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Atlanta 2026",
+   "page": "Intel Extreme Masters/2026/Atlanta",
+   "date": "2026-05-17",
+   "player": "w0nderful",
+   "team_key": "navi",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "PGL Astana 2026",
+   "page": "PGL/2026/Astana",
+   "date": "2026-05-17",
+   "player": "donk",
+   "team_key": "spirit",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Rio 2026",
+   "page": "Intel Extreme Masters/2026/Rio",
+   "date": "2026-04-19",
+   "player": "ZywOo",
+   "team_key": "vitality",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 23",
+   "page": "ESL/Pro League/Season 23",
+   "date": "2026-03-15",
+   "player": "makazze",
+   "team_key": "navi",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "PGL Cluj-Napoca 2026",
+   "page": "PGL/2026/Cluj-Napoca",
+   "date": "2026-02-22",
+   "player": "ZywOo",
+   "team_key": "vitality",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Kraków 2026",
+   "page": "Intel Extreme Masters/2026/Kraków",
+   "date": "2026-02-08",
+   "player": "ZywOo",
+   "team_key": "vitality",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "StarLadder Budapest Major 2025",
+   "page": "StarLadder/2025/Major",
+   "date": "2025-12-14",
+   "player": "ZywOo",
+   "team_key": "vit",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "IEM Chengdu 2025",
+   "page": "Intel Extreme Masters/2025/Chengdu",
+   "date": "2025-11-09",
+   "player": "molodoy",
+   "team_key": "furia",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 22",
+   "page": "ESL/Pro League/Season 22",
+   "date": "2025-10-12",
+   "player": "m0NESY",
+   "team_key": "falcons",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "FISSURE Playground #2",
+   "page": "FISSURE/Playground/2",
+   "date": "2025-09-21",
+   "player": "molodoy",
+   "team_key": "furia",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "Esports World Cup 2025",
+   "page": "Esports World Cup/2025",
+   "date": "2025-08-24",
+   "player": "Techno4K",
+   "team_key": "mongolz",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Cologne 2025",
+   "page": "Intel Extreme Masters/2025/Cologne",
+   "date": "2025-08-03",
+   "player": "donk",
+   "team_key": "spirit",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BLAST.tv Austin Major 2025",
+   "page": "BLAST/Major/2025/Austin",
+   "date": "2025-06-22",
+   "player": "ZywOo",
+   "team_key": "vit",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "IEM Dallas 2025",
+   "page": "Intel Extreme Masters/2025/Dallas",
+   "date": "2025-05-26",
+   "player": "ZywOo",
+   "team_key": "vit",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "PGL Astana 2025",
+   "page": "PGL/2025/Astana",
+   "date": "2025-05-18",
+   "player": "donk",
+   "team_key": "spirit",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Melbourne 2025",
+   "page": "Intel Extreme Masters/2025/Melbourne",
+   "date": "2025-04-27",
+   "player": "ZywOo",
+   "team_key": "vit",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "PGL Bucharest 2025",
+   "page": "PGL/2025/Bucharest",
+   "date": "2025-04-13",
+   "player": "degster",
+   "team_key": "falcons",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 21",
+   "page": "ESL/Pro League/Season 21",
+   "date": "2025-03-16",
+   "player": "ZywOo",
+   "team_key": "vit",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "PGL Cluj-Napoca 2025",
+   "page": "PGL/2025/Cluj-Napoca",
+   "date": "2025-02-23",
+   "player": "NiKo",
+   "team_key": "falcons",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Katowice 2025",
+   "page": "Intel Extreme Masters/2025/Katowice",
+   "date": "2025-02-09",
+   "player": "ZywOo",
+   "team_key": "vit",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "Perfect World Shanghai Major 2024",
+   "page": "Perfect World/Major/2024/Shanghai",
+   "date": "2024-12-15",
+   "player": "donk",
+   "team_key": "spirit",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "BLAST Premier: World Final 2024",
+   "page": "BLAST/Premier/2024/World Final",
+   "date": "2024-11-03",
+   "player": "m0NESY",
+   "team_key": "g2",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Rio 2024",
+   "page": "Intel Extreme Masters/2024/Rio",
+   "date": "2024-10-13",
+   "player": "iM",
+   "team_key": "navi",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BLAST Premier: Fall Final 2024",
+   "page": "BLAST/Premier/2024/Fall",
+   "date": "2024-09-29",
+   "player": "m0NESY",
+   "team_key": "g2",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 20",
+   "page": "ESL/Pro League/Season 20",
+   "date": "2024-09-22",
+   "player": "jL",
+   "team_key": "navi",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BetBoom Dacha Belgrade 2024 #2",
+   "page": "BetBoom Dacha/2024/Belgrade/2",
+   "date": "2024-09-01",
+   "player": "donk",
+   "team_key": "spirit",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Cologne 2024",
+   "page": "Intel Extreme Masters/2024/Cologne",
+   "date": "2024-08-18",
+   "player": "ZywOo",
+   "team_key": "vit",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "Esports World Cup 2024",
+   "page": "Esports World Cup/2024",
+   "date": "2024-07-21",
+   "player": "b1t",
+   "team_key": "navi",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BLAST Premier: Spring Final 2024",
+   "page": "BLAST/Premier/2024/Spring",
+   "date": "2024-06-16",
+   "player": "donk",
+   "team_key": "spirit",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "YaLLa Compass 2024",
+   "page": "YaLLa Compass/2024",
+   "date": "2024-06-09",
+   "player": "910",
+   "team_key": "the mongolz",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Dallas 2024",
+   "page": "Intel Extreme Masters/2024/Dallas",
+   "date": "2024-06-02",
+   "player": "m0NESY",
+   "team_key": "g2",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BetBoom Dacha Belgrade 2024 #1",
+   "page": "BetBoom Dacha/2024/Belgrade/1",
+   "date": "2024-05-19",
+   "player": "donk",
+   "team_key": "spirit",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 19",
+   "page": "ESL/Pro League/Season 19",
+   "date": "2024-05-12",
+   "player": "ZywOo",
+   "team_key": "vit",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Chengdu 2024",
+   "page": "Intel Extreme Masters/2024/Chengdu",
+   "date": "2024-04-14",
+   "player": "broky",
+   "team_key": "faze clan nov 2021",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "PGL Major Copenhagen 2024",
+   "page": "PGL/2024/Copenhagen",
+   "date": "2024-03-31",
+   "player": "jL",
+   "team_key": "navi",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "IEM Katowice 2024",
+   "page": "Intel Extreme Masters/2024/Katowice",
+   "date": "2024-02-11",
+   "player": "donk",
+   "team_key": "spirit",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BLAST Premier: World Final 2023",
+   "page": "BLAST/Premier/2023/World Final",
+   "date": "2023-12-17",
+   "player": "ZywOo",
+   "team_key": "vitality",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BLAST Premier: Fall Final 2023",
+   "page": "BLAST/Premier/2023/Fall",
+   "date": "2023-11-26",
+   "player": "ZywOo",
+   "team_key": "vitality",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "CS Asia Championships 2023",
+   "page": "CS Asia Championships/2023",
+   "date": "2023-11-12",
+   "player": "ropz",
+   "team_key": "faze clan nov 2021",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "Thunderpick World Championship 2023",
+   "page": "Thunderpick/World Championship/2023",
+   "date": "2023-11-05",
+   "player": "ropz",
+   "team_key": "faze clan nov 2021",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Sydney 2023",
+   "page": "Intel Extreme Masters/2023/Sydney",
+   "date": "2023-10-22",
+   "player": "rain",
+   "team_key": "faze clan nov 2021",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 18",
+   "page": "ESL/Pro League/Season 18",
+   "date": "2023-10-01",
+   "player": "torzsi",
+   "team_key": "mouz",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "Gamers8 2023",
+   "page": "Gamers8/2023",
+   "date": "2023-08-20",
+   "player": "ZywOo",
+   "team_key": "vitality",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Cologne 2023",
+   "page": "Intel Extreme Masters/2023/Cologne",
+   "date": "2023-08-06",
+   "player": "NiKo",
+   "team_key": "g2",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BLAST Premier: Spring Final 2023",
+   "page": "BLAST/Premier/2023/Spring",
+   "date": "2023-06-11",
+   "player": "jabbi",
+   "team_key": "heroic 2023",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Dallas 2023",
+   "page": "Intel Extreme Masters/2023/Dallas",
+   "date": "2023-06-04",
+   "player": "SunPayus",
+   "team_key": "ence",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BLAST.tv Paris Major 2023",
+   "page": "BLAST/Major/2023/Paris",
+   "date": "2023-05-21",
+   "player": "ZywOo",
+   "team_key": "vit",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "IEM Rio 2023",
+   "page": "Intel Extreme Masters/2023/Rio",
+   "date": "2023-04-23",
+   "player": "ZywOo",
+   "team_key": "vit",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 17",
+   "page": "ESL/Pro League/Season 17",
+   "date": "2023-03-26",
+   "player": "ropz",
+   "team_key": "faze clan nov 2021",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Katowice 2023",
+   "page": "Intel Extreme Masters/2023/Katowice",
+   "date": "2023-02-12",
+   "player": "huNter-",
+   "team_key": "g2",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BLAST Premier: World Final 2022",
+   "page": "BLAST/Premier/2022/World Final",
+   "date": "2022-12-18",
+   "player": "m0NESY",
+   "team_key": "g2",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BLAST Premier: Fall Finals 2022",
+   "page": "BLAST/Premier/2022/Fall",
+   "date": "2022-11-27",
+   "player": "broky",
+   "team_key": "faze clan nov 2021",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Rio Major 2022",
+   "page": "Intel Extreme Masters/2022/Rio",
+   "date": "2022-11-13",
+   "player": "Jame",
+   "team_key": "outsiders",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 16",
+   "page": "ESL/Pro League/Season 16",
+   "date": "2022-10-02",
+   "player": "ZywOo",
+   "team_key": "team vitality 2021",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Cologne 2022",
+   "page": "Intel Extreme Masters/Season XVII/Cologne",
+   "date": "2022-07-17",
+   "player": "s1mple",
+   "team_key": "navi",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BLAST Premier: Spring Finals 2022",
+   "page": "BLAST/Premier/2022/Spring",
+   "date": "2022-06-19",
+   "player": "s1mple",
+   "team_key": "navi",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Dallas 2022",
+   "page": "Intel Extreme Masters/Season XVII/Dallas",
+   "date": "2022-06-05",
+   "player": "Ax1Le",
+   "team_key": "cloud9 orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "PGL Major Antwerp 2022",
+   "page": "PGL/2022/Antwerp",
+   "date": "2022-05-22",
+   "player": "rain",
+   "team_key": "faze clan nov 2021",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 15",
+   "page": "ESL/Pro League/Season 15",
+   "date": "2022-04-10",
+   "player": "ropz",
+   "team_key": "faze clan nov 2021",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Katowice 2022",
+   "page": "Intel Extreme Masters/Season XVI/Katowice",
+   "date": "2022-02-27",
+   "player": "broky",
+   "team_key": "faze clan nov 2021",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BLAST Premier: World Final 2021",
+   "page": "BLAST/Premier/2021/World Final",
+   "date": "2021-12-19",
+   "player": "s1mple",
+   "team_key": "navi",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Winter 2021",
+   "page": "Intel Extreme Masters/Season XVI/Winter",
+   "date": "2021-12-12",
+   "player": "ZywOo",
+   "team_key": "team vitality 2021",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BLAST Premier: Fall Finals 2021",
+   "page": "BLAST/Premier/2021/Fall",
+   "date": "2021-11-28",
+   "player": "s1mple",
+   "team_key": "navi",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "PGL Major Stockholm 2021",
+   "page": "PGL/2021/Stockholm",
+   "date": "2021-11-07",
+   "player": "s1mple",
+   "team_key": "navi",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 14",
+   "page": "ESL/Pro League/Season 14",
+   "date": "2021-09-12",
+   "player": "s1mple",
+   "team_key": "navi",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Cologne 2021",
+   "page": "Intel Extreme Masters/Season XVI/Cologne",
+   "date": "2021-07-18",
+   "player": "s1mple",
+   "team_key": "navi",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BLAST Premier: Spring Finals 2021",
+   "page": "BLAST/Premier/2021/Spring",
+   "date": "2021-06-20",
+   "player": "Hobbit",
+   "team_key": "gambit",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Summer 2021",
+   "page": "Intel Extreme Masters/Season XVI/Summer",
+   "date": "2021-06-13",
+   "player": "Ax1Le",
+   "team_key": "gambit",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Masters Spring 2021",
+   "page": "DreamHack/2021/Spring",
+   "date": "2021-05-09",
+   "player": "s1mple",
+   "team_key": "natus vincere 2020",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 13",
+   "page": "ESL/Pro League/Season 13",
+   "date": "2021-04-11",
+   "player": "Ax1Le",
+   "team_key": "gambit",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Season XV - World Championship",
+   "page": "Intel Extreme Masters/Season XV/World Championship",
+   "date": "2021-02-28",
+   "player": "sh1ro",
+   "team_key": "gambit",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BLAST Premier: Global Final 2020",
+   "page": "BLAST/Premier/2020/Global Final",
+   "date": "2021-01-24",
+   "player": "s1mple",
+   "team_key": "natus vincere 2020",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Season XV - Global Challenge",
+   "page": "Intel Extreme Masters/Season XV/Global Challenge",
+   "date": "2020-12-20",
+   "player": "dev1ce",
+   "team_key": "astralis",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BLAST Premier: Fall 2020 Finals",
+   "page": "BLAST/Premier/2020/Fall",
+   "date": "2020-12-13",
+   "player": "ZywOo",
+   "team_key": "team vitality 2020",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "Flashpoint Season 2",
+   "page": "Flashpoint/Season 2",
+   "date": "2020-12-06",
+   "player": "valde",
+   "team_key": "og orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Masters Winter 2020: Europe",
+   "page": "DreamHack/2020/Winter/Europe",
+   "date": "2020-12-06",
+   "player": "dev1ce",
+   "team_key": "astralis",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Beijing-Haidian 2020 Europe",
+   "page": "Intel Extreme Masters/Season XV/Beijing/Europe",
+   "date": "2020-11-22",
+   "player": "ZywOo",
+   "team_key": "team vitality 2020",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 12: Europe",
+   "page": "ESL/Pro League/Season 12/Europe",
+   "date": "2020-10-04",
+   "player": "s1mple",
+   "team_key": "natus vincere 2020",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 12: North America",
+   "page": "ESL/Pro League/Season 12/North America",
+   "date": "2020-09-27",
+   "player": "HEN1",
+   "team_key": "furia",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL One: Cologne 2020 Online - Europe",
+   "page": "ESL/One/2020/Cologne/Europe",
+   "date": "2020-08-30",
+   "player": "ZywOo",
+   "team_key": "team vitality 2020",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL One: Cologne 2020 Online - North America",
+   "page": "ESL/One/2020/Cologne/North America",
+   "date": "2020-08-29",
+   "player": "Ethan",
+   "team_key": "eg",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BLAST Premier: Spring 2020 European Finals",
+   "page": "BLAST/Premier/2020/Spring/Europe",
+   "date": "2020-06-21",
+   "player": "ZywOo",
+   "team_key": "team vitality 2020",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BLAST Premier: Spring 2020 American Finals",
+   "page": "BLAST/Premier/2020/Spring/Americas",
+   "date": "2020-06-21",
+   "player": "CeRq",
+   "team_key": "eg",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Masters Spring 2020 - Europe",
+   "page": "DreamHack/2020/Spring/Europe",
+   "date": "2020-06-14",
+   "player": "syrsoN",
+   "team_key": "big orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 11: Europe",
+   "page": "ESL/Pro League/Season 11/Europe",
+   "date": "2020-04-12",
+   "player": "Brollan",
+   "team_key": "fnatic",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 11: North America",
+   "page": "ESL/Pro League/Season 11/North America",
+   "date": "2020-04-12",
+   "player": "EliGE",
+   "team_key": "team liquid 2020",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Katowice 2020",
+   "page": "Intel Extreme Masters/Season XIV/World Championship",
+   "date": "2020-03-01",
+   "player": "s1mple",
+   "team_key": "natus vincere 2020",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "EPICENTER 2019",
+   "page": "EPICENTER/2019",
+   "date": "2019-12-22",
+   "player": "ZywOo",
+   "team_key": "team vitality 2018",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BLAST Pro Series: Global Final 2019",
+   "page": "BLAST/Pro Series/2019/Global Final",
+   "date": "2019-12-14",
+   "player": "dupreeh",
+   "team_key": "astralis orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 10: Finals",
+   "page": "ESL/Pro League/Season 10/Finals",
+   "date": "2019-12-08",
+   "player": "ropz",
+   "team_key": "mousesports 2016",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ECS Season 8 Finals",
+   "page": "Esports Championship Series/Season 8",
+   "date": "2019-12-02",
+   "player": "dev1ce",
+   "team_key": "astralis orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "CS:GO Asia Championships 2019",
+   "page": "CS:GO Asia Championships/2019",
+   "date": "2019-11-24",
+   "player": "woxic",
+   "team_key": "mousesports 2016",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Season XIV - Beijing",
+   "page": "Intel Extreme Masters/Season XIV/Beijing",
+   "date": "2019-11-10",
+   "player": "gla1ve",
+   "team_key": "astralis orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "StarSeries & i-League CS:GO Season 8",
+   "page": "StarSeries i-League/Season 8",
+   "date": "2019-10-27",
+   "player": "Ethan",
+   "team_key": "evil geniuses 2018 updated",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Masters Malmö 2019",
+   "page": "DreamHack/2019/Malmö",
+   "date": "2019-10-06",
+   "player": "ZywOo",
+   "team_key": "team vitality 2018",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL One New York 2019",
+   "page": "ESL/One/2019/New York",
+   "date": "2019-09-29",
+   "player": "Brehze",
+   "team_key": "evil geniuses 2018 updated",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "StarLadder Berlin Major 2019",
+   "page": "StarLadder/2019/Major",
+   "date": "2019-09-08",
+   "player": "dev1ce",
+   "team_key": "astralis orig",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "IEM Chicago 2019",
+   "page": "Intel Extreme Masters/Season XIV/Chicago",
+   "date": "2019-07-21",
+   "player": "EliGE",
+   "team_key": "team liquid 2017",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL One Cologne 2019",
+   "page": "ESL/One/2019/Cologne",
+   "date": "2019-07-07",
+   "player": "ZywOo",
+   "team_key": "team vitality 2018",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 9: Finals",
+   "page": "ESL/Pro League/Season 9/Finals",
+   "date": "2019-06-23",
+   "player": "EliGE",
+   "team_key": "team liquid 2017",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ECS Season 7 Finals",
+   "page": "Esports Championship Series/Season 7",
+   "date": "2019-06-09",
+   "player": "ZywOo",
+   "team_key": "team vitality 2018",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Masters Dallas 2019",
+   "page": "DreamHack/2019/Dallas",
+   "date": "2019-06-02",
+   "player": "EliGE",
+   "team_key": "team liquid 2017",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Sydney 2019",
+   "page": "Intel Extreme Masters/Season XIV/Sydney",
+   "date": "2019-05-05",
+   "player": "Twistzz",
+   "team_key": "team liquid 2017",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "StarSeries & i-League CS:GO Season 7",
+   "page": "StarSeries i-League/Season 7",
+   "date": "2019-04-07",
+   "player": "s1mple",
+   "team_key": "natus vincere orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "WESG 2018 World Finals",
+   "page": "World Electronic Sports Games/2018",
+   "date": "2019-03-17",
+   "player": "SHiPZ",
+   "team_key": "windigo",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Katowice Major 2019",
+   "page": "Intel Extreme Masters/Season XIII/World Championship",
+   "date": "2019-03-03",
+   "player": "Magisk",
+   "team_key": "astralis orig",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 8: Finals",
+   "page": "ESL/Pro League/Season 8/Finals",
+   "date": "2018-12-09",
+   "player": "dev1ce",
+   "team_key": "astralis orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ECS Season 6 Finals",
+   "page": "Esports Championship Series/Season 6",
+   "date": "2018-11-25",
+   "player": "dev1ce",
+   "team_key": "astralis orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Chicago 2018",
+   "page": "Intel Extreme Masters/Season XIII/Chicago",
+   "date": "2018-11-11",
+   "player": "dev1ce",
+   "team_key": "astralis orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "EPICENTER 2018",
+   "page": "EPICENTER/2018",
+   "date": "2018-10-28",
+   "player": "NiKo",
+   "team_key": "faze clan 2018",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "StarSeries & i-League CS:GO Season 6",
+   "page": "StarSeries i-League/Season 6",
+   "date": "2018-10-14",
+   "player": "sergej",
+   "team_key": "ence 2018",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL One: New York 2018",
+   "page": "ESL/One/2018/New York",
+   "date": "2018-09-30",
+   "player": "Twistzz",
+   "team_key": "team liquid 2017",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "FACEIT Major: London 2018",
+   "page": "FACEIT/2018/Major",
+   "date": "2018-09-23",
+   "player": "dev1ce",
+   "team_key": "astralis orig",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Masters Stockholm 2018",
+   "page": "DreamHack/2018/Stockholm",
+   "date": "2018-09-02",
+   "player": "MSL",
+   "team_key": "north orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ELEAGUE CS:GO Premier 2018",
+   "page": "ELEAGUE/2018/Premier",
+   "date": "2018-07-29",
+   "player": "dev1ce",
+   "team_key": "astralis orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL One: Cologne 2018",
+   "page": "ESL/One/2018/Cologne",
+   "date": "2018-07-09",
+   "player": "s1mple",
+   "team_key": "natus vincere orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL One: Belo Horizonte 2018",
+   "page": "ESL/One/2018/Belo Horizonte",
+   "date": "2018-06-17",
+   "player": "NiKo",
+   "team_key": "faze clan 2017",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ECS Season 5 Finals",
+   "page": "Esports Championship Series/Season 5",
+   "date": "2018-06-10",
+   "player": "dev1ce",
+   "team_key": "astralis orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "StarSeries & i-League CS:GO Season 5",
+   "page": "StarSeries i-League/Season 5",
+   "date": "2018-06-03",
+   "player": "s1mple",
+   "team_key": "natus vincere orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 7: Finals",
+   "page": "ESL/Pro League/Season 7/Finals",
+   "date": "2018-05-20",
+   "player": "dupreeh",
+   "team_key": "astralis orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Sydney 2018",
+   "page": "Intel Extreme Masters/Season XIII/Sydney",
+   "date": "2018-05-06",
+   "player": "GuardiaN",
+   "team_key": "faze clan 2017",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Masters Marseille 2018",
+   "page": "DreamHack/2018/Marseille",
+   "date": "2018-04-22",
+   "player": "s1mple",
+   "team_key": "natus vincere orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "WESG 2017 World Finals",
+   "page": "World Electronic Sports Games/2017",
+   "date": "2018-03-18",
+   "player": "KRIMZ",
+   "team_key": "fnatic 2015",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Katowice 2018",
+   "page": "Intel Extreme Masters/Season XII/World Championship",
+   "date": "2018-03-04",
+   "player": "flusha",
+   "team_key": "fnatic 2015",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "StarLadder & i-League StarSeries Season 4",
+   "page": "StarLadder i-League/StarSeries/Season 4",
+   "date": "2018-02-25",
+   "player": "s1mple",
+   "team_key": "natus vincere orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ELEAGUE Major: Boston 2018",
+   "page": "ELEAGUE/2018/Major",
+   "date": "2018-01-28",
+   "player": "tarik",
+   "team_key": "cloud9 orig",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "ECS Season 4 Finals",
+   "page": "Esports Championship Series/Season 4",
+   "date": "2017-12-17",
+   "player": "rain",
+   "team_key": "faze clan 2017",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 6: Finals",
+   "page": "ESL/Pro League/Season 6/Finals",
+   "date": "2017-12-10",
+   "player": "coldzera",
+   "team_key": "sk",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Oakland 2017",
+   "page": "Intel Extreme Masters/Season XII/Oakland",
+   "date": "2017-11-19",
+   "player": "REZ",
+   "team_key": "ninjas in pyjamas 2017",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "EPICENTER 2017",
+   "page": "EPICENTER/2017",
+   "date": "2017-10-29",
+   "player": "coldzera",
+   "team_key": "sk",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ELEAGUE CS:GO Premier 2017",
+   "page": "ELEAGUE/2017/Premier",
+   "date": "2017-10-13",
+   "player": "rain",
+   "team_key": "faze clan 2017",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL One: New York 2017",
+   "page": "ESL/One/2017/New York",
+   "date": "2017-09-17",
+   "player": "NiKo",
+   "team_key": "faze clan 2017",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESG Tour Mykonos 2017",
+   "page": "ESG Tour/2017/Mykonos",
+   "date": "2017-09-10",
+   "player": "oskar",
+   "team_key": "mousesports 2016",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Masters Malmö 2017",
+   "page": "DreamHack/2017/Malmö",
+   "date": "2017-09-03",
+   "player": "kennyS",
+   "team_key": "g2 esports 2015",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "PGL Major Kraków 2017",
+   "page": "PGL/2017/Krakow",
+   "date": "2017-07-23",
+   "player": "AdreN",
+   "team_key": "gambit esports1",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "ESL One: Cologne 2017",
+   "page": "ESL/One/2017/Cologne",
+   "date": "2017-07-09",
+   "player": "FalleN",
+   "team_key": "sk",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ECS Season 3 Finals",
+   "page": "Esports Championship Series/Season 3",
+   "date": "2017-06-25",
+   "player": "fer",
+   "team_key": "sk",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 5: Finals",
+   "page": "ESL/Pro League/Season 5/Finals",
+   "date": "2017-06-04",
+   "player": "kennyS",
+   "team_key": "g2 esports 2015",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Sydney 2017",
+   "page": "Intel Extreme Masters/Season XII/Sydney",
+   "date": "2017-05-07",
+   "player": "coldzera",
+   "team_key": "sk",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Katowice 2017",
+   "page": "Intel Extreme Masters/Season XI/World Championship",
+   "date": "2017-03-05",
+   "player": "Xyp9x",
+   "team_key": "astralis orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Masters Las Vegas 2017",
+   "page": "DreamHack/2017/Las Vegas",
+   "date": "2017-02-19",
+   "player": "Snax",
+   "team_key": "virtus.pro 2012 2",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ELEAGUE Major: Atlanta 2017",
+   "page": "ELEAGUE/2017/Major",
+   "date": "2017-01-29",
+   "player": "Kjaerbye",
+   "team_key": "astralis orig",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "WESG 2016 World Finals",
+   "page": "World Electronic Sports Games/2016",
+   "date": "2017-01-15",
+   "player": "kennyS",
+   "team_key": "team envyus",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ECS Season 2 Finals",
+   "page": "Esports Championship Series/Season 2",
+   "date": "2016-12-11",
+   "player": "dev1ce",
+   "team_key": "astralis orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ELEAGUE Season 2",
+   "page": "ELEAGUE/Season 2",
+   "date": "2016-12-03",
+   "player": "RUSH",
+   "team_key": "optic gaming",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM Oakland 2016",
+   "page": "Intel Extreme Masters/Season XI/Oakland",
+   "date": "2016-11-20",
+   "player": "f0rest",
+   "team_key": "ninjas in pyjamas 2012",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 4: Finals",
+   "page": "ESL/Pro League/Season 4/Finals",
+   "date": "2016-10-30",
+   "player": "autimatic",
+   "team_key": "cloud9 orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "EPICENTER 2016",
+   "page": "EPICENTER/2016",
+   "date": "2016-10-23",
+   "player": "k0nfig",
+   "team_key": "team dignitas orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL One: New York 2016",
+   "page": "ESL/One/2016/New York",
+   "date": "2016-10-02",
+   "player": "s1mple",
+   "team_key": "natus vincere orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Bucharest 2016",
+   "page": "DreamHack/2016/Bucharest",
+   "date": "2016-09-18",
+   "player": "NEO",
+   "team_key": "virtus.pro 2012 2",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ELEAGUE Season 1",
+   "page": "ELEAGUE/Season 1",
+   "date": "2016-07-30",
+   "player": "Snax",
+   "team_key": "virtus.pro 2012 2",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL One: Cologne 2016",
+   "page": "ESL/One/2016/Cologne",
+   "date": "2016-07-10",
+   "player": "coldzera",
+   "team_key": "sk",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "ECS Season 1 Finals",
+   "page": "Esports Championship Series/Season 1",
+   "date": "2016-06-26",
+   "player": "ScreaM",
+   "team_key": "g2 esports 2015",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Summer 2016",
+   "page": "DreamHack/2016/Summer",
+   "date": "2016-06-20",
+   "player": "felps",
+   "team_key": "immortals orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL Pro League Season 3: Finals",
+   "page": "ESL/Pro League/Season 3/Finals",
+   "date": "2016-05-15",
+   "player": "coldzera",
+   "team_key": "luminosity gaming orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Masters Malmö 2016",
+   "page": "DreamHack/2016/Malmö",
+   "date": "2016-04-17",
+   "player": "Xizt",
+   "team_key": "ninjas in pyjamas 2012",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "MLG Columbus 2016",
+   "page": "MLG/2016/Columbus",
+   "date": "2016-04-03",
+   "player": "coldzera",
+   "team_key": "luminosity gaming orig",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "IEM Katowice 2016",
+   "page": "Intel Extreme Masters/Season X/World Championship",
+   "date": "2016-03-05",
+   "player": "olofmeister",
+   "team_key": "fnatic 2015",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "Global eSports Cup - Season 1",
+   "page": "Game Show/Global eSports Cup/Season 1",
+   "date": "2016-02-07",
+   "player": "kennyS",
+   "team_key": "team envyus",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Leipzig 2016",
+   "page": "DreamHack/2016/Leipzig",
+   "date": "2016-01-24",
+   "player": "flamie",
+   "team_key": "natus vincere orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "SL i-League StarSeries XIV Finals",
+   "page": "StarLadder/i-League StarSeries/XIV",
+   "date": "2016-01-17",
+   "player": "olofmeister",
+   "team_key": "fnatic 2015",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL ESEA Pro League Season 2: Finals",
+   "page": "ESL ESEA/Pro League/Season 2/Finals",
+   "date": "2015-12-13",
+   "player": "flamie",
+   "team_key": "natus vincere orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "Fragbite Masters Season 5",
+   "page": "Fragbite Masters/Season 5",
+   "date": "2015-12-06",
+   "player": "KRIMZ",
+   "team_key": "fnatic 2015",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "FACEIT 2015 Stage 3 Finals at DH Open Winter 2015",
+   "page": "FACEIT/League/2015/Stage 3/Finals",
+   "date": "2015-11-28",
+   "player": "olofmeister",
+   "team_key": "fnatic 2015",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM San Jose 2015",
+   "page": "Intel Extreme Masters/Season X/San Jose",
+   "date": "2015-11-22",
+   "player": "GuardiaN",
+   "team_key": "natus vincere orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "CEVO Season 8 Professional",
+   "page": "CEVO/Season 8/Professional",
+   "date": "2015-11-08",
+   "player": "Snax",
+   "team_key": "virtus.pro 2012 2",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Open Cluj-Napoca 2015",
+   "page": "DreamHack/2015/Cluj-Napoca",
+   "date": "2015-11-01",
+   "player": "kennyS",
+   "team_key": "team envyus orig",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "PGL CS:GO Championship Series: Season 1",
+   "page": "PGL/Championship Series/Season 1",
+   "date": "2015-10-04",
+   "player": "device",
+   "team_key": "team solomid orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "Gfinity Champion of Champions",
+   "page": "Gfinity/Champion of Champions",
+   "date": "2015-09-27",
+   "player": "NBK",
+   "team_key": "team envyus orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Open London 2015",
+   "page": "DreamHack/2015/London",
+   "date": "2015-09-20",
+   "player": "kennyS",
+   "team_key": "team envyus orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL ESEA Pro League Invitational",
+   "page": "ESL ESEA/Pro League/Invitational",
+   "date": "2015-09-12",
+   "player": "Snax",
+   "team_key": "virtus.pro 2012 2",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL One: Cologne 2015",
+   "page": "ESL/One/2015/Cologne",
+   "date": "2015-08-23",
+   "player": "flusha",
+   "team_key": "fnatic orig",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "IEM gamescom 2015",
+   "page": "Intel Extreme Masters/Season X/gamescom",
+   "date": "2015-08-08",
+   "player": "Happy",
+   "team_key": "team envyus orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "CEVO Season 7: Professional",
+   "page": "CEVO/Season 7/Professional",
+   "date": "2015-07-26",
+   "player": "NEO",
+   "team_key": "virtus.pro 2012 2",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "FACEIT 2015 Stage 2 Finals at DH Valencia 2015",
+   "page": "FACEIT/League/2015/Stage 2/Finals",
+   "date": "2015-07-18",
+   "player": "device",
+   "team_key": "team solomid orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "Electronic Sports World Cup 2015",
+   "page": "Electronic Sports World Cup/2015",
+   "date": "2015-07-12",
+   "player": "GuardiaN",
+   "team_key": "natus vincere orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL ESEA Pro League Season 1 Finals",
+   "page": "ESL ESEA/Pro League/Season 1/Finals",
+   "date": "2015-07-05",
+   "player": "olofmeister",
+   "team_key": "fnatic orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "Gfinity Masters Summer 1",
+   "page": "Gfinity/Masters/Summer 1",
+   "date": "2015-06-28",
+   "player": "shox",
+   "team_key": "team envyus orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "StarLadder StarSeries XIII",
+   "page": "StarLadder/StarSeries/XIII",
+   "date": "2015-06-21",
+   "player": "GuardiaN",
+   "team_key": "natus vincere orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Open Summer 2015",
+   "page": "DreamHack/2015/Summer",
+   "date": "2015-06-15",
+   "player": "olofmeister",
+   "team_key": "fnatic orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "Fragbite Masters Season 4",
+   "page": "Fragbite Masters/Season 4",
+   "date": "2015-06-07",
+   "player": "device",
+   "team_key": "team solomid orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "Gfinity Spring Masters 2",
+   "page": "Gfinity/Masters/Spring 2",
+   "date": "2015-05-17",
+   "player": "JW",
+   "team_key": "fnatic orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Open Tours 2015",
+   "page": "DreamHack/2015/Tours",
+   "date": "2015-05-10",
+   "player": "KRIMZ",
+   "team_key": "fnatic orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "FACEIT League 2015 Stage I Finals",
+   "page": "FACEIT/League/Finals/2015",
+   "date": "2015-05-03",
+   "player": "karrigan",
+   "team_key": "team solomid orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "PGL CS:GO Championship Series Kick-off Season",
+   "page": "PGL/Championship Series/Kick-Off Season",
+   "date": "2015-04-26",
+   "player": "device",
+   "team_key": "team solomid orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESEA Season 18: Global Invite Division",
+   "page": "ESEA/Season 18/Invite",
+   "date": "2015-04-19",
+   "player": "Snax",
+   "team_key": "virtus.pro 2012 2",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "StarLadder StarSeries XII",
+   "page": "StarLadder/StarSeries/XII",
+   "date": "2015-03-29",
+   "player": "Happy",
+   "team_key": "team envyus orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "Gfinity Spring Masters 1",
+   "page": "Gfinity/Spring Masters 1",
+   "date": "2015-03-22",
+   "player": "NBK",
+   "team_key": "team envyus orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL One: Katowice 2015",
+   "page": "ESL/One/2015/Katowice",
+   "date": "2015-03-15",
+   "player": "olofmeister",
+   "team_key": "fnatic orig",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "MLG X-Games Aspen Invitational",
+   "page": "MLG/Aspen Invitational",
+   "date": "2015-01-25",
+   "player": "Happy",
+   "team_key": "team ldlc.com 2012",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESEA Season 17: Global Invite Division",
+   "page": "ESEA/Season 17/Invite",
+   "date": "2014-12-07",
+   "player": "JW",
+   "team_key": "fnatic orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Winter 2014",
+   "page": "DreamHack/2014/Winter",
+   "date": "2014-11-29",
+   "player": "Happy",
+   "team_key": "team ldlc.com 2012",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "Fragbite Masters Season 3",
+   "page": "Fragbite Masters/Season 3",
+   "date": "2014-11-09",
+   "player": "flusha",
+   "team_key": "fnatic orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESWC 2014",
+   "page": "Electronic Sports World Cup/2014",
+   "date": "2014-11-02",
+   "player": "KRIMZ",
+   "team_key": "fnatic orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "FACEIT League - Season 2",
+   "page": "FACEIT/League/Season 2",
+   "date": "2014-10-26",
+   "player": "KRIMZ",
+   "team_key": "fnatic orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "StarLadder StarSeries XI",
+   "page": "StarLadder/StarSeries/XI",
+   "date": "2014-10-19",
+   "player": "kioShiMa",
+   "team_key": "team ldlc.com 2012",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack 2014 Invitational II",
+   "page": "DreamHack/2014/Invitational II",
+   "date": "2014-09-26",
+   "player": "kennyS",
+   "team_key": "titan",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "StarLadder StarSeries X",
+   "page": "StarLadder/StarSeries/X",
+   "date": "2014-08-31",
+   "player": "flusha",
+   "team_key": "fnatic orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL One: Cologne 2014",
+   "page": "ESL/One/2014/Cologne",
+   "date": "2014-08-17",
+   "player": "friberg",
+   "team_key": "ninjas in pyjamas 2012",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "Gfinity G3",
+   "page": "Gfinity/G3",
+   "date": "2014-08-03",
+   "player": "Snax",
+   "team_key": "virtus.pro 2012 2",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESEA Season 16 - Global Invite Division",
+   "page": "ESEA/Season 16/Invite",
+   "date": "2014-06-29",
+   "player": "swag",
+   "team_key": "ibuypower",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Summer 2014",
+   "page": "DreamHack/2014/Summer",
+   "date": "2014-06-16",
+   "player": "f0rest",
+   "team_key": "ninjas in pyjamas 2012",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "StarLadder StarSeries IX",
+   "page": "StarLadder/StarSeries/IX",
+   "date": "2014-05-04",
+   "player": "seized",
+   "team_key": "natus vincere orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL Major Series One: Katowice 2014",
+   "page": "ESL/Major Series One/2014/Katowice",
+   "date": "2014-03-16",
+   "player": "pashaBiceps",
+   "team_key": "virtus.pro 2012 2",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "ESEA Global Finals Season 15",
+   "page": "ESEA/Season 15/Invite",
+   "date": "2014-01-19",
+   "player": "AZK",
+   "team_key": "ibuypower",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "StarLadder StarSeries VIII",
+   "page": "StarLadder/StarSeries/VIII",
+   "date": "2013-12-22",
+   "player": "pashaBiceps",
+   "team_key": "again",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Winter 2013",
+   "page": "DreamHack/2013/Winter",
+   "date": "2013-11-30",
+   "player": "JW",
+   "team_key": "fnatic orig",
+   "major": true,
+   "stier": true
+  },
+  {
+   "event": "Electronic Sports World Cup 2013",
+   "page": "Electronic Sports World Cup/2013",
+   "date": "2013-11-03",
+   "player": "kioShiMa",
+   "team_key": "clan-mystik",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL Major Series One - Fall 2013",
+   "page": "ESL Major Series One/Fall/Main Event",
+   "date": "2013-10-27",
+   "player": "NBK-",
+   "team_key": "verygames",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "StarLadder StarSeries VII",
+   "page": "StarLadder/StarSeries/VII",
+   "date": "2013-10-13",
+   "player": "shox",
+   "team_key": "verygames",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Bucharest 2013",
+   "page": "DreamHack/2013/Bucharest",
+   "date": "2013-09-15",
+   "player": "GeT_RiGhT",
+   "team_key": "ninjas in pyjamas 2012",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESEA Global Finals Season 14",
+   "page": "ESEA/Season 14/Invite",
+   "date": "2013-08-18",
+   "player": "GeT_RiGhT",
+   "team_key": "ninjas in pyjamas 2012",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Summer 2013",
+   "page": "DreamHack/2013/Summer",
+   "date": "2013-06-17",
+   "player": "f0rest",
+   "team_key": "ninjas in pyjamas 2012",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESEA Season 13 - Invite",
+   "page": "ESEA/Season 13/Invite",
+   "date": "2013-04-21",
+   "player": "GeT_RiGhT",
+   "team_key": "ninjas in pyjamas 2012",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "ESL Major Series One - Spring 2013",
+   "page": "ESL Major Series One/Spring/Main Event",
+   "date": "2013-04-14",
+   "player": "GeT_RiGhT",
+   "team_key": "ninjas in pyjamas 2012",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Winter 2012",
+   "page": "DreamHack/2012/Winter",
+   "date": "2012-11-24",
+   "player": "GeT_RiGhT",
+   "team_key": "ninjas in pyjamas 2012",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "Electronic Sports World Cup 2012",
+   "page": "Electronic Sports World Cup/2012",
+   "date": "2012-11-04",
+   "player": "GeT_RiGhT",
+   "team_key": "ninjas in pyjamas 2012",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Summer 2012",
+   "page": "DreamHack/2012/Summer",
+   "date": "2012-06-20",
+   "player": "Gux",
+   "team_key": "fnatic orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "Intel Extreme Masters VI",
+   "page": "Intel Extreme Masters/Season VI/World Championship",
+   "date": "2012-03-10",
+   "player": "pasha",
+   "team_key": "esc gaming orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "World Cyber Games 2011",
+   "page": "World Cyber Games/2011",
+   "date": "2011-12-11",
+   "player": "NEO",
+   "team_key": "esc gaming orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "MSI BEAT IT 2011 at DreamHack Winter",
+   "page": "DreamHack/2011/Winter",
+   "date": "2011-11-27",
+   "player": "Friis",
+   "team_key": "fnatic orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "Electronic Sports World Cup 2011",
+   "page": "Electronic Sports World Cup/2011/Counter-Strike",
+   "date": "2011-10-25",
+   "player": "karrigan",
+   "team_key": "mousesports orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM VI Global Challenge Guangzhou",
+   "page": "Intel Extreme Masters/Season VI/Global Challenge Guangzhou",
+   "date": "2011-10-05",
+   "player": "Gux",
+   "team_key": "fnatic orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "WEG e-Stars 2011",
+   "page": "WEG/e-Stars/2011",
+   "date": "2011-08-20",
+   "player": "NEO",
+   "team_key": "fx",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "DreamHack Summer 2011",
+   "page": "DreamHack/2011/Summer",
+   "date": "2011-06-20",
+   "player": "Delpan",
+   "team_key": "sk",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "Intel Extreme Masters V",
+   "page": "Intel Extreme Masters/Season V/World Championship",
+   "date": "2011-03-05",
+   "player": "NEO",
+   "team_key": "fx",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM V European Championship Finals",
+   "page": "Intel Extreme Masters/Season V/European Championship Finals",
+   "date": "2011-01-23",
+   "player": "Xizt",
+   "team_key": "fnatic orig",
+   "major": false,
+   "stier": true
+  }
+ ],
+ "hltv_mvps_all_count": 347,
+ "top20": {
+  "2025": [
+   {
+    "pos": 1,
+    "player": "ZywOo",
+    "flag": "fr",
+    "teams": [
+     "vit"
+    ]
+   },
+   {
+    "pos": 2,
+    "player": "donk",
+    "flag": "ru",
+    "teams": [
+     "spirit"
+    ]
+   },
+   {
+    "pos": 3,
+    "player": "ropz",
+    "flag": "ee",
+    "teams": [
+     "vit"
+    ]
+   },
+   {
+    "pos": 4,
+    "player": "m0NESY",
+    "flag": "ru",
+    "teams": [
+     "falcons",
+     "g2"
+    ]
+   },
+   {
+    "pos": 5,
+    "player": "sh1ro",
+    "flag": "ru",
+    "teams": [
+     "team spirit"
+    ]
+   },
+   {
+    "pos": 6,
+    "player": "molodoy",
+    "flag": "kz",
+    "teams": [
+     "furia"
+    ]
+   },
+   {
+    "pos": 7,
+    "player": "flameZ",
+    "flag": "il",
+    "teams": [
+     "vit"
+    ]
+   },
+   {
+    "pos": 8,
+    "player": "frozen",
+    "flag": "sk",
+    "teams": [
+     "faze"
+    ]
+   },
+   {
+    "pos": 9,
+    "player": "KSCERATO",
+    "flag": "br",
+    "teams": [
+     "furia"
+    ]
+   },
+   {
+    "pos": 10,
+    "player": "Spinx",
+    "flag": "il",
+    "teams": [
+     "mouz"
+    ]
+   },
+   {
+    "pos": 11,
+    "player": "Twistzz",
+    "flag": "ca",
+    "teams": [
+     "faze",
+     "tl"
+    ]
+   },
+   {
+    "pos": 12,
+    "player": "mezii",
+    "flag": "uk",
+    "teams": [
+     "vit"
+    ]
+   },
+   {
+    "pos": 13,
+    "player": "Senzu",
+    "flag": "mn",
+    "teams": [
+     "mongolz"
+    ]
+   },
+   {
+    "pos": 14,
+    "player": "XANTARES",
+    "flag": "tr",
+    "teams": [
+     "aurora",
+     "ef"
+    ]
+   },
+   {
+    "pos": 15,
+    "player": "YEKINDAR",
+    "flag": "lv",
+    "teams": [
+     "furia"
+    ]
+   },
+   {
+    "pos": 16,
+    "player": "xertioN",
+    "flag": "il",
+    "teams": [
+     "mouz"
+    ]
+   },
+   {
+    "pos": 17,
+    "player": "torzsi",
+    "flag": "hu",
+    "teams": [
+     "mouz"
+    ]
+   },
+   {
+    "pos": 18,
+    "player": "NiKo",
+    "flag": "ba",
+    "teams": [
+     "falcons"
+    ]
+   },
+   {
+    "pos": 19,
+    "player": "iM",
+    "flag": "ro",
+    "teams": [
+     "navi"
+    ]
+   },
+   {
+    "pos": 20,
+    "player": "b1t",
+    "flag": "ua",
+    "teams": [
+     "navi"
+    ]
+   }
+  ],
+  "2024": [
+   {
+    "pos": 1,
+    "player": "donk",
+    "flag": "ru",
+    "teams": [
+     "spirit"
+    ]
+   },
+   {
+    "pos": 2,
+    "player": "m0NESY",
+    "flag": "ru",
+    "teams": [
+     "g2"
+    ]
+   },
+   {
+    "pos": 3,
+    "player": "ZywOo",
+    "flag": "fr",
+    "teams": [
+     "vit"
+    ]
+   },
+   {
+    "pos": 4,
+    "player": "NiKo",
+    "flag": "ba",
+    "teams": [
+     "g2"
+    ]
+   },
+   {
+    "pos": 5,
+    "player": "jL",
+    "flag": "lt",
+    "teams": [
+     "navi"
+    ]
+   },
+   {
+    "pos": 6,
+    "player": "sh1ro",
+    "flag": "ru",
+    "teams": [
+     "spirit"
+    ]
+   },
+   {
+    "pos": 7,
+    "player": "flameZ",
+    "flag": "il",
+    "teams": [
+     "vitality"
+    ]
+   },
+   {
+    "pos": 8,
+    "player": "broky",
+    "flag": "lv",
+    "teams": [
+     "FaZe"
+    ]
+   },
+   {
+    "pos": 9,
+    "player": "b1t",
+    "flag": "ua",
+    "teams": [
+     "navi"
+    ]
+   },
+   {
+    "pos": 10,
+    "player": "frozen",
+    "flag": "sk",
+    "teams": [
+     "faze"
+    ]
+   },
+   {
+    "pos": 11,
+    "player": "w0nderful",
+    "flag": "ua",
+    "teams": [
+     "navi"
+    ]
+   },
+   {
+    "pos": 12,
+    "player": "malbsMd",
+    "flag": "gt",
+    "teams": [
+     "g2",
+     "m80"
+    ]
+   },
+   {
+    "pos": 13,
+    "player": "Spinx",
+    "flag": "il",
+    "teams": [
+     "vit"
+    ]
+   },
+   {
+    "pos": 14,
+    "player": "xertioN",
+    "flag": "il",
+    "teams": [
+     "mouz"
+    ]
+   },
+   {
+    "pos": 15,
+    "player": "XANTARES",
+    "flag": "tr",
+    "teams": [
+     "ef"
+    ]
+   },
+   {
+    "pos": 16,
+    "player": "iM",
+    "flag": "ro",
+    "teams": [
+     "navi"
+    ]
+   },
+   {
+    "pos": 17,
+    "player": "Jimpphat",
+    "flag": "fi",
+    "teams": [
+     "mouz"
+    ]
+   },
+   {
+    "pos": 18,
+    "player": "ropz",
+    "flag": "ee",
+    "teams": [
+     "faze"
+    ]
+   },
+   {
+    "pos": 19,
+    "player": "EliGE",
+    "flag": "us",
+    "teams": [
+     "col"
+    ]
+   },
+   {
+    "pos": 20,
+    "player": "torzsi",
+    "flag": "hu",
+    "teams": [
+     "mouz"
+    ]
+   }
+  ],
+  "2023": [
+   {
+    "pos": 1,
+    "player": "ZywOo",
+    "flag": "fr",
+    "teams": [
+     "VIT"
+    ]
+   },
+   {
+    "pos": 2,
+    "player": "NiKo",
+    "flag": "ba",
+    "teams": [
+     "G2"
+    ]
+   },
+   {
+    "pos": 3,
+    "player": "ropz",
+    "flag": "ee",
+    "teams": [
+     "FAZE"
+    ]
+   },
+   {
+    "pos": 4,
+    "player": "m0NESY",
+    "flag": "ru",
+    "teams": [
+     "G2"
+    ]
+   },
+   {
+    "pos": 5,
+    "player": "Spinx",
+    "flag": "il",
+    "teams": [
+     "VIT"
+    ]
+   },
+   {
+    "pos": 6,
+    "player": "SunPayus",
+    "flag": "es",
+    "teams": [
+     "ENCE"
+    ]
+   },
+   {
+    "pos": 7,
+    "player": "s1mple",
+    "flag": "ua",
+    "teams": [
+     "NAVI"
+    ]
+   },
+   {
+    "pos": 8,
+    "player": "sh1ro",
+    "flag": "ru",
+    "teams": [
+     "C9"
+    ]
+   },
+   {
+    "pos": 9,
+    "player": "stavn",
+    "flag": "dk",
+    "teams": [
+     "Astralis",
+     "heroic"
+    ]
+   },
+   {
+    "pos": 10,
+    "player": "broky",
+    "flag": "lv",
+    "teams": [
+     "FaZe"
+    ]
+   },
+   {
+    "pos": 11,
+    "player": "dev1ce",
+    "flag": "dk",
+    "teams": [
+     "Astralis"
+    ]
+   },
+   {
+    "pos": 12,
+    "player": "frozen",
+    "flag": "sk",
+    "teams": [
+     "FaZe",
+     "MOUZ"
+    ]
+   },
+   {
+    "pos": 13,
+    "player": "huNter-",
+    "flag": "ba",
+    "teams": [
+     "G2"
+    ]
+   },
+   {
+    "pos": 14,
+    "player": "NertZ",
+    "flag": "il",
+    "teams": [
+     "ENCE"
+    ]
+   },
+   {
+    "pos": 15,
+    "player": "jabbi",
+    "flag": "dk",
+    "teams": [
+     "Astralis",
+     "heroic"
+    ]
+   },
+   {
+    "pos": 16,
+    "player": "blameF",
+    "flag": "dk",
+    "teams": [
+     "Astralis"
+    ]
+   },
+   {
+    "pos": 17,
+    "player": "Magisk",
+    "flag": "dk",
+    "teams": [
+     "VIT"
+    ]
+   },
+   {
+    "pos": 18,
+    "player": "cadiaN",
+    "flag": "dk",
+    "teams": [
+     "Heroic"
+    ]
+   },
+   {
+    "pos": 19,
+    "player": "KSCERATO",
+    "flag": "br",
+    "teams": [
+     "Furia"
+    ]
+   },
+   {
+    "pos": 20,
+    "player": "Twistzz",
+    "flag": "ca",
+    "teams": [
+     "FaZe"
+    ]
+   }
+  ],
+  "2022": [
+   {
+    "pos": 1,
+    "player": "s1mple",
+    "flag": "ua",
+    "teams": [
+     "NAVI"
+    ]
+   },
+   {
+    "pos": 2,
+    "player": "ZywOo",
+    "flag": "fr",
+    "teams": [
+     "vitality"
+    ]
+   },
+   {
+    "pos": 3,
+    "player": "sh1ro",
+    "flag": "ru",
+    "teams": [
+     "c9",
+     "players",
+     "gambit"
+    ]
+   },
+   {
+    "pos": 4,
+    "player": "Ax1Le",
+    "flag": "ru",
+    "teams": [
+     "c9",
+     "players",
+     "gambit"
+    ]
+   },
+   {
+    "pos": 5,
+    "player": "NiKo",
+    "flag": "ba",
+    "teams": [
+     "G2"
+    ]
+   },
+   {
+    "pos": 6,
+    "player": "broky",
+    "flag": "lv",
+    "teams": [
+     "faze"
+    ]
+   },
+   {
+    "pos": 7,
+    "player": "m0NESY",
+    "flag": "ru",
+    "teams": [
+     "G2"
+    ]
+   },
+   {
+    "pos": 8,
+    "player": "ropz",
+    "flag": "ee",
+    "teams": [
+     "faze"
+    ]
+   },
+   {
+    "pos": 9,
+    "player": "KSCERATO",
+    "flag": "br",
+    "teams": [
+     "furia"
+    ]
+   },
+   {
+    "pos": 10,
+    "player": "stavn",
+    "flag": "dk",
+    "teams": [
+     "heroic"
+    ]
+   },
+   {
+    "pos": 11,
+    "player": "Twistzz",
+    "flag": "ca",
+    "teams": [
+     "faze"
+    ]
+   },
+   {
+    "pos": 12,
+    "player": "blameF",
+    "flag": "dk",
+    "teams": [
+     "astralis"
+    ]
+   },
+   {
+    "pos": 13,
+    "player": "rain",
+    "flag": "no",
+    "teams": [
+     "faze"
+    ]
+   },
+   {
+    "pos": 14,
+    "player": "huNter-",
+    "flag": "ba",
+    "teams": [
+     "G2"
+    ]
+   },
+   {
+    "pos": 15,
+    "player": "YEKINDAR",
+    "flag": "lv",
+    "teams": [
+     "TL",
+     "Outsiders",
+     "VP"
+    ]
+   },
+   {
+    "pos": 16,
+    "player": "b1t",
+    "flag": "ua",
+    "teams": [
+     "NAVI"
+    ]
+   },
+   {
+    "pos": 17,
+    "player": "frozen",
+    "flag": "sk",
+    "teams": [
+     "MOUZ"
+    ]
+   },
+   {
+    "pos": 18,
+    "player": "Spinx",
+    "flag": "il",
+    "teams": [
+     "VIT",
+     "ENCE"
+    ]
+   },
+   {
+    "pos": 19,
+    "player": "yuurih",
+    "flag": "br",
+    "teams": [
+     "FURIA"
+    ]
+   },
+   {
+    "pos": 20,
+    "player": "Jame",
+    "flag": "ru",
+    "teams": [
+     "Outsiders",
+     "VP"
+    ]
+   }
+  ],
+  "2021": [
+   {
+    "pos": 1,
+    "player": "s1mple",
+    "flag": "ua",
+    "teams": [
+     "NAVI"
+    ]
+   },
+   {
+    "pos": 2,
+    "player": "ZywOo",
+    "flag": "fr",
+    "teams": [
+     "VIT"
+    ]
+   },
+   {
+    "pos": 3,
+    "player": "NiKo",
+    "flag": "ba",
+    "teams": [
+     "G2"
+    ]
+   },
+   {
+    "pos": 4,
+    "player": "sh1ro",
+    "flag": "ru",
+    "teams": [
+     "Gambit"
+    ]
+   },
+   {
+    "pos": 5,
+    "player": "Ax1Le",
+    "flag": "ru",
+    "teams": [
+     "Gambit"
+    ]
+   },
+   {
+    "pos": 6,
+    "player": "HObbit",
+    "flag": "kz",
+    "teams": [
+     "Gambit"
+    ]
+   },
+   {
+    "pos": 7,
+    "player": "electroNic",
+    "flag": "ru",
+    "teams": [
+     "NAVI"
+    ]
+   },
+   {
+    "pos": 8,
+    "player": "YEKINDAR",
+    "flag": "lv",
+    "teams": [
+     "VP"
+    ]
+   },
+   {
+    "pos": 9,
+    "player": "b1t",
+    "flag": "ua",
+    "teams": [
+     "NAVI"
+    ]
+   },
+   {
+    "pos": 10,
+    "player": "Jame",
+    "flag": "ru",
+    "teams": [
+     "VP"
+    ]
+   },
+   {
+    "pos": 11,
+    "player": "dev1ce",
+    "flag": "dk",
+    "teams": [
+     "NiP",
+     "Astralis"
+    ]
+   },
+   {
+    "pos": 12,
+    "player": "huNter-",
+    "flag": "ba",
+    "teams": [
+     "G2"
+    ]
+   },
+   {
+    "pos": 13,
+    "player": "blameF",
+    "flag": "dk",
+    "teams": [
+     "Astralis",
+     "COL"
+    ]
+   },
+   {
+    "pos": 14,
+    "player": "NAF",
+    "flag": "ca",
+    "teams": [
+     "TL"
+    ]
+   },
+   {
+    "pos": 15,
+    "player": "KSCERATO",
+    "flag": "br",
+    "teams": [
+     "FURIA"
+    ]
+   },
+   {
+    "pos": 16,
+    "player": "stavn",
+    "flag": "dk",
+    "teams": [
+     "Heroic"
+    ]
+   },
+   {
+    "pos": 17,
+    "player": "Twistzz",
+    "flag": "ca",
+    "teams": [
+     "FaZe"
+    ]
+   },
+   {
+    "pos": 18,
+    "player": "ropz",
+    "flag": "ee",
+    "teams": [
+     "MOUZ"
+    ]
+   },
+   {
+    "pos": 19,
+    "player": "EliGE",
+    "flag": "us",
+    "teams": [
+     "TL"
+    ]
+   },
+   {
+    "pos": 20,
+    "player": "broky",
+    "flag": "lv",
+    "teams": [
+     "FaZe"
+    ]
+   }
+  ],
+  "2020": [
+   {
+    "pos": 1,
+    "player": "ZywOo",
+    "flag": "fr",
+    "teams": [
+     "VIT"
+    ]
+   },
+   {
+    "pos": 2,
+    "player": "s1mple",
+    "flag": "ua",
+    "teams": [
+     "NAVI"
+    ]
+   },
+   {
+    "pos": 3,
+    "player": "dev1ce",
+    "flag": "dk",
+    "teams": [
+     "Astralis"
+    ]
+   },
+   {
+    "pos": 4,
+    "player": "NiKo",
+    "flag": "ba",
+    "teams": [
+     "G2",
+     "FaZe"
+    ]
+   },
+   {
+    "pos": 5,
+    "player": "electronic",
+    "flag": "ru",
+    "teams": [
+     "NAVI"
+    ]
+   },
+   {
+    "pos": 6,
+    "player": "blameF",
+    "flag": "dk",
+    "teams": [
+     "COL"
+    ]
+   },
+   {
+    "pos": 7,
+    "player": "ropz",
+    "flag": "ee",
+    "teams": [
+     "mouz"
+    ]
+   },
+   {
+    "pos": 8,
+    "player": "EliGE",
+    "flag": "us",
+    "teams": [
+     "TL"
+    ]
+   },
+   {
+    "pos": 9,
+    "player": "dupreeh",
+    "flag": "dk",
+    "teams": [
+     "Astralis"
+    ]
+   },
+   {
+    "pos": 10,
+    "player": "syrsoN",
+    "flag": "de",
+    "teams": [
+     "BIG"
+    ]
+   },
+   {
+    "pos": 11,
+    "player": "Magisk",
+    "flag": "dk",
+    "teams": [
+     "Astralis"
+    ]
+   },
+   {
+    "pos": 12,
+    "player": "stavn",
+    "flag": "dk",
+    "teams": [
+     "Heroic",
+     "fpx"
+    ]
+   },
+   {
+    "pos": 13,
+    "player": "huNter-",
+    "flag": "ba",
+    "teams": [
+     "G2"
+    ]
+   },
+   {
+    "pos": 14,
+    "player": "yuurih",
+    "flag": "br",
+    "teams": [
+     "FURIA"
+    ]
+   },
+   {
+    "pos": 15,
+    "player": "Brollan",
+    "flag": "se",
+    "teams": [
+     "FNC"
+    ]
+   },
+   {
+    "pos": 16,
+    "player": "HEN1",
+    "flag": "br",
+    "teams": [
+     "FURIA"
+    ]
+   },
+   {
+    "pos": 17,
+    "player": "KRIMZ",
+    "flag": "se",
+    "teams": [
+     "FNC"
+    ]
+   },
+   {
+    "pos": 18,
+    "player": "KSCERATO",
+    "flag": "br",
+    "teams": [
+     "FURIA"
+    ]
+   },
+   {
+    "pos": 19,
+    "player": "jks",
+    "flag": "au",
+    "teams": [
+     "COL",
+     "100T"
+    ]
+   },
+   {
+    "pos": 20,
+    "player": "Brehze",
+    "flag": "us",
+    "teams": [
+     "EG"
+    ]
+   }
+  ],
+  "2019": [
+   {
+    "pos": 1,
+    "player": "ZywOo",
+    "flag": "fr",
+    "teams": [
+     "VIT"
+    ]
+   },
+   {
+    "pos": 2,
+    "player": "s1mple",
+    "flag": "ua",
+    "teams": [
+     "NAVI"
+    ]
+   },
+   {
+    "pos": 3,
+    "player": "dev1ce",
+    "flag": "dk",
+    "teams": [
+     "Astralis"
+    ]
+   },
+   {
+    "pos": 4,
+    "player": "EliGE",
+    "flag": "us",
+    "teams": [
+     "TL"
+    ]
+   },
+   {
+    "pos": 5,
+    "player": "Magisk",
+    "flag": "dk",
+    "teams": [
+     "Astralis"
+    ]
+   },
+   {
+    "pos": 6,
+    "player": "electronic",
+    "flag": "ru",
+    "teams": [
+     "NAVI"
+    ]
+   },
+   {
+    "pos": 7,
+    "player": "NAF",
+    "flag": "ca",
+    "teams": [
+     "TL"
+    ]
+   },
+   {
+    "pos": 8,
+    "player": "Brehze",
+    "flag": "us",
+    "teams": [
+     "EG",
+     "nrg"
+    ]
+   },
+   {
+    "pos": 9,
+    "player": "Twistzz",
+    "flag": "ca",
+    "teams": [
+     "TL"
+    ]
+   },
+   {
+    "pos": 10,
+    "player": "ropz",
+    "flag": "ee",
+    "teams": [
+     "mouz"
+    ]
+   },
+   {
+    "pos": 11,
+    "player": "NiKo",
+    "flag": "ba",
+    "teams": [
+     "FaZe"
+    ]
+   },
+   {
+    "pos": 12,
+    "player": "woxic",
+    "flag": "tr",
+    "teams": [
+     "mouz",
+     "HR"
+    ]
+   },
+   {
+    "pos": 13,
+    "player": "sergej",
+    "flag": "fi",
+    "teams": [
+     "ence"
+    ]
+   },
+   {
+    "pos": 14,
+    "player": "Xyp9x",
+    "flag": "dk",
+    "teams": [
+     "Astralis"
+    ]
+   },
+   {
+    "pos": 15,
+    "player": "jks",
+    "flag": "au",
+    "teams": [
+     "100t",
+     "RNG"
+    ]
+   },
+   {
+    "pos": 16,
+    "player": "dupreeh",
+    "flag": "dk",
+    "teams": [
+     "Astralis"
+    ]
+   },
+   {
+    "pos": 17,
+    "player": "KRIMZ",
+    "flag": "se",
+    "teams": [
+     "FNC"
+    ]
+   },
+   {
+    "pos": 18,
+    "player": "CeRq",
+    "flag": "bg",
+    "teams": [
+     "EG",
+     "nrg"
+    ]
+   },
+   {
+    "pos": 19,
+    "player": "Brollan",
+    "flag": "se",
+    "teams": [
+     "FNC"
+    ]
+   },
+   {
+    "pos": 20,
+    "player": "Ethan",
+    "flag": "us",
+    "teams": [
+     "EG",
+     "nrg"
+    ]
+   }
+  ],
+  "2018": [
+   {
+    "pos": 1,
+    "player": "s1mple",
+    "flag": "ua",
+    "teams": [
+     "NAVI"
+    ]
+   },
+   {
+    "pos": 2,
+    "player": "dev1ce",
+    "flag": "dk",
+    "teams": [
+     "Astralis"
+    ]
+   },
+   {
+    "pos": 3,
+    "player": "NiKo",
+    "flag": "ba",
+    "teams": [
+     "FaZe"
+    ]
+   },
+   {
+    "pos": 4,
+    "player": "electronic",
+    "flag": "ru",
+    "teams": [
+     "NAVI"
+    ]
+   },
+   {
+    "pos": 5,
+    "player": "dupreeh",
+    "flag": "dk",
+    "teams": [
+     "Astralis"
+    ]
+   },
+   {
+    "pos": 6,
+    "player": "NAF",
+    "flag": "ca",
+    "teams": [
+     "TL",
+     "RNG"
+    ]
+   },
+   {
+    "pos": 7,
+    "player": "Magisk",
+    "flag": "dk",
+    "teams": [
+     "Astralis"
+    ]
+   },
+   {
+    "pos": 8,
+    "player": "gla1ve",
+    "flag": "dk",
+    "teams": [
+     "Astralis"
+    ]
+   },
+   {
+    "pos": 9,
+    "player": "KRIMZ",
+    "flag": "se",
+    "teams": [
+     "FNC"
+    ]
+   },
+   {
+    "pos": 10,
+    "player": "coldzera",
+    "flag": "br",
+    "teams": [
+     "MIBR",
+     "SK"
+    ]
+   },
+   {
+    "pos": 11,
+    "player": "GuardiaN",
+    "flag": "sk",
+    "teams": [
+     "FaZe"
+    ]
+   },
+   {
+    "pos": 12,
+    "player": "Twistzz",
+    "flag": "ca",
+    "teams": [
+     "TL"
+    ]
+   },
+   {
+    "pos": 13,
+    "player": "Xyp9x",
+    "flag": "dk",
+    "teams": [
+     "Astralis"
+    ]
+   },
+   {
+    "pos": 14,
+    "player": "oskar",
+    "flag": "cz",
+    "teams": [
+     "mouz"
+    ]
+   },
+   {
+    "pos": 15,
+    "player": "EliGE",
+    "flag": "us",
+    "teams": [
+     "TL"
+    ]
+   },
+   {
+    "pos": 16,
+    "player": "suNny",
+    "flag": "fi",
+    "teams": [
+     "mouz"
+    ]
+   },
+   {
+    "pos": 17,
+    "player": "autimatic",
+    "flag": "us",
+    "teams": [
+     "C9"
+    ]
+   },
+   {
+    "pos": 18,
+    "player": "rain",
+    "flag": "no",
+    "teams": [
+     "FaZe"
+    ]
+   },
+   {
+    "pos": 19,
+    "player": "ropz",
+    "flag": "ee",
+    "teams": [
+     "mouz"
+    ]
+   },
+   {
+    "pos": 20,
+    "player": "valde",
+    "flag": "dk",
+    "teams": [
+     "North"
+    ]
+   }
+  ],
+  "2017": [
+   {
+    "pos": 1,
+    "player": "coldzera",
+    "flag": "br",
+    "teams": [
+     "SK"
+    ]
+   },
+   {
+    "pos": 2,
+    "player": "NiKo",
+    "flag": "ba",
+    "teams": [
+     "FaZe",
+     "mouz"
+    ]
+   },
+   {
+    "pos": 3,
+    "player": "fer",
+    "flag": "br",
+    "teams": [
+     "SK"
+    ]
+   },
+   {
+    "pos": 4,
+    "player": "rain",
+    "flag": "no",
+    "teams": [
+     "FaZe"
+    ]
+   },
+   {
+    "pos": 5,
+    "player": "dev1ce",
+    "flag": "dk",
+    "teams": [
+     "Astralis"
+    ]
+   },
+   {
+    "pos": 6,
+    "player": "FalleN",
+    "flag": "br",
+    "teams": [
+     "SK"
+    ]
+   },
+   {
+    "pos": 7,
+    "player": "kennyS",
+    "flag": "fr",
+    "teams": [
+     "G2",
+     "nV"
+    ]
+   },
+   {
+    "pos": 8,
+    "player": "s1mple",
+    "flag": "ua",
+    "teams": [
+     "NAVI"
+    ]
+   },
+   {
+    "pos": 9,
+    "player": "GuardiaN",
+    "flag": "sk",
+    "teams": [
+     "FaZe",
+     "NAVI"
+    ]
+   },
+   {
+    "pos": 10,
+    "player": "dupreeh",
+    "flag": "dk",
+    "teams": [
+     "Astralis"
+    ]
+   },
+   {
+    "pos": 11,
+    "player": "HObbit",
+    "flag": "kz",
+    "teams": [
+     "Gambit"
+    ]
+   },
+   {
+    "pos": 12,
+    "player": "EliGE",
+    "flag": "us",
+    "teams": [
+     "TL"
+    ]
+   },
+   {
+    "pos": 13,
+    "player": "Xyp9x",
+    "flag": "dk",
+    "teams": [
+     "Astralis"
+    ]
+   },
+   {
+    "pos": 14,
+    "player": "k0nfig",
+    "flag": "dk",
+    "teams": [
+     "North"
+    ]
+   },
+   {
+    "pos": 15,
+    "player": "Kjaerbye",
+    "flag": "dk",
+    "teams": [
+     "Astralis"
+    ]
+   },
+   {
+    "pos": 16,
+    "player": "oskar",
+    "flag": "cz",
+    "teams": [
+     "mouz"
+    ]
+   },
+   {
+    "pos": 17,
+    "player": "AdreN",
+    "flag": "kz",
+    "teams": [
+     "Gambit"
+    ]
+   },
+   {
+    "pos": 18,
+    "player": "boltz",
+    "flag": "br",
+    "teams": [
+     "SK",
+     "IMT"
+    ]
+   },
+   {
+    "pos": 19,
+    "player": "olofmeister",
+    "flag": "se",
+    "teams": [
+     "FaZe",
+     "FNC"
+    ]
+   },
+   {
+    "pos": 20,
+    "player": "Snax",
+    "flag": "pl",
+    "teams": [
+     "VP"
+    ]
+   }
+  ],
+  "2016": [
+   {
+    "pos": 1,
+    "player": "coldzera",
+    "flag": "br",
+    "teams": [
+     "SK",
+     "LG"
+    ]
+   },
+   {
+    "pos": 2,
+    "player": "FalleN",
+    "flag": "br",
+    "teams": [
+     "SK",
+     "LG"
+    ]
+   },
+   {
+    "pos": 3,
+    "player": "dev1ce",
+    "flag": "dk",
+    "teams": [
+     "Astralis",
+     "TQM"
+    ]
+   },
+   {
+    "pos": 4,
+    "player": "s1mple",
+    "flag": "ua",
+    "teams": [
+     "NAVI",
+     "Worst Players",
+     "TL"
+    ]
+   },
+   {
+    "pos": 5,
+    "player": "Snax",
+    "flag": "pl",
+    "teams": [
+     "VP"
+    ]
+   },
+   {
+    "pos": 6,
+    "player": "shox",
+    "flag": "fr",
+    "teams": [
+     "G2",
+     "ex-Titan",
+     "Titan"
+    ]
+   },
+   {
+    "pos": 7,
+    "player": "f0rest",
+    "flag": "se",
+    "teams": [
+     "NiP"
+    ]
+   },
+   {
+    "pos": 8,
+    "player": "olofmeister",
+    "flag": "se",
+    "teams": [
+     "FNC"
+    ]
+   },
+   {
+    "pos": 9,
+    "player": "ScreaM",
+    "flag": "be",
+    "teams": [
+     "G2",
+     "ex-Titan",
+     "Titan"
+    ]
+   },
+   {
+    "pos": 10,
+    "player": "flusha",
+    "flag": "se",
+    "teams": [
+     "GODSENT",
+     "FNC"
+    ]
+   },
+   {
+    "pos": 11,
+    "player": "NiKo",
+    "flag": "ba",
+    "teams": [
+     "mouz"
+    ]
+   },
+   {
+    "pos": 12,
+    "player": "flamie",
+    "flag": "ru",
+    "teams": [
+     "NAVI"
+    ]
+   },
+   {
+    "pos": 13,
+    "player": "kennyS",
+    "flag": "fr",
+    "teams": [
+     "nV"
+    ]
+   },
+   {
+    "pos": 14,
+    "player": "Magisk",
+    "flag": "dk",
+    "teams": [
+     "DIG",
+     "SK"
+    ]
+   },
+   {
+    "pos": 15,
+    "player": "fer",
+    "flag": "br",
+    "teams": [
+     "SK",
+     "LG"
+    ]
+   },
+   {
+    "pos": 16,
+    "player": "Kjaerbye",
+    "flag": "dk",
+    "teams": [
+     "Astralis",
+     "DIG"
+    ]
+   },
+   {
+    "pos": 17,
+    "player": "GuardiaN",
+    "flag": "sk",
+    "teams": [
+     "NAVI"
+    ]
+   },
+   {
+    "pos": 18,
+    "player": "GeT_RiGhT",
+    "flag": "se",
+    "teams": [
+     "NiP"
+    ]
+   },
+   {
+    "pos": 19,
+    "player": "fnx",
+    "flag": "br",
+    "teams": [
+     "SK",
+     "LG"
+    ]
+   },
+   {
+    "pos": 20,
+    "player": "dennis",
+    "flag": "se",
+    "teams": [
+     "FNC"
+    ]
+   }
+  ],
+  "2015": [
+   {
+    "pos": 1,
+    "player": "olofmeister",
+    "flag": "se",
+    "teams": [
+     "FNC"
+    ]
+   },
+   {
+    "pos": 2,
+    "player": "GuardiaN",
+    "flag": "sk",
+    "teams": [
+     "NAVI"
+    ]
+   },
+   {
+    "pos": 3,
+    "player": "dev1ce",
+    "flag": "dk",
+    "teams": [
+     "TQM",
+     "TSM",
+     "DIG"
+    ]
+   },
+   {
+    "pos": 4,
+    "player": "Snax",
+    "flag": "pl",
+    "teams": [
+     "VP"
+    ]
+   },
+   {
+    "pos": 5,
+    "player": "flusha",
+    "flag": "se",
+    "teams": [
+     "FNC"
+    ]
+   },
+   {
+    "pos": 6,
+    "player": "kennyS",
+    "flag": "fr",
+    "teams": [
+     "Titan",
+     "nV"
+    ]
+   },
+   {
+    "pos": 7,
+    "player": "KRIMZ",
+    "flag": "se",
+    "teams": [
+     "FNC"
+    ]
+   },
+   {
+    "pos": 8,
+    "player": "Happy",
+    "flag": "fr",
+    "teams": [
+     "nV",
+     "LDLC"
+    ]
+   },
+   {
+    "pos": 9,
+    "player": "NBK-",
+    "flag": "fr",
+    "teams": [
+     "nV",
+     "LDLC"
+    ]
+   },
+   {
+    "pos": 10,
+    "player": "JW",
+    "flag": "se",
+    "teams": [
+     "FNC"
+    ]
+   },
+   {
+    "pos": 11,
+    "player": "GeT_RiGhT",
+    "flag": "se",
+    "teams": [
+     "NiP"
+    ]
+   },
+   {
+    "pos": 12,
+    "player": "dupreeh",
+    "flag": "dk",
+    "teams": [
+     "TQM",
+     "TSM",
+     "DIG"
+    ]
+   },
+   {
+    "pos": 13,
+    "player": "shox",
+    "flag": "fr",
+    "teams": [
+     "Titan",
+     "nV",
+     "LDLC"
+    ]
+   },
+   {
+    "pos": 14,
+    "player": "flamie",
+    "flag": "ru",
+    "teams": [
+     "NAVI",
+     "HR",
+     "dAT Team"
+    ]
+   },
+   {
+    "pos": 15,
+    "player": "cajunb",
+    "flag": "dk",
+    "teams": [
+     "TQM",
+     "TSM",
+     "DIG"
+    ]
+   },
+   {
+    "pos": 16,
+    "player": "f0rest",
+    "flag": "se",
+    "teams": [
+     "NiP"
+    ]
+   },
+   {
+    "pos": 17,
+    "player": "NEO",
+    "flag": "pl",
+    "teams": [
+     "VP"
+    ]
+   },
+   {
+    "pos": 18,
+    "player": "apEX",
+    "flag": "fr",
+    "teams": [
+     "Titan",
+     "nV"
+    ]
+   },
+   {
+    "pos": 19,
+    "player": "allu",
+    "flag": "fi",
+    "teams": [
+     "mouz",
+     "3DMAX",
+     "NiP"
+    ]
+   },
+   {
+    "pos": 20,
+    "player": "Skadoodle",
+    "flag": "us",
+    "teams": [
+     "C9",
+     "GX",
+     "iBP"
+    ]
+   }
+  ],
+  "2014": [
+   {
+    "pos": 1,
+    "player": "GeT_RiGhT",
+    "flag": "se",
+    "teams": [
+     "NiP"
+    ]
+   },
+   {
+    "pos": 2,
+    "player": "flusha",
+    "flag": "se",
+    "teams": [
+     "FNC"
+    ]
+   },
+   {
+    "pos": 3,
+    "player": "pashaBiceps",
+    "flag": "pl",
+    "teams": [
+     "VP",
+     "AGAiN"
+    ]
+   },
+   {
+    "pos": 4,
+    "player": "Snax",
+    "flag": "pl",
+    "teams": [
+     "VP",
+     "AGAiN"
+    ]
+   },
+   {
+    "pos": 5,
+    "player": "JW",
+    "flag": "se",
+    "teams": [
+     "FNC"
+    ]
+   },
+   {
+    "pos": 6,
+    "player": "kennyS",
+    "flag": "fr",
+    "teams": [
+     "Titan",
+     "Clan-Mystik",
+     "Recursive"
+    ]
+   },
+   {
+    "pos": 7,
+    "player": "f0rest",
+    "flag": "se",
+    "teams": [
+     "NiP"
+    ]
+   },
+   {
+    "pos": 8,
+    "player": "shox",
+    "flag": "fr",
+    "teams": [
+     "LDLC",
+     "Mercenary",
+     "Epsilon",
+     "Clan-Mystik",
+     "Titan"
+    ]
+   },
+   {
+    "pos": 9,
+    "player": "KRIMZ",
+    "flag": "se",
+    "teams": [
+     "FNC",
+     "TEAMGLOBAL",
+     "LGB"
+    ]
+   },
+   {
+    "pos": 10,
+    "player": "Happy",
+    "flag": "fr",
+    "teams": [
+     "LDLC",
+     "Mercenary",
+     "Recursive"
+    ]
+   },
+   {
+    "pos": 11,
+    "player": "GuardiaN",
+    "flag": "sk",
+    "teams": [
+     "NAVI"
+    ]
+   },
+   {
+    "pos": 12,
+    "player": "olofmeister",
+    "flag": "se",
+    "teams": [
+     "FNC",
+     "TEAMGLOBAL",
+     "LGB"
+    ]
+   },
+   {
+    "pos": 13,
+    "player": "byali",
+    "flag": "pl",
+    "teams": [
+     "VP",
+     "AGAiN"
+    ]
+   },
+   {
+    "pos": 14,
+    "player": "friberg",
+    "flag": "se",
+    "teams": [
+     "NiP"
+    ]
+   },
+   {
+    "pos": 15,
+    "player": "apEX",
+    "flag": "fr",
+    "teams": [
+     "Titan",
+     "LDLC",
+     "Clan-Mystik"
+    ]
+   },
+   {
+    "pos": 16,
+    "player": "dupreeh",
+    "flag": "dk",
+    "teams": [
+     "DIG",
+     "über G33KZ"
+    ]
+   },
+   {
+    "pos": 17,
+    "player": "NBK",
+    "flag": "fr",
+    "teams": [
+     "LDLC",
+     "Mercenary",
+     "Titan"
+    ]
+   },
+   {
+    "pos": 18,
+    "player": "swag",
+    "flag": "us",
+    "teams": [
+     "iBP",
+     "coL"
+    ]
+   },
+   {
+    "pos": 19,
+    "player": "kioShiMa",
+    "flag": "fr",
+    "teams": [
+     "LDLC",
+     "Mercenary",
+     "Epsilon",
+     "Nameless",
+     "Clan-Mystik"
+    ]
+   },
+   {
+    "pos": 20,
+    "player": "dev1ce",
+    "flag": "dk",
+    "teams": [
+     "DIG",
+     "über G33KZ"
+    ]
+   }
+  ],
+  "2013": [
+   {
+    "pos": 1,
+    "player": "GeT_RiGhT",
+    "flag": "se",
+    "teams": [
+     "NiP"
+    ]
+   },
+   {
+    "pos": 2,
+    "player": "f0rest",
+    "flag": "se",
+    "teams": [
+     "NiP"
+    ]
+   },
+   {
+    "pos": 3,
+    "player": "shox",
+    "flag": "fr",
+    "teams": [
+     "VG",
+     "TCM-Gaming",
+     "JAS",
+     "Imaginary Gaming"
+    ]
+   },
+   {
+    "pos": 4,
+    "player": "Dosia",
+    "flag": "ru",
+    "teams": [
+     "Astana Dragons",
+     "VP"
+    ]
+   },
+   {
+    "pos": 5,
+    "player": "NBK",
+    "flag": "fr",
+    "teams": [
+     "VG"
+    ]
+   },
+   {
+    "pos": 6,
+    "player": "Xizt",
+    "flag": "se",
+    "teams": [
+     "NiP"
+    ]
+   },
+   {
+    "pos": 7,
+    "player": "ScreaM",
+    "flag": "be",
+    "teams": [
+     "VG",
+     "Imaginary Gaming"
+    ]
+   },
+   {
+    "pos": 8,
+    "player": "JW",
+    "flag": "se",
+    "teams": [
+     "SY_b",
+     "FNC",
+     "Epsilon"
+    ]
+   },
+   {
+    "pos": 9,
+    "player": "Hiko",
+    "flag": "us",
+    "teams": [
+     "coL",
+     "quantic gaming",
+     "lurking and working",
+     "quantic gaming",
+     "4nothing"
+    ]
+   },
+   {
+    "pos": 10,
+    "player": "GuardiaN",
+    "flag": "sk",
+    "teams": [
+     "NAVI",
+     "VP",
+     "TCM-Gaming",
+     "3DMAX",
+     "mydgb"
+    ]
+   },
+   {
+    "pos": 11,
+    "player": "friberg",
+    "flag": "se",
+    "teams": [
+     "NiP"
+    ]
+   },
+   {
+    "pos": 12,
+    "player": "kennyS",
+    "flag": "fr",
+    "teams": [
+     "Recursive",
+     "WE GOT GAME",
+     "WARMAKER",
+     "LDLC",
+     "VG"
+    ]
+   },
+   {
+    "pos": 13,
+    "player": "flusha",
+    "flag": "se",
+    "teams": [
+     "FNC",
+     "SY_b",
+     "Epsilon"
+    ]
+   },
+   {
+    "pos": 14,
+    "player": "Nico",
+    "flag": "dk",
+    "teams": [
+     "CPHW",
+     "Western Wolves",
+     "Anexis"
+    ]
+   },
+   {
+    "pos": 15,
+    "player": "markeloff",
+    "flag": "ua",
+    "teams": [
+     "Astana Dragons",
+     "NAVI"
+    ]
+   },
+   {
+    "pos": 16,
+    "player": "Edward",
+    "flag": "ua",
+    "teams": [
+     "NAVI",
+     "Astana Dragons"
+    ]
+   },
+   {
+    "pos": 17,
+    "player": "SmithZz",
+    "flag": "fr",
+    "teams": [
+     "VG"
+    ]
+   },
+   {
+    "pos": 18,
+    "player": "dupreeh",
+    "flag": "dk",
+    "teams": [
+     "über G33KZ",
+     "CPHW",
+     "flux",
+     "3DMAX"
+    ]
+   },
+   {
+    "pos": 19,
+    "player": "pashaBiceps",
+    "flag": "pl",
+    "teams": [
+     "AGAiN",
+     "Universal Soldiers",
+     "ESC"
+    ]
+   },
+   {
+    "pos": 20,
+    "player": "Xyp9x",
+    "flag": "dk",
+    "teams": [
+     "über G33KZ",
+     "CPHW",
+     "FNC",
+     "CPLAY"
+    ]
+   }
+  ],
+  "2011": [
+   {
+    "pos": 1,
+    "player": "NEO",
+    "flag": "pl",
+    "teams": [
+     "esc",
+     "again",
+     "frag executors"
+    ]
+   },
+   {
+    "pos": 2,
+    "player": "GeT_RiGhT",
+    "flag": "se",
+    "teams": [
+     "sk"
+    ]
+   },
+   {
+    "pos": 3,
+    "player": "markeloff",
+    "flag": "ua",
+    "teams": [
+     "navi"
+    ]
+   },
+   {
+    "pos": 4,
+    "player": "trace",
+    "flag": "dk",
+    "teams": [
+     "mtw"
+    ]
+   },
+   {
+    "pos": 5,
+    "player": "f0rest",
+    "flag": "se",
+    "teams": [
+     "sk"
+    ]
+   },
+   {
+    "pos": 6,
+    "player": "TaZ",
+    "flag": "pl",
+    "teams": [
+     "esc",
+     "again",
+     "frag executors"
+    ]
+   },
+   {
+    "pos": 7,
+    "player": "Friis",
+    "flag": "dk",
+    "teams": [
+     "fnc",
+     "mtw",
+     "tcm-gaming",
+     "copenhagen wolves"
+    ]
+   },
+   {
+    "pos": 8,
+    "player": "karrigan",
+    "flag": "dk",
+    "teams": [
+     "mouz"
+    ]
+   },
+   {
+    "pos": 9,
+    "player": "Delpan",
+    "flag": "se",
+    "teams": [
+     "sk",
+     "fnc"
+    ]
+   },
+   {
+    "pos": 10,
+    "player": "Gux",
+    "flag": "se",
+    "teams": [
+     "fnc",
+     "lions"
+    ]
+   },
+   {
+    "pos": 11,
+    "player": "kalle",
+    "flag": "no",
+    "teams": [
+     "esc",
+     "rg-esports",
+     "alchemists unleashed"
+    ]
+   },
+   {
+    "pos": 12,
+    "player": "ed1k",
+    "flag": "ru",
+    "teams": [
+     "moscow five",
+     "mym"
+    ]
+   },
+   {
+    "pos": 13,
+    "player": "Xizt",
+    "flag": "se",
+    "teams": [
+     "fnc"
+    ]
+   },
+   {
+    "pos": 14,
+    "player": "face",
+    "flag": "se",
+    "teams": [
+     "sk"
+    ]
+   },
+   {
+    "pos": 15,
+    "player": "Edward",
+    "flag": "ua",
+    "teams": [
+     "navi"
+    ]
+   },
+   {
+    "pos": 16,
+    "player": "MODDII",
+    "flag": "se",
+    "teams": [
+     "esc",
+     "rg-esports",
+     "alchemists unleashed"
+    ]
+   },
+   {
+    "pos": 17,
+    "player": "aslak",
+    "flag": "fi",
+    "teams": [
+     "winfakt",
+     "paistit",
+     "excello",
+     "munkka"
+    ]
+   },
+   {
+    "pos": 18,
+    "player": "pashaBiceps",
+    "flag": "pl",
+    "teams": [
+     "esc",
+     "again",
+     "frag executors"
+    ]
+   },
+   {
+    "pos": 19,
+    "player": "Dosia",
+    "flag": "ru",
+    "teams": [
+     "moscow five",
+     "mym"
+    ]
+   },
+   {
+    "pos": 20,
+    "player": "starix",
+    "flag": "ua",
+    "teams": [
+     "navi"
+    ]
+   }
+  ],
+  "2010": [
+   {
+    "pos": 1,
+    "player": "markeloff",
+    "flag": "ua",
+    "teams": [
+     "navi",
+     "arbalet.ua"
+    ]
+   },
+   {
+    "pos": 2,
+    "player": "GeT_RiGhT",
+    "flag": "se",
+    "teams": [
+     "sk",
+     "fnc"
+    ]
+   },
+   {
+    "pos": 3,
+    "player": "trace",
+    "flag": "dk",
+    "teams": [
+     "mtw"
+    ]
+   },
+   {
+    "pos": 4,
+    "player": "starix",
+    "flag": "ua",
+    "teams": [
+     "navi",
+     "arbalet.ua"
+    ]
+   },
+   {
+    "pos": 5,
+    "player": "Edward",
+    "flag": "ua",
+    "teams": [
+     "navi",
+     "arbalet.ua"
+    ]
+   },
+   {
+    "pos": 6,
+    "player": "f0rest",
+    "flag": "se",
+    "teams": [
+     "sk",
+     "fnc"
+    ]
+   },
+   {
+    "pos": 7,
+    "player": "NEO",
+    "flag": "pl",
+    "teams": [
+     "frag executors",
+     "again"
+    ]
+   },
+   {
+    "pos": 8,
+    "player": "zonic",
+    "flag": "dk",
+    "teams": [
+     "mtw"
+    ]
+   },
+   {
+    "pos": 9,
+    "player": "MODDII",
+    "flag": "se",
+    "teams": [
+     "sk",
+     "mym",
+     "h2k",
+     "begrip"
+    ]
+   },
+   {
+    "pos": 10,
+    "player": "Delpan",
+    "flag": "se",
+    "teams": [
+     "fnc",
+     "mym"
+    ]
+   },
+   {
+    "pos": 11,
+    "player": "n0thing",
+    "flag": "us",
+    "teams": [
+     "eg"
+    ]
+   },
+   {
+    "pos": 12,
+    "player": "Gux",
+    "flag": "se",
+    "teams": [
+     "lions",
+     "fnc",
+     "sk",
+     "h2k"
+    ]
+   },
+   {
+    "pos": 13,
+    "player": "sixeR",
+    "flag": "fr",
+    "teams": [
+     "esahara",
+     "face2face",
+     "burning",
+     "millenium"
+    ]
+   },
+   {
+    "pos": 14,
+    "player": "fRoD",
+    "flag": "us",
+    "teams": [
+     "eg"
+    ]
+   },
+   {
+    "pos": 15,
+    "player": "roman",
+    "flag": "de",
+    "teams": [
+     "mouz",
+     "team alternate"
+    ]
+   },
+   {
+    "pos": 16,
+    "player": "face",
+    "flag": "se",
+    "teams": [
+     "sk"
+    ]
+   },
+   {
+    "pos": 17,
+    "player": "peri",
+    "flag": "kr",
+    "teams": [
+     "wemade fox"
+    ]
+   },
+   {
+    "pos": 18,
+    "player": "Xizt",
+    "flag": "se",
+    "teams": [
+     "fnc",
+     "lions",
+     "h2k",
+     "begrip"
+    ]
+   },
+   {
+    "pos": 19,
+    "player": "Zeus",
+    "flag": "ua",
+    "teams": [
+     "navi"
+    ]
+   },
+   {
+    "pos": 20,
+    "player": "dsn",
+    "flag": "se",
+    "teams": [
+     "fnc"
+    ]
+   }
+  ]
+ }
+}

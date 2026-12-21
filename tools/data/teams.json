@@ -1,0 +1,5863 @@
+{
+ "cs": {
+  "events": 355,
+  "first": "2000-12-10",
+  "last": "2026-12-13",
+  "teams": [
+   {
+    "team": "Fnatic",
+    "lp": "https://liquipedia.net/counterstrike/Fnatic",
+    "wp_en": "https://en.wikipedia.org/wiki/Fnatic",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Fnatic",
+    "n": 40,
+    "top": 3,
+    "events": [
+     {
+      "name": "CPL Winter 2006",
+      "date": "2006-12-20",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "GameGune 2007",
+      "date": "2007-07-22",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "NGL-One Season III - Finals",
+      "date": "2007-08-25",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "IEM II Global Challenge Los Angeles",
+      "date": "2007-10-21",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "NGL-One Season IV - Finals",
+      "date": "2008-02-23",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "Samsung Euro Championship 2008",
+      "date": "2008-03-09",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "IEM III Global Challenge Montreal",
+      "date": "2008-10-19",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "Intel Extreme Masters III",
+      "date": "2009-03-08",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "Electronic Sports World Cup Masters of Cheonan",
+      "date": "2009-05-05",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "KODE5 2009",
+      "date": "2009-05-10",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "WEG e-Stars 2009",
+      "date": "2009-07-26",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "IEM IV Global Challenge Dubai",
+      "date": "2009-10-24",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "World Esports Masters 2009",
+      "date": "2009-12-19",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "Arbalet Europe 2010",
+      "date": "2010-05-16",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "IEM V Global Challenge Shanghai",
+      "date": "2010-08-01",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "IEM V European Championship Finals",
+      "date": "2011-01-23",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "IEM VI Global Challenge Guangzhou",
+      "date": "2011-10-05",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "MSI Beat IT! at DreamHack Winter 2011",
+      "date": "2011-11-27",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "DreamHack Summer 2012",
+      "date": "2012-06-20",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "DreamHack Winter 2013",
+      "date": "2013-11-30",
+      "top": true,
+      "as": "Fnatic"
+     },
+     {
+      "name": "StarLadder StarSeries X",
+      "date": "2014-08-31",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "FACEIT League - Season 2",
+      "date": "2014-10-26",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "ESWC 2014",
+      "date": "2014-11-02",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "Fragbite Masters Season 3",
+      "date": "2014-11-09",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "ESEA Season 17 - Global Invite Division",
+      "date": "2014-12-07",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "ESL One: Katowice 2015",
+      "date": "2015-03-15",
+      "top": true,
+      "as": "Fnatic"
+     },
+     {
+      "name": "DreamHack Open Tours 2015",
+      "date": "2015-05-10",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "Gfinity Spring Masters 2",
+      "date": "2015-05-17",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "DreamHack Open Summer 2015",
+      "date": "2015-06-15",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "ESL ESEA Pro League Season 1 - Finals",
+      "date": "2015-07-05",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "ESL One: Cologne 2015",
+      "date": "2015-08-23",
+      "top": true,
+      "as": "Fnatic"
+     },
+     {
+      "name": "FACEIT League 2015 Stage 3 Finals",
+      "date": "2015-11-29",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "Fragbite Masters Season 5",
+      "date": "2015-12-06",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "ESL ESEA Pro League Season 2 - Finals",
+      "date": "2015-12-13",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "StarLadder i-League StarSeries XIV",
+      "date": "2016-01-17",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "Intel Extreme Masters X - World Championship",
+      "date": "2016-03-05",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "Intel Extreme Masters XII - World Championship",
+      "date": "2018-03-04",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "World Electronic Sports Games 2017",
+      "date": "2018-03-18",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "DreamHack Masters Malmö 2019",
+      "date": "2019-10-06",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "ESL Pro League Season 11: Europe",
+      "date": "2020-04-12",
+      "top": false,
+      "as": "Fnatic"
+     }
+    ],
+    "name": "Fnatic",
+    "org": "Fnatic"
+   },
+   {
+    "team": "Natus Vincere",
+    "lp": "https://liquipedia.net/counterstrike/Natus_Vincere",
+    "wp_en": "https://en.wikipedia.org/wiki/Natus_Vincere",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Natus_Vincere",
+    "n": 32,
+    "top": 2,
+    "events": [
+     {
+      "name": "Intel Extreme Masters IV",
+      "date": "2010-03-06",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "ESWC 2010",
+      "date": "2010-07-04",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "Arbalet Dallas 2010",
+      "date": "2010-07-18",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "World Cyber Games 2010",
+      "date": "2010-10-03",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "DreamHack Winter 2010",
+      "date": "2010-11-27",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "Intel Extreme Masters V",
+      "date": "2011-03-05",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "IEM VI Global Challenge Kyiv",
+      "date": "2012-01-22",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "StarLadder StarSeries IX",
+      "date": "2014-05-04",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "ESL Pro League Winter 2014/15",
+      "date": "2015-04-12",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "StarLadder StarSeries XIII",
+      "date": "2015-06-21",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "Electronic Sports World Cup 2015",
+      "date": "2015-07-12",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "Intel Extreme Masters X - San Jose",
+      "date": "2015-11-22",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "DreamHack Open Leipzig 2016",
+      "date": "2016-01-24",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "ESL One: New York 2016",
+      "date": "2016-10-02",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "StarSeries & i-League CS:GO Season 5",
+      "date": "2018-06-03",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "ESL One: Cologne 2018",
+      "date": "2018-07-08",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "StarSeries & i-League CS:GO Season 7",
+      "date": "2019-04-07",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "Intel Extreme Masters XIV - World Championship",
+      "date": "2020-03-01",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "BLAST Premier: Global Final 2020",
+      "date": "2021-01-24",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "DreamHack Masters Spring 2021",
+      "date": "2021-05-09",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "Intel Extreme Masters XVI - Cologne",
+      "date": "2021-07-18",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "ESL Pro League Season 14",
+      "date": "2021-09-12",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "PGL Major Stockholm 2021",
+      "date": "2021-11-07",
+      "top": true,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "BLAST Premier: Fall Finals 2021",
+      "date": "2021-11-28",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "BLAST Premier: World Final 2021",
+      "date": "2021-12-19",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "BLAST Premier: Spring Finals 2022",
+      "date": "2022-06-19",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "PGL Major Copenhagen 2024",
+      "date": "2024-03-31",
+      "top": true,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "Esports World Cup 2024",
+      "date": "2024-07-21",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "ESL Pro League Season 20",
+      "date": "2024-09-22",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "Intel Extreme Masters Rio 2024",
+      "date": "2024-10-13",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "ESL Pro League Season 23",
+      "date": "2026-03-15",
+      "top": false,
+      "as": "Natus Vincere"
+     },
+     {
+      "name": "Intel Extreme Masters Atlanta 2026",
+      "date": "2026-05-17",
+      "top": false,
+      "as": "Natus Vincere"
+     }
+    ],
+    "name": "Natus Vincere",
+    "org": "Natus Vincere"
+   },
+   {
+    "team": "Team Vitality",
+    "lp": "https://liquipedia.net/counterstrike/Team_Vitality",
+    "wp_en": "https://en.wikipedia.org/wiki/Team_Vitality",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Team_Vitality",
+    "n": 28,
+    "top": 3,
+    "events": [
+     {
+      "name": "Esports Championship Series Season 7 - Finals",
+      "date": "2019-06-09",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "EPICENTER 2019",
+      "date": "2019-12-22",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "Intel Extreme Masters XV - Beijing Online: Europe",
+      "date": "2020-11-22",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "BLAST Premier: Fall 2020",
+      "date": "2020-12-13",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "Intel Extreme Masters XVI - Winter",
+      "date": "2021-12-12",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "ESL Pro League Season 16",
+      "date": "2022-10-02",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "Intel Extreme Masters Rio 2023",
+      "date": "2023-04-23",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "BLAST.tv Paris Major 2023",
+      "date": "2023-05-21",
+      "top": true,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "Gamers8 2023",
+      "date": "2023-08-20",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "BLAST Premier: Fall Final 2023",
+      "date": "2023-11-26",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "BLAST Premier: World Final 2023",
+      "date": "2023-12-17",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "Intel Extreme Masters Cologne 2024",
+      "date": "2024-08-18",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "Intel Extreme Masters Katowice 2025",
+      "date": "2025-02-09",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "ESL Pro League Season 21",
+      "date": "2025-03-16",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "BLAST Open Lisbon 2025",
+      "date": "2025-03-30",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "Intel Extreme Masters Melbourne 2025",
+      "date": "2025-04-27",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "BLAST Rivals Copenhagen 2025",
+      "date": "2025-05-04",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "Intel Extreme Masters Dallas 2025",
+      "date": "2025-05-25",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "BLAST.tv Austin Major 2025",
+      "date": "2025-06-22",
+      "top": true,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "ESL Pro League Season 22",
+      "date": "2025-10-12",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "StarLadder Budapest Major 2025",
+      "date": "2025-12-14",
+      "top": true,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "Intel Extreme Masters Kraków 2026",
+      "date": "2026-02-08",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "PGL Cluj-Napoca 2026",
+      "date": "2026-02-22",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "BLAST Open Rotterdam 2026",
+      "date": "2026-03-29",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "Intel Extreme Masters Rio 2026",
+      "date": "2026-04-19",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "BLAST Rivals Fort Worth 2026",
+      "date": "2026-05-03",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "StarLadder StarSeries Fall 2026",
+      "date": "2026-09-20",
+      "top": false,
+      "as": "Team Vitality"
+     },
+     {
+      "name": "ESL Pro League Season 24",
+      "date": "2026-10-11",
+      "top": false,
+      "as": "Team Vitality"
+     }
+    ],
+    "name": "Team Vitality",
+    "org": "Team Vitality"
+   },
+   {
+    "team": "SK Gaming",
+    "lp": "https://liquipedia.net/counterstrike/SK_Gaming",
+    "wp_en": "https://en.wikipedia.org/wiki/SK_Gaming",
+    "wp_pt": "https://pt.wikipedia.org/wiki/SK_Gaming",
+    "n": 22,
+    "top": 1,
+    "events": [
+     {
+      "name": "2002 CPL Summer",
+      "date": "2002-07-24",
+      "top": false,
+      "as": "SK Gaming"
+     },
+     {
+      "name": "2003 CPL Cannes",
+      "date": "2003-03-16",
+      "top": false,
+      "as": "SK Gaming"
+     },
+     {
+      "name": "2003 CPL Summer",
+      "date": "2003-08-03",
+      "top": false,
+      "as": "SK Gaming"
+     },
+     {
+      "name": "World Cyber Games 2003",
+      "date": "2003-10-18",
+      "top": false,
+      "as": "SK Gaming"
+     },
+     {
+      "name": "2003 CPL Europe Copenhagen",
+      "date": "2003-11-16",
+      "top": false,
+      "as": "SK Gaming"
+     },
+     {
+      "name": "CPL Winter 2003",
+      "date": "2003-12-20",
+      "top": false,
+      "as": "SK Gaming"
+     },
+     {
+      "name": "CPL Summer 2005",
+      "date": "2005-07-10",
+      "top": false,
+      "as": "SK Gaming"
+     },
+     {
+      "name": "CPL Winter 2005",
+      "date": "2005-12-18",
+      "top": false,
+      "as": "SK Gaming"
+     },
+     {
+      "name": "Samsung Euro Championship 2007",
+      "date": "2007-03-18",
+      "top": false,
+      "as": "SK Gaming"
+     },
+     {
+      "name": "IEM III Global Challenge Los Angeles",
+      "date": "2008-10-05",
+      "top": false,
+      "as": "SK Gaming"
+     },
+     {
+      "name": "DreamHack Winter 2008",
+      "date": "2008-11-29",
+      "top": false,
+      "as": "SK Gaming"
+     },
+     {
+      "name": "IEM IV Global Challenge Chengdu",
+      "date": "2009-10-03",
+      "top": false,
+      "as": "SK Gaming"
+     },
+     {
+      "name": "Arbalet Cup Europe 2009",
+      "date": "2009-12-06",
+      "top": false,
+      "as": "SK Gaming"
+     },
+     {
+      "name": "DreamHack Summer 2011",
+      "date": "2011-06-20",
+      "top": false,
+      "as": "SK Gaming"
+     },
+     {
+      "name": "IEM VI Global Challenge New York",
+      "date": "2011-10-16",
+      "top": false,
+      "as": "SK Gaming"
+     },
+     {
+      "name": "ESWC 2011 - Counter-Strike 1.6",
+      "date": "2011-10-24",
+      "top": false,
+      "as": "SK Gaming"
+     },
+     {
+      "name": "ESL One: Cologne 2016",
+      "date": "2016-07-10",
+      "top": true,
+      "as": "SK Gaming"
+     },
+     {
+      "name": "Intel Extreme Masters XII - Sydney",
+      "date": "2017-05-07",
+      "top": false,
+      "as": "SK Gaming"
+     },
+     {
+      "name": "Esports Championship Series Season 3 - Finals",
+      "date": "2017-06-25",
+      "top": false,
+      "as": "SK Gaming"
+     },
+     {
+      "name": "ESL One: Cologne 2017",
+      "date": "2017-07-09",
+      "top": false,
+      "as": "SK Gaming"
+     },
+     {
+      "name": "EPICENTER 2017",
+      "date": "2017-10-29",
+      "top": false,
+      "as": "SK Gaming"
+     },
+     {
+      "name": "ESL Pro League Season 6 - Finals",
+      "date": "2017-12-10",
+      "top": false,
+      "as": "SK Gaming"
+     }
+    ],
+    "name": "SK Gaming",
+    "org": "SK Gaming"
+   },
+   {
+    "team": "Ninjas in Pyjamas",
+    "lp": "https://liquipedia.net/counterstrike/Ninjas_in_Pyjamas",
+    "wp_en": "https://en.wikipedia.org/wiki/Ninjas_in_Pyjamas",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Ninjas_in_Pyjamas",
+    "n": 21,
+    "top": 1,
+    "events": [
+     {
+      "name": "CPL Europe London 2001",
+      "date": "2001-08-05",
+      "top": false,
+      "as": "Ninjas in Pyjamas"
+     },
+     {
+      "name": "2001 CPL Europe Berlin",
+      "date": "2001-09-02",
+      "top": false,
+      "as": "Ninjas in Pyjamas"
+     },
+     {
+      "name": "CPL Winter 2001",
+      "date": "2001-12-09",
+      "top": false,
+      "as": "Ninjas in Pyjamas"
+     },
+     {
+      "name": "WSVG DreamHack Summer 2006",
+      "date": "2006-06-20",
+      "top": false,
+      "as": "Ninjas in Pyjamas"
+     },
+     {
+      "name": "NGL-One Season I - Finals",
+      "date": "2006-08-27",
+      "top": false,
+      "as": "Ninjas in Pyjamas"
+     },
+     {
+      "name": "KODE5 2006",
+      "date": "2006-09-29",
+      "top": false,
+      "as": "Ninjas in Pyjamas"
+     },
+     {
+      "name": "DreamHack Winter 2006",
+      "date": "2006-12-02",
+      "top": false,
+      "as": "Ninjas in Pyjamas"
+     },
+     {
+      "name": "ESWC 2012",
+      "date": "2012-11-04",
+      "top": false,
+      "as": "Ninjas in Pyjamas"
+     },
+     {
+      "name": "DreamHack Winter 2012",
+      "date": "2012-11-24",
+      "top": false,
+      "as": "Ninjas in Pyjamas"
+     },
+     {
+      "name": "ESL Major Series One - Spring 2013",
+      "date": "2013-04-14",
+      "top": false,
+      "as": "Ninjas in Pyjamas"
+     },
+     {
+      "name": "ESEA Global Finals Season 13",
+      "date": "2013-04-21",
+      "top": false,
+      "as": "Ninjas in Pyjamas"
+     },
+     {
+      "name": "DreamHack Summer 2013",
+      "date": "2013-06-18",
+      "top": false,
+      "as": "Ninjas in Pyjamas"
+     },
+     {
+      "name": "ESEA Global Finals Season 14",
+      "date": "2013-08-18",
+      "top": false,
+      "as": "Ninjas in Pyjamas"
+     },
+     {
+      "name": "DreamHack Bucharest 2013",
+      "date": "2013-09-15",
+      "top": false,
+      "as": "Ninjas in Pyjamas"
+     },
+     {
+      "name": "Fragbite Masters Season 1",
+      "date": "2013-12-13",
+      "top": false,
+      "as": "Ninjas in Pyjamas"
+     },
+     {
+      "name": "DreamHack Summer 2014",
+      "date": "2014-06-17",
+      "top": false,
+      "as": "Ninjas in Pyjamas"
+     },
+     {
+      "name": "ESL One: Cologne 2014",
+      "date": "2014-08-17",
+      "top": true,
+      "as": "Ninjas in Pyjamas"
+     },
+     {
+      "name": "DreamHack Masters Malmö 2016",
+      "date": "2016-04-17",
+      "top": false,
+      "as": "Ninjas in Pyjamas"
+     },
+     {
+      "name": "StarLadder i-League StarSeries Season 2",
+      "date": "2016-09-11",
+      "top": false,
+      "as": "Ninjas in Pyjamas"
+     },
+     {
+      "name": "Intel Extreme Masters XI - Oakland",
+      "date": "2016-11-20",
+      "top": false,
+      "as": "Ninjas in Pyjamas"
+     },
+     {
+      "name": "Intel Extreme Masters XII - Oakland",
+      "date": "2017-11-19",
+      "top": false,
+      "as": "Ninjas in Pyjamas"
+     }
+    ],
+    "name": "Ninjas in Pyjamas",
+    "org": "Ninjas in Pyjamas"
+   },
+   {
+    "team": "Astralis",
+    "lp": "https://liquipedia.net/counterstrike/Astralis",
+    "wp_en": "https://en.wikipedia.org/wiki/Astralis",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Astralis",
+    "n": 19,
+    "top": 4,
+    "events": [
+     {
+      "name": "Esports Championship Series Season 2 - Finals",
+      "date": "2016-12-11",
+      "top": false,
+      "as": "Astralis"
+     },
+     {
+      "name": "ELEAGUE Major Atlanta 2017",
+      "date": "2017-01-29",
+      "top": true,
+      "as": "Astralis"
+     },
+     {
+      "name": "Intel Extreme Masters XI - World Championship",
+      "date": "2017-03-05",
+      "top": false,
+      "as": "Astralis"
+     },
+     {
+      "name": "DreamHack Masters Marseille 2018",
+      "date": "2018-04-22",
+      "top": false,
+      "as": "Astralis"
+     },
+     {
+      "name": "ESL Pro League Season 7 - Finals",
+      "date": "2018-05-20",
+      "top": false,
+      "as": "Astralis"
+     },
+     {
+      "name": "Esports Championship Series Season 5 - Finals",
+      "date": "2018-06-10",
+      "top": false,
+      "as": "Astralis"
+     },
+     {
+      "name": "ELEAGUE Premier 2018",
+      "date": "2018-07-29",
+      "top": false,
+      "as": "Astralis"
+     },
+     {
+      "name": "FACEIT Major: London 2018",
+      "date": "2018-09-23",
+      "top": true,
+      "as": "Astralis"
+     },
+     {
+      "name": "Intel Extreme Masters XIII - Chicago",
+      "date": "2018-11-11",
+      "top": false,
+      "as": "Astralis"
+     },
+     {
+      "name": "Esports Championship Series Season 6 - Finals",
+      "date": "2018-11-25",
+      "top": false,
+      "as": "Astralis"
+     },
+     {
+      "name": "ESL Pro League Season 8 - Finals",
+      "date": "2018-12-09",
+      "top": false,
+      "as": "Astralis"
+     },
+     {
+      "name": "Intel Extreme Masters XIII - Katowice Major 2019",
+      "date": "2019-03-03",
+      "top": true,
+      "as": "Astralis"
+     },
+     {
+      "name": "StarLadder Berlin Major 2019",
+      "date": "2019-09-08",
+      "top": true,
+      "as": "Astralis"
+     },
+     {
+      "name": "Intel Extreme Masters XIV - Beijing",
+      "date": "2019-11-10",
+      "top": false,
+      "as": "Astralis"
+     },
+     {
+      "name": "Esports Championship Series Season 8 - Finals",
+      "date": "2019-12-01",
+      "top": false,
+      "as": "Astralis"
+     },
+     {
+      "name": "BLAST Pro Series: Global Final 2019",
+      "date": "2019-12-14",
+      "top": false,
+      "as": "Astralis"
+     },
+     {
+      "name": "ESL Pro League Season 12: Europe",
+      "date": "2020-10-04",
+      "top": false,
+      "as": "Astralis"
+     },
+     {
+      "name": "DreamHack Masters Winter 2020: Europe",
+      "date": "2020-12-06",
+      "top": false,
+      "as": "Astralis"
+     },
+     {
+      "name": "Intel Extreme Masters XV - Global Challenge",
+      "date": "2020-12-20",
+      "top": false,
+      "as": "Astralis"
+     }
+    ],
+    "name": "Astralis",
+    "org": "Astralis"
+   },
+   {
+    "team": "FaZe Clan",
+    "lp": "https://liquipedia.net/counterstrike/FaZe_Clan",
+    "wp_en": "https://en.wikipedia.org/wiki/FaZe_Clan",
+    "wp_pt": "https://pt.wikipedia.org/wiki/FaZe_Clan",
+    "n": 16,
+    "top": 1,
+    "events": [
+     {
+      "name": "StarLadder i-League StarSeries Season 3",
+      "date": "2017-04-09",
+      "top": false,
+      "as": "FaZe Clan"
+     },
+     {
+      "name": "ESL One: New York 2017",
+      "date": "2017-09-17",
+      "top": false,
+      "as": "FaZe Clan"
+     },
+     {
+      "name": "ELEAGUE Premier 2017",
+      "date": "2017-10-13",
+      "top": false,
+      "as": "FaZe Clan"
+     },
+     {
+      "name": "Esports Championship Series Season 4 - Finals",
+      "date": "2017-12-17",
+      "top": false,
+      "as": "FaZe Clan"
+     },
+     {
+      "name": "Intel Extreme Masters XIII - Sydney",
+      "date": "2018-05-06",
+      "top": false,
+      "as": "FaZe Clan"
+     },
+     {
+      "name": "ESL One: Belo Horizonte 2018",
+      "date": "2018-06-17",
+      "top": false,
+      "as": "FaZe Clan"
+     },
+     {
+      "name": "EPICENTER 2018",
+      "date": "2018-10-28",
+      "top": false,
+      "as": "FaZe Clan"
+     },
+     {
+      "name": "Intel Extreme Masters XVI - Katowice",
+      "date": "2022-02-27",
+      "top": false,
+      "as": "FaZe Clan"
+     },
+     {
+      "name": "ESL Pro League Season 15",
+      "date": "2022-04-10",
+      "top": false,
+      "as": "FaZe Clan"
+     },
+     {
+      "name": "PGL Major Antwerp 2022",
+      "date": "2022-05-22",
+      "top": true,
+      "as": "FaZe Clan"
+     },
+     {
+      "name": "Intel Extreme Masters XVII - Cologne",
+      "date": "2022-07-17",
+      "top": false,
+      "as": "FaZe Clan"
+     },
+     {
+      "name": "ESL Pro League Season 17",
+      "date": "2023-03-26",
+      "top": false,
+      "as": "FaZe Clan"
+     },
+     {
+      "name": "Intel Extreme Masters Sydney 2023",
+      "date": "2023-10-22",
+      "top": false,
+      "as": "FaZe Clan"
+     },
+     {
+      "name": "Thunderpick World Championship 2023",
+      "date": "2023-11-05",
+      "top": false,
+      "as": "FaZe Clan"
+     },
+     {
+      "name": "CS Asia Championships 2023",
+      "date": "2023-11-12",
+      "top": false,
+      "as": "FaZe Clan"
+     },
+     {
+      "name": "Intel Extreme Masters Chengdu 2024",
+      "date": "2024-04-14",
+      "top": false,
+      "as": "FaZe Clan"
+     }
+    ],
+    "name": "FaZe Clan",
+    "org": "FaZe Clan"
+   },
+   {
+    "team": "MOUZ",
+    "lp": "https://liquipedia.net/counterstrike/MOUZ",
+    "wp_en": "https://en.wikipedia.org/wiki/Mouz",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Mouz",
+    "n": 16,
+    "top": 0,
+    "events": [
+     {
+      "name": "CPL Spain 2005",
+      "date": "2005-05-01",
+      "top": false,
+      "as": "mousesports"
+     },
+     {
+      "name": "Intel Extreme Masters II",
+      "date": "2008-03-09",
+      "top": false,
+      "as": "mousesports"
+     },
+     {
+      "name": "IEM III Global Challenge Dubai",
+      "date": "2008-10-24",
+      "top": false,
+      "as": "mousesports"
+     },
+     {
+      "name": "IEM IV Global Challenge Gamescom",
+      "date": "2009-08-23",
+      "top": false,
+      "as": "mousesports"
+     },
+     {
+      "name": "IEM IV European Championship Finals",
+      "date": "2010-01-17",
+      "top": false,
+      "as": "mousesports"
+     },
+     {
+      "name": "ESG Tour Mykonos 2017",
+      "date": "2017-09-10",
+      "top": false,
+      "as": "mousesports"
+     },
+     {
+      "name": "StarLadder & i-League StarSeries Season 4",
+      "date": "2018-02-25",
+      "top": false,
+      "as": "mousesports"
+     },
+     {
+      "name": "ESL One: New York 2018",
+      "date": "2018-09-30",
+      "top": false,
+      "as": "mousesports"
+     },
+     {
+      "name": "CS:GO Asia Championships 2019",
+      "date": "2019-11-24",
+      "top": false,
+      "as": "mousesports"
+     },
+     {
+      "name": "ESL Pro League Season 10 - Finals",
+      "date": "2019-12-08",
+      "top": false,
+      "as": "mousesports"
+     },
+     {
+      "name": "ESL Pro League Season 18",
+      "date": "2023-10-01",
+      "top": false,
+      "as": "MOUZ"
+     },
+     {
+      "name": "ESL Pro League Season 19",
+      "date": "2024-05-12",
+      "top": false,
+      "as": "MOUZ"
+     },
+     {
+      "name": "BetBoom Dacha Belgrade 2024 #1",
+      "date": "2024-05-19",
+      "top": false,
+      "as": "MOUZ"
+     },
+     {
+      "name": "PGL Cluj-Napoca 2025",
+      "date": "2025-02-23",
+      "top": false,
+      "as": "MOUZ"
+     },
+     {
+      "name": "BLAST Bounty Season 2 2026",
+      "date": "2026-08-02",
+      "top": false,
+      "as": "MOUZ"
+     },
+     {
+      "name": "Intel Extreme Masters Beijing 2026",
+      "date": "2026-11-08",
+      "top": false,
+      "as": "MOUZ"
+     }
+    ],
+    "name": "MOUZ",
+    "org": "MOUZ"
+   },
+   {
+    "team": "Virtus.pro",
+    "lp": "https://liquipedia.net/counterstrike/Virtus.pro",
+    "wp_en": "https://en.wikipedia.org/wiki/Virtus.pro",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Virtus.pro",
+    "n": 13,
+    "top": 1,
+    "events": [
+     {
+      "name": "Intel Challenge Cup 2007",
+      "date": "2007-09-16",
+      "top": false,
+      "as": "Virtus.pro"
+     },
+     {
+      "name": "ESL Major Series One Katowice 2014",
+      "date": "2014-03-16",
+      "top": true,
+      "as": "Virtus.pro"
+     },
+     {
+      "name": "Gfinity G3",
+      "date": "2014-08-03",
+      "top": false,
+      "as": "Virtus.pro"
+     },
+     {
+      "name": "ESEA Season 18: Global Invite Division",
+      "date": "2015-04-19",
+      "top": false,
+      "as": "Virtus.pro"
+     },
+     {
+      "name": "CEVO Season 7 Professional",
+      "date": "2015-07-26",
+      "top": false,
+      "as": "Virtus.pro"
+     },
+     {
+      "name": "ESL ESEA Pro League Invitational",
+      "date": "2015-09-12",
+      "top": false,
+      "as": "Virtus.pro"
+     },
+     {
+      "name": "CEVO Season 8 Professional",
+      "date": "2015-11-08",
+      "top": false,
+      "as": "Virtus.pro"
+     },
+     {
+      "name": "StarLadder i-League Invitational #1",
+      "date": "2016-05-22",
+      "top": false,
+      "as": "Virtus.pro"
+     },
+     {
+      "name": "ELEAGUE Season 1",
+      "date": "2016-07-30",
+      "top": false,
+      "as": "Virtus.pro"
+     },
+     {
+      "name": "DreamHack Open Bucharest 2016",
+      "date": "2016-09-18",
+      "top": false,
+      "as": "Virtus.pro"
+     },
+     {
+      "name": "DreamHack Masters Las Vegas 2017",
+      "date": "2017-02-19",
+      "top": false,
+      "as": "Virtus.pro"
+     },
+     {
+      "name": "Flashpoint Season 2",
+      "date": "2020-12-06",
+      "top": false,
+      "as": "Virtus.pro"
+     },
+     {
+      "name": "Roobet Cup 2023",
+      "date": "2023-11-02",
+      "top": false,
+      "as": "Virtus.pro"
+     }
+    ],
+    "name": "Virtus.pro",
+    "org": "Virtus.pro"
+   },
+   {
+    "team": "Team Spirit",
+    "lp": "https://liquipedia.net/counterstrike/Team_Spirit",
+    "wp_en": "https://en.wikipedia.org/wiki/Team_Spirit_%28esports%29",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Team_Spirit",
+    "n": 11,
+    "top": 1,
+    "events": [
+     {
+      "name": "Intel Extreme Masters Katowice 2024",
+      "date": "2024-02-11",
+      "top": false,
+      "as": "Team Spirit"
+     },
+     {
+      "name": "BLAST Premier: Spring Final 2024",
+      "date": "2024-06-16",
+      "top": false,
+      "as": "Team Spirit"
+     },
+     {
+      "name": "BetBoom Dacha Belgrade 2024 #2",
+      "date": "2024-09-01",
+      "top": false,
+      "as": "Team Spirit"
+     },
+     {
+      "name": "Perfect World Shanghai Major 2024",
+      "date": "2024-12-15",
+      "top": true,
+      "as": "Team Spirit"
+     },
+     {
+      "name": "BLAST Bounty Season 1 2025",
+      "date": "2025-01-26",
+      "top": false,
+      "as": "Team Spirit"
+     },
+     {
+      "name": "PGL Astana 2025",
+      "date": "2025-05-18",
+      "top": false,
+      "as": "Team Spirit"
+     },
+     {
+      "name": "Intel Extreme Masters Cologne 2025",
+      "date": "2025-08-03",
+      "top": false,
+      "as": "Team Spirit"
+     },
+     {
+      "name": "BLAST Bounty Season 2 2025",
+      "date": "2025-08-17",
+      "top": false,
+      "as": "Team Spirit"
+     },
+     {
+      "name": "PGL Astana 2026",
+      "date": "2026-05-17",
+      "top": false,
+      "as": "Team Spirit"
+     },
+     {
+      "name": "Esports World Cup 2026",
+      "date": "2026-08-23",
+      "top": false,
+      "as": "Team Spirit"
+     },
+     {
+      "name": "BLAST Open Porto 2026",
+      "date": "2026-09-06",
+      "top": false,
+      "as": "Team Spirit"
+     }
+    ],
+    "name": "Team Spirit",
+    "org": "Team Spirit"
+   },
+   {
+    "team": "G2 Esports",
+    "lp": "https://liquipedia.net/counterstrike/G2_Esports",
+    "wp_en": "https://en.wikipedia.org/wiki/G2_Esports",
+    "wp_pt": "https://pt.wikipedia.org/wiki/G2_Esports",
+    "n": 10,
+    "top": 0,
+    "events": [
+     {
+      "name": "Esports Championship Series Season 1 - Finals",
+      "date": "2016-06-26",
+      "top": false,
+      "as": "G2 Esports"
+     },
+     {
+      "name": "ESL Pro League Season 5 - Finals",
+      "date": "2017-06-04",
+      "top": false,
+      "as": "G2 Esports"
+     },
+     {
+      "name": "DreamHack Masters Malmö 2017",
+      "date": "2017-09-03",
+      "top": false,
+      "as": "G2 Esports"
+     },
+     {
+      "name": "BLAST Premier: World Final 2022",
+      "date": "2022-12-18",
+      "top": false,
+      "as": "G2 Esports"
+     },
+     {
+      "name": "Intel Extreme Masters Katowice 2023",
+      "date": "2023-02-12",
+      "top": false,
+      "as": "G2 Esports"
+     },
+     {
+      "name": "Intel Extreme Masters Cologne 2023",
+      "date": "2023-08-06",
+      "top": false,
+      "as": "G2 Esports"
+     },
+     {
+      "name": "Intel Extreme Masters Dallas 2024",
+      "date": "2024-06-02",
+      "top": false,
+      "as": "G2 Esports"
+     },
+     {
+      "name": "BLAST Premier: Fall Final 2024",
+      "date": "2024-09-29",
+      "top": false,
+      "as": "G2 Esports"
+     },
+     {
+      "name": "BLAST Premier: World Final 2024",
+      "date": "2024-11-03",
+      "top": false,
+      "as": "G2 Esports"
+     },
+     {
+      "name": "BLAST Open London 2025",
+      "date": "2025-09-07",
+      "top": false,
+      "as": "G2 Esports"
+     }
+    ],
+    "name": "G2 Esports",
+    "org": "G2 Esports"
+   },
+   {
+    "team": "Team EnVyUs",
+    "lp": "https://liquipedia.net/counterstrike/Team_EnVyUs",
+    "wp_en": "https://en.wikipedia.org/wiki/Envy_%28esports%29",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Team_Envy",
+    "n": 9,
+    "top": 1,
+    "events": [
+     {
+      "name": "Gfinity Spring Masters 1",
+      "date": "2015-03-22",
+      "top": false,
+      "as": "Team EnVyUs"
+     },
+     {
+      "name": "StarLadder StarSeries XII",
+      "date": "2015-03-29",
+      "top": false,
+      "as": "Team EnVyUs"
+     },
+     {
+      "name": "Gfinity Masters Summer 1",
+      "date": "2015-06-28",
+      "top": false,
+      "as": "Team EnVyUs"
+     },
+     {
+      "name": "Intel Extreme Masters Season X - gamescom",
+      "date": "2015-08-08",
+      "top": false,
+      "as": "Team EnVyUs"
+     },
+     {
+      "name": "DreamHack Open London 2015",
+      "date": "2015-09-20",
+      "top": false,
+      "as": "Team EnVyUs"
+     },
+     {
+      "name": "Gfinity Champion of Champions",
+      "date": "2015-09-27",
+      "top": false,
+      "as": "Team EnVyUs"
+     },
+     {
+      "name": "DreamHack Open Cluj⁠-⁠Napoca 2015",
+      "date": "2015-11-01",
+      "top": true,
+      "as": "Team EnVyUs"
+     },
+     {
+      "name": "Global eSports Cup - Season 1",
+      "date": "2016-02-07",
+      "top": false,
+      "as": "Team EnVyUs"
+     },
+     {
+      "name": "World Electronic Sports Games 2016",
+      "date": "2017-01-15",
+      "top": false,
+      "as": "Team EnVyUs"
+     }
+    ],
+    "name": "Team EnVyUs",
+    "org": "Envy"
+   },
+   {
+    "team": "FURIA",
+    "lp": "https://liquipedia.net/counterstrike/FURIA",
+    "wp_en": "https://en.wikipedia.org/wiki/Furia_Esports",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Furia_Esports",
+    "n": 8,
+    "top": 1,
+    "events": [
+     {
+      "name": "ESL Pro League Season 12: North America",
+      "date": "2020-09-27",
+      "top": false,
+      "as": "FURIA Esports"
+     },
+     {
+      "name": "FISSURE Playground #2",
+      "date": "2025-09-21",
+      "top": false,
+      "as": "FURIA"
+     },
+     {
+      "name": "Intel Extreme Masters Chengdu 2025",
+      "date": "2025-11-09",
+      "top": false,
+      "as": "FURIA"
+     },
+     {
+      "name": "BLAST Rivals Hong Kong 2025",
+      "date": "2025-11-16",
+      "top": false,
+      "as": "FURIA"
+     },
+     {
+      "name": "Thunderpick World Championship 2026",
+      "date": "2026-10-18",
+      "top": false,
+      "as": "FURIA"
+     },
+     {
+      "name": "PGL Masters Bucharest 2026",
+      "date": "2026-10-31",
+      "top": false,
+      "as": "FURIA"
+     },
+     {
+      "name": "BLAST Rivals Hong Kong 2026",
+      "date": "2026-11-15",
+      "top": false,
+      "as": "FURIA"
+     },
+     {
+      "name": "PGL Major Singapore 2026",
+      "date": "2026-12-13",
+      "top": true,
+      "as": "FURIA"
+     }
+    ],
+    "name": "FURIA",
+    "org": "FURIA"
+   },
+   {
+    "team": "MTw",
+    "lp": "https://liquipedia.net/counterstrike/MTw",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 7,
+    "top": 0,
+    "events": [
+     {
+      "name": "LAN Arena 7",
+      "date": "2002-07-07",
+      "top": false,
+      "as": "mTw"
+     },
+     {
+      "name": "KODE5 2008",
+      "date": "2008-05-11",
+      "top": false,
+      "as": "mTw"
+     },
+     {
+      "name": "Electronic Sports World Cup Masters of Paris",
+      "date": "2008-07-06",
+      "top": false,
+      "as": "mTw"
+     },
+     {
+      "name": "WEM 2008",
+      "date": "2008-11-02",
+      "top": false,
+      "as": "mTw"
+     },
+     {
+      "name": "World Cyber Games 2008",
+      "date": "2008-11-08",
+      "top": false,
+      "as": "mTw"
+     },
+     {
+      "name": "IEM III European Championship Finals",
+      "date": "2009-03-05",
+      "top": false,
+      "as": "mTw"
+     },
+     {
+      "name": "DreamHack Summer 2010",
+      "date": "2010-06-22",
+      "top": false,
+      "as": "mTw"
+     }
+    ],
+    "name": "mTw",
+    "org": "MTw"
+   },
+   {
+    "team": "Team Liquid",
+    "lp": "https://liquipedia.net/counterstrike/Team_Liquid",
+    "wp_en": "https://en.wikipedia.org/wiki/Team_Liquid",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Team_Liquid",
+    "n": 6,
+    "top": 0,
+    "events": [
+     {
+      "name": "Intel Extreme Masters XIV - Sydney",
+      "date": "2019-05-05",
+      "top": false,
+      "as": "Team Liquid"
+     },
+     {
+      "name": "DreamHack Masters Dallas 2019",
+      "date": "2019-06-02",
+      "top": false,
+      "as": "Team Liquid"
+     },
+     {
+      "name": "ESL Pro League Season 9 - Finals",
+      "date": "2019-06-23",
+      "top": false,
+      "as": "Team Liquid"
+     },
+     {
+      "name": "ESL One: Cologne 2019",
+      "date": "2019-07-07",
+      "top": false,
+      "as": "Team Liquid"
+     },
+     {
+      "name": "Intel Extreme Masters XIV - Chicago",
+      "date": "2019-07-21",
+      "top": false,
+      "as": "Team Liquid"
+     },
+     {
+      "name": "ESL Pro League Season 11: North America",
+      "date": "2020-04-12",
+      "top": false,
+      "as": "Team Liquid"
+     }
+    ],
+    "name": "Team Liquid",
+    "org": "Team Liquid"
+   },
+   {
+    "team": "Team Pentagram",
+    "lp": "https://liquipedia.net/counterstrike/Team_Pentagram",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 5,
+    "top": 0,
+    "events": [
+     {
+      "name": "Samsung Euro Championship 2005",
+      "date": "2005-03-13",
+      "top": false,
+      "as": "Team Pentagram"
+     },
+     {
+      "name": "WSVG 2006: London",
+      "date": "2006-10-10",
+      "top": false,
+      "as": "Team Pentagram"
+     },
+     {
+      "name": "World Cyber Games 2006",
+      "date": "2006-10-22",
+      "top": false,
+      "as": "Team Pentagram"
+     },
+     {
+      "name": "Intel Extreme Masters I",
+      "date": "2007-03-18",
+      "top": false,
+      "as": "Team Pentagram"
+     },
+     {
+      "name": "ESWC 2007",
+      "date": "2007-07-08",
+      "top": false,
+      "as": "Team Pentagram"
+     }
+    ],
+    "name": "Team Pentagram",
+    "org": "Team Pentagram"
+   },
+   {
+    "team": "Team SoloMid",
+    "lp": "https://liquipedia.net/counterstrike/Team_SoloMid",
+    "wp_en": "https://en.wikipedia.org/wiki/TSM_%28esports%29",
+    "wp_pt": "",
+    "n": 5,
+    "top": 0,
+    "events": [
+     {
+      "name": "PGL CS:GO Championship Series Kick-Off Season",
+      "date": "2015-04-26",
+      "top": false,
+      "as": "Team SoloMid"
+     },
+     {
+      "name": "FACEIT League 2015 Stage I Finals",
+      "date": "2015-05-03",
+      "top": false,
+      "as": "Team SoloMid"
+     },
+     {
+      "name": "Fragbite Masters Season 4",
+      "date": "2015-06-07",
+      "top": false,
+      "as": "Team SoloMid"
+     },
+     {
+      "name": "FACEIT 2015 Stage 2 Finals",
+      "date": "2015-07-18",
+      "top": false,
+      "as": "Team SoloMid"
+     },
+     {
+      "name": "PGL CS:GO Championship Series Season 1",
+      "date": "2015-10-04",
+      "top": false,
+      "as": "Team SoloMid"
+     }
+    ],
+    "name": "Team SoloMid",
+    "org": "Team SoloMid"
+   },
+   {
+    "team": "Gambit Esports",
+    "lp": "https://liquipedia.net/counterstrike/Gambit_Esports",
+    "wp_en": "https://en.wikipedia.org/wiki/Gambit_Esports",
+    "wp_pt": "",
+    "n": 4,
+    "top": 1,
+    "events": [
+     {
+      "name": "PGL Major Kraków 2017",
+      "date": "2017-07-23",
+      "top": true,
+      "as": "Gambit Esports"
+     },
+     {
+      "name": "Intel Extreme Masters XV - World Championship",
+      "date": "2021-02-28",
+      "top": false,
+      "as": "Gambit Esports"
+     },
+     {
+      "name": "Intel Extreme Masters XVI - Summer",
+      "date": "2021-06-13",
+      "top": false,
+      "as": "Gambit Esports"
+     },
+     {
+      "name": "BLAST Premier: Spring Finals 2021",
+      "date": "2021-06-20",
+      "top": false,
+      "as": "Gambit Esports"
+     }
+    ],
+    "name": "Gambit Esports",
+    "org": "Gambit Esports"
+   },
+   {
+    "team": "Evil Geniuses",
+    "lp": "https://liquipedia.net/counterstrike/Evil_Geniuses",
+    "wp_en": "https://en.wikipedia.org/wiki/Evil_Geniuses",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Evil_Geniuses",
+    "n": 4,
+    "top": 0,
+    "events": [
+     {
+      "name": "ESL One: New York 2019",
+      "date": "2019-09-29",
+      "top": false,
+      "as": "Evil Geniuses"
+     },
+     {
+      "name": "StarSeries & i-League CS:GO Season 8",
+      "date": "2019-10-27",
+      "top": false,
+      "as": "Evil Geniuses"
+     },
+     {
+      "name": "BLAST Premier: Spring 2020 American Finals",
+      "date": "2020-06-21",
+      "top": false,
+      "as": "Evil Geniuses"
+     },
+     {
+      "name": "ESL One: Cologne 2020 Online - North America",
+      "date": "2020-08-29",
+      "top": false,
+      "as": "Evil Geniuses"
+     }
+    ],
+    "name": "Evil Geniuses",
+    "org": "Evil Geniuses"
+   },
+   {
+    "team": "Heroic",
+    "lp": "https://liquipedia.net/counterstrike/Heroic",
+    "wp_en": "https://en.wikipedia.org/wiki/Heroic_%28esports%29",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Heroic",
+    "n": 4,
+    "top": 0,
+    "events": [
+     {
+      "name": "ESL One: Cologne 2020 Online - Europe",
+      "date": "2020-08-30",
+      "top": false,
+      "as": "Heroic"
+     },
+     {
+      "name": "ESL Pro League Season 13",
+      "date": "2021-04-11",
+      "top": false,
+      "as": "Heroic"
+     },
+     {
+      "name": "BLAST Premier: Fall Finals 2022",
+      "date": "2022-11-27",
+      "top": false,
+      "as": "Heroic"
+     },
+     {
+      "name": "BLAST Premier: Spring Final 2023",
+      "date": "2023-06-11",
+      "top": false,
+      "as": "Heroic"
+     }
+    ],
+    "name": "Heroic",
+    "org": "Heroic"
+   },
+   {
+    "team": "Cloud9",
+    "lp": "https://liquipedia.net/counterstrike/Cloud9",
+    "wp_en": "https://en.wikipedia.org/wiki/Cloud9",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Cloud9",
+    "n": 3,
+    "top": 1,
+    "events": [
+     {
+      "name": "ESL Pro League Season 4 - Finals",
+      "date": "2016-10-30",
+      "top": false,
+      "as": "Cloud9"
+     },
+     {
+      "name": "ELEAGUE Major Boston 2018",
+      "date": "2018-01-28",
+      "top": true,
+      "as": "Cloud9"
+     },
+     {
+      "name": "Intel Extreme Masters XVII - Dallas",
+      "date": "2022-06-05",
+      "top": false,
+      "as": "Cloud9"
+     }
+    ],
+    "name": "Cloud9",
+    "org": "Cloud9"
+   },
+   {
+    "team": "Team LDLC.com",
+    "lp": "https://liquipedia.net/counterstrike/Team_LDLC.com",
+    "wp_en": "https://en.wikipedia.org/wiki/LDLC_OL",
+    "wp_pt": "",
+    "n": 3,
+    "top": 1,
+    "events": [
+     {
+      "name": "StarLadder StarSeries XI",
+      "date": "2014-10-19",
+      "top": false,
+      "as": "Team LDLC.com"
+     },
+     {
+      "name": "DreamHack Winter 2014",
+      "date": "2014-11-29",
+      "top": true,
+      "as": "Team LDLC.com"
+     },
+     {
+      "name": "MLG X Games Aspen Invitational",
+      "date": "2015-01-25",
+      "top": false,
+      "as": "Team LDLC.com"
+     }
+    ],
+    "name": "Team LDLC.com",
+    "org": "Team LDLC.com"
+   },
+   {
+    "team": "Complexity Gaming",
+    "lp": "https://liquipedia.net/counterstrike/Complexity_Gaming",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 3,
+    "top": 0,
+    "events": [
+     {
+      "name": "ESWC 2005",
+      "date": "2005-07-10",
+      "top": false,
+      "as": "compLexity Gaming"
+     },
+     {
+      "name": "CPL Summer 2006",
+      "date": "2006-07-09",
+      "top": false,
+      "as": "compLexity Gaming"
+     },
+     {
+      "name": "BLAST Premier: Spring 2020 European Finals",
+      "date": "2020-06-21",
+      "top": false,
+      "as": "Complexity Gaming"
+     }
+    ],
+    "name": "Complexity Gaming",
+    "org": "Complexity Gaming"
+   },
+   {
+    "team": "Meet Your Makers",
+    "lp": "https://liquipedia.net/counterstrike/Meet_Your_Makers",
+    "wp_en": "https://en.wikipedia.org/wiki/MeetYourMakers",
+    "wp_pt": "",
+    "n": 3,
+    "top": 0,
+    "events": [
+     {
+      "name": "DreamHack Summer 2008",
+      "date": "2008-06-17",
+      "top": false,
+      "as": "Meet Your Makers"
+     },
+     {
+      "name": "ESWC 2008",
+      "date": "2008-08-26",
+      "top": false,
+      "as": "Meet Your Makers"
+     },
+     {
+      "name": "DreamHack Winter 2009",
+      "date": "2009-11-28",
+      "top": false,
+      "as": "Meet Your Makers"
+     }
+    ],
+    "name": "Meet Your Makers",
+    "org": "Meet Your Makers"
+   },
+   {
+    "team": "Mibr (Counter-Strike team)",
+    "lp": "https://liquipedia.net/counterstrike/Mibr_%28Counter-Strike_team%29",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 3,
+    "top": 0,
+    "events": [
+     {
+      "name": "ESWC 2006",
+      "date": "2006-07-02",
+      "top": false,
+      "as": "mibr"
+     },
+     {
+      "name": "shgOpen 2007 - Counter-Strike",
+      "date": "2007-02-18",
+      "top": false,
+      "as": "mibr"
+     },
+     {
+      "name": "DreamHack Winter 2007",
+      "date": "2007-12-02",
+      "top": false,
+      "as": "mibr"
+     }
+    ],
+    "name": "mibr",
+    "org": "Mibr (Counter-Strike team)"
+   },
+   {
+    "team": "NoA",
+    "lp": "https://liquipedia.net/counterstrike/NoA",
+    "wp_en": "https://en.wikipedia.org/wiki/Team_NoA",
+    "wp_pt": "",
+    "n": 3,
+    "top": 0,
+    "events": [
+     {
+      "name": "CPL Winter 2004",
+      "date": "2004-12-19",
+      "top": false,
+      "as": "NoA"
+     },
+     {
+      "name": "WEG 2005 S01",
+      "date": "2005-03-20",
+      "top": false,
+      "as": "NoA"
+     },
+     {
+      "name": "shgOpen 2006",
+      "date": "2006-02-19",
+      "top": false,
+      "as": "NoA"
+     }
+    ],
+    "name": "NoA",
+    "org": "NoA"
+   },
+   {
+    "team": "Team9",
+    "lp": "https://liquipedia.net/counterstrike/Team9",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 3,
+    "top": 0,
+    "events": [
+     {
+      "name": "ClikArena 2003",
+      "date": "2003-04-21",
+      "top": false,
+      "as": "Team9"
+     },
+     {
+      "name": "ESWC 2003",
+      "date": "2003-07-13",
+      "top": false,
+      "as": "Team9"
+     },
+     {
+      "name": "CPL UK 2005",
+      "date": "2005-09-04",
+      "top": false,
+      "as": "Team9"
+     }
+    ],
+    "name": "Team9",
+    "org": "Team9"
+   },
+   {
+    "team": "VeryGames",
+    "lp": "https://liquipedia.net/counterstrike/VeryGames",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 3,
+    "top": 0,
+    "events": [
+     {
+      "name": "ESL Major Series One - Summer 2013",
+      "date": "2013-06-30",
+      "top": false,
+      "as": "VeryGames"
+     },
+     {
+      "name": "StarLadder StarSeries VII",
+      "date": "2013-10-13",
+      "top": false,
+      "as": "VeryGames"
+     },
+     {
+      "name": "ESL Major Series One - Fall 2013",
+      "date": "2013-10-27",
+      "top": false,
+      "as": "VeryGames"
+     }
+    ],
+    "name": "VeryGames",
+    "org": "VeryGames"
+   },
+   {
+    "team": "Luminosity Gaming",
+    "lp": "https://liquipedia.net/counterstrike/Luminosity_Gaming",
+    "wp_en": "https://en.wikipedia.org/wiki/Luminosity_Gaming",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Luminosity_Gaming",
+    "n": 2,
+    "top": 1,
+    "events": [
+     {
+      "name": "MLG Major Championship: Columbus 2016",
+      "date": "2016-04-03",
+      "top": true,
+      "as": "Luminosity Gaming"
+     },
+     {
+      "name": "ESL Pro League Season 3 - Finals",
+      "date": "2016-05-15",
+      "top": false,
+      "as": "Luminosity Gaming"
+     }
+    ],
+    "name": "Luminosity Gaming",
+    "org": "Luminosity Gaming"
+   },
+   {
+    "team": "Team Falcons",
+    "lp": "https://liquipedia.net/counterstrike/Team_Falcons",
+    "wp_en": "https://en.wikipedia.org/wiki/Team_Falcons",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Team_Falcons",
+    "n": 2,
+    "top": 1,
+    "events": [
+     {
+      "name": "PGL Bucharest 2025",
+      "date": "2025-04-13",
+      "top": false,
+      "as": "Team Falcons"
+     },
+     {
+      "name": "Intel Extreme Masters Cologne Major 2026",
+      "date": "2026-06-21",
+      "top": true,
+      "as": "Team Falcons"
+     }
+    ],
+    "name": "Team Falcons",
+    "org": "Team Falcons"
+   },
+   {
+    "team": "69°N-28°E",
+    "lp": "https://liquipedia.net/counterstrike/69%C2%B0N-28%C2%B0E",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "NGL-One Season II - Finals",
+      "date": "2007-04-01",
+      "top": false,
+      "as": "69°N-28°E"
+     },
+     {
+      "name": "WSVG Louisville 2007",
+      "date": "2007-06-24",
+      "top": false,
+      "as": "69°N-28°E"
+     }
+    ],
+    "name": "69°N-28°E",
+    "org": "69°N-28°E"
+   },
+   {
+    "team": "BIG",
+    "lp": "https://liquipedia.net/counterstrike/BIG",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "DreamHack Masters Spring 2020: Europe",
+      "date": "2020-06-14",
+      "top": false,
+      "as": "BIG"
+     },
+     {
+      "name": "Roobet Cup 2022",
+      "date": "2022-06-30",
+      "top": false,
+      "as": "BIG"
+     }
+    ],
+    "name": "BIG",
+    "org": "BIG"
+   },
+   {
+    "team": "ENCE",
+    "lp": "https://liquipedia.net/counterstrike/ENCE",
+    "wp_en": "https://en.wikipedia.org/wiki/Ence_(esports)",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "StarSeries & i-League CS:GO Season 6",
+      "date": "2018-10-14",
+      "top": false,
+      "as": "ENCE"
+     },
+     {
+      "name": "Intel Extreme Masters Dallas 2023",
+      "date": "2023-06-04",
+      "top": false,
+      "as": "ENCE"
+     }
+    ],
+    "name": "ENCE",
+    "org": "ENCE"
+   },
+   {
+    "team": "ESC Gaming",
+    "lp": "https://liquipedia.net/counterstrike/ESC_Gaming",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "World Cyber Games 2011",
+      "date": "2011-12-11",
+      "top": false,
+      "as": "ESC Gaming"
+     },
+     {
+      "name": "Intel Extreme Masters VI",
+      "date": "2012-03-10",
+      "top": false,
+      "as": "ESC Gaming"
+     }
+    ],
+    "name": "ESC Gaming",
+    "org": "ESC Gaming"
+   },
+   {
+    "team": "Eyeballers (Counter-Strike team)",
+    "lp": "https://liquipedia.net/counterstrike/Eyeballers_%28Counter-Strike_team%29",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "Babbage's CPL 2000",
+      "date": "2000-12-17",
+      "top": false,
+      "as": "Eyeballers"
+     },
+     {
+      "name": "CPL Summer 2004",
+      "date": "2004-08-01",
+      "top": false,
+      "as": "Eyeballers"
+     }
+    ],
+    "name": "Eyeballers",
+    "org": "Eyeballers (Counter-Strike team)"
+   },
+   {
+    "team": "Frag eXecutors",
+    "lp": "https://liquipedia.net/counterstrike/Frag_eXecutors",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "WEG e-Stars 2010",
+      "date": "2010-08-15",
+      "top": false,
+      "as": "Frag eXecutors"
+     },
+     {
+      "name": "WEG e-Stars 2011",
+      "date": "2011-08-20",
+      "top": false,
+      "as": "Frag eXecutors"
+     }
+    ],
+    "name": "Frag eXecutors",
+    "org": "Frag eXecutors"
+   },
+   {
+    "team": "Legacy",
+    "lp": "https://liquipedia.net/counterstrike/Legacy",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "CS Asia Championships 2026",
+      "date": "2026-05-24",
+      "top": false,
+      "as": "Legacy"
+     },
+     {
+      "name": "FISSURE Playground #3",
+      "date": "2026-09-13",
+      "top": false,
+      "as": "Legacy"
+     }
+    ],
+    "name": "Legacy",
+    "org": "Legacy"
+   },
+   {
+    "team": "Team Dignitas",
+    "lp": "https://liquipedia.net/counterstrike/Team_Dignitas",
+    "wp_en": "https://en.wikipedia.org/wiki/Dignitas_%28esports%29",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "Fragbite Masters Season 2",
+      "date": "2014-03-30",
+      "top": false,
+      "as": "Team Dignitas"
+     },
+     {
+      "name": "EPICENTER 2016",
+      "date": "2016-10-23",
+      "top": false,
+      "as": "Team Dignitas"
+     }
+    ],
+    "name": "Team Dignitas",
+    "org": "Team Dignitas"
+   },
+   {
+    "team": "Team iBUYPOWER",
+    "lp": "https://liquipedia.net/counterstrike/Team_iBUYPOWER",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "ESEA Global Finals Season 15",
+      "date": "2014-01-19",
+      "top": false,
+      "as": "Team iBUYPOWER"
+     },
+     {
+      "name": "ESEA Season 16 - Global Invite Division",
+      "date": "2014-06-29",
+      "top": false,
+      "as": "Team iBUYPOWER"
+     }
+    ],
+    "name": "Team iBUYPOWER",
+    "org": "Team iBUYPOWER"
+   },
+   {
+    "team": "The MongolZ",
+    "lp": "https://liquipedia.net/counterstrike/The_MongolZ",
+    "wp_en": "https://en.wikipedia.org/wiki/The_MongolZ",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "YaLLa Compass 2024",
+      "date": "2024-06-09",
+      "top": false,
+      "as": "The MongolZ"
+     },
+     {
+      "name": "Esports World Cup 2025",
+      "date": "2025-08-24",
+      "top": false,
+      "as": "The MongolZ"
+     }
+    ],
+    "name": "The MongolZ",
+    "org": "The MongolZ"
+   },
+   {
+    "team": "WNv Teamwork",
+    "lp": "https://liquipedia.net/counterstrike/WNv_Teamwork",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "WEG 2005 S03",
+      "date": "2005-12-11",
+      "top": false,
+      "as": "wNv Teamwork"
+     },
+     {
+      "name": "WEG Masters 2006",
+      "date": "2006-05-03",
+      "top": false,
+      "as": "wNv Teamwork"
+     }
+    ],
+    "name": "wNv Teamwork",
+    "org": "WNv Teamwork"
+   },
+   {
+    "team": "Outsiders",
+    "lp": "https://liquipedia.net/counterstrike/Outsiders",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 1,
+    "events": [
+     {
+      "name": "Intel Extreme Masters Rio Major 2022",
+      "date": "2022-11-13",
+      "top": true,
+      "as": "Outsiders"
+     }
+    ],
+    "name": "Outsiders",
+    "org": "Outsiders"
+   },
+   {
+    "team": "AGAiN",
+    "lp": "https://liquipedia.net/counterstrike/AGAiN",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "World Cyber Games 2009",
+      "date": "2009-11-15",
+      "top": false,
+      "as": "AGAiN"
+     }
+    ],
+    "name": "AGAiN",
+    "org": "AGAiN"
+   },
+   {
+    "team": "ALTERNATE aTTaX",
+    "lp": "https://liquipedia.net/counterstrike/ALTERNATE_aTTaX",
+    "wp_en": "https://en.wikipedia.org/wiki/Alternate_Attax",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "WSVG 2006: New York",
+      "date": "2006-12-10",
+      "top": false,
+      "as": "ALTERNATE aTTaX"
+     }
+    ],
+    "name": "ALTERNATE aTTaX",
+    "org": "ALTERNATE aTTaX"
+   },
+   {
+    "team": "Begrip Gaming",
+    "lp": "https://liquipedia.net/counterstrike/Begrip_Gaming",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "WEG 2005 S02",
+      "date": "2005-07-01",
+      "top": false,
+      "as": "Begrip Gaming"
+     }
+    ],
+    "name": "Begrip Gaming",
+    "org": "Begrip Gaming"
+   },
+   {
+    "team": "Clan Z",
+    "lp": "https://liquipedia.net/counterstrike/Clan_Z",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "2000 CPL Europe Cologne",
+      "date": "2000-12-10",
+      "top": false,
+      "as": "Clan Z"
+     }
+    ],
+    "name": "Clan Z",
+    "org": "Clan Z"
+   },
+   {
+    "team": "Clan-Mystik",
+    "lp": "https://liquipedia.net/counterstrike/Clan-Mystik",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Electronic Sports World Cup 2013",
+      "date": "2013-11-03",
+      "top": false,
+      "as": "Clan-Mystik"
+     }
+    ],
+    "name": "Clan-Mystik",
+    "org": "Clan-Mystik"
+   },
+   {
+    "team": "EmuLate!",
+    "lp": "https://liquipedia.net/counterstrike/EmuLate%21",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "World Cyber Games 2007",
+      "date": "2007-10-07",
+      "top": false,
+      "as": "emuLate!"
+     }
+    ],
+    "name": "emuLate!",
+    "org": "EmuLate!"
+   },
+   {
+    "team": "EoLithic",
+    "lp": "https://liquipedia.net/counterstrike/EoLithic",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "CPL Europe Oslo 2002",
+      "date": "2002-10-06",
+      "top": false,
+      "as": "eoLithic"
+     }
+    ],
+    "name": "eoLithic",
+    "org": "EoLithic"
+   },
+   {
+    "team": "Immortals",
+    "lp": "https://liquipedia.net/counterstrike/Immortals",
+    "wp_en": "https://en.wikipedia.org/wiki/Immortals_%28esports%29",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "DreamHack Open Summer 2016",
+      "date": "2016-06-20",
+      "top": false,
+      "as": "Immortals"
+     }
+    ],
+    "name": "Immortals",
+    "org": "Immortals"
+   },
+   {
+    "team": "Legends never Die",
+    "lp": "https://liquipedia.net/counterstrike/Legends_never_Die",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "World Cyber Games 2001",
+      "date": "2001-12-09",
+      "top": false,
+      "as": "Legends never Die"
+     }
+    ],
+    "name": "Legends never Die",
+    "org": "Legends never Die"
+   },
+   {
+    "team": "Lemondogs",
+    "lp": "https://liquipedia.net/counterstrike/Lemondogs",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "DreamHack Summer 2009",
+      "date": "2009-06-16",
+      "top": false,
+      "as": "Lemondogs"
+     }
+    ],
+    "name": "Lemondogs",
+    "org": "Lemondogs"
+   },
+   {
+    "team": "M19",
+    "lp": "https://liquipedia.net/counterstrike/M19",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "World Cyber Games 2002",
+      "date": "2002-11-03",
+      "top": false,
+      "as": "M19"
+     }
+    ],
+    "name": "M19",
+    "org": "M19"
+   },
+   {
+    "team": "MAD Lions",
+    "lp": "https://liquipedia.net/counterstrike/MAD_Lions",
+    "wp_en": "https://en.wikipedia.org/wiki/MAD_Lions",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Flashpoint Season 1",
+      "date": "2020-04-19",
+      "top": false,
+      "as": "MAD Lions"
+     }
+    ],
+    "name": "MAD Lions",
+    "org": "MAD Lions"
+   },
+   {
+    "team": "Nordic Division",
+    "lp": "https://liquipedia.net/counterstrike/Nordic_Division",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "CPL Europe Cologne 2002",
+      "date": "2002-05-19",
+      "top": false,
+      "as": "Nordic Division"
+     }
+    ],
+    "name": "Nordic Division",
+    "org": "Nordic Division"
+   },
+   {
+    "team": "North",
+    "lp": "https://liquipedia.net/counterstrike/North",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "DreamHack Masters Stockholm 2018",
+      "date": "2018-09-02",
+      "top": false,
+      "as": "North"
+     }
+    ],
+    "name": "North",
+    "org": "North"
+   },
+   {
+    "team": "OpTic Gaming",
+    "lp": "https://liquipedia.net/counterstrike/OpTic_Gaming",
+    "wp_en": "https://en.wikipedia.org/wiki/OpTic_Gaming",
+    "wp_pt": "https://pt.wikipedia.org/wiki/OpTic_Gaming",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "ELEAGUE Season 2",
+      "date": "2016-12-03",
+      "top": false,
+      "as": "OpTic Gaming"
+     }
+    ],
+    "name": "OpTic Gaming",
+    "org": "OpTic Gaming"
+   },
+   {
+    "team": "PARIVISION",
+    "lp": "https://liquipedia.net/counterstrike/PARIVISION",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "BLAST Bounty Season 1 2026",
+      "date": "2026-01-25",
+      "top": false,
+      "as": "PARIVISION"
+     }
+    ],
+    "name": "PARIVISION",
+    "org": "PARIVISION"
+   },
+   {
+    "team": "SoA.se",
+    "lp": "https://liquipedia.net/counterstrike/SoA.se",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "2001 CPL Europe Holland",
+      "date": "2001-05-13",
+      "top": false,
+      "as": "SoA.se"
+     }
+    ],
+    "name": "SoA.se",
+    "org": "SoA.se"
+   },
+   {
+    "team": "Team 3D",
+    "lp": "https://liquipedia.net/counterstrike/Team_3D",
+    "wp_en": "https://en.wikipedia.org/wiki/Team_3D_%28esports%29",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "CPL Winter 2002",
+      "date": "2002-12-22",
+      "top": false,
+      "as": "Team 3D"
+     }
+    ],
+    "name": "Team 3D",
+    "org": "Team 3D"
+   },
+   {
+    "team": "Team France",
+    "lp": "https://liquipedia.net/counterstrike/Team_France",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "The World Championships 2015",
+      "date": "2015-10-11",
+      "top": false,
+      "as": "Team France"
+     }
+    ],
+    "name": "Team France",
+    "org": "Team France"
+   },
+   {
+    "team": "The Titans",
+    "lp": "https://liquipedia.net/counterstrike/The_Titans",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "ESWC 2004",
+      "date": "2004-07-11",
+      "top": false,
+      "as": "The Titans"
+     }
+    ],
+    "name": "The Titans",
+    "org": "The Titans"
+   },
+   {
+    "team": "Titan",
+    "lp": "https://liquipedia.net/counterstrike/Titan",
+    "wp_en": "https://en.wikipedia.org/wiki/Titan_%28esports%29",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "DreamHack Invitational II",
+      "date": "2014-09-26",
+      "top": false,
+      "as": "Titan"
+     }
+    ],
+    "name": "Titan",
+    "org": "Titan"
+   },
+   {
+    "team": "WeMade FOX",
+    "lp": "https://liquipedia.net/counterstrike/WeMade_FOX",
+    "wp_en": "https://en.wikipedia.org/wiki/Wemade_Entertainment",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Wemade_Entertainment",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "World eSports Masters 2010",
+      "date": "2010-11-07",
+      "top": false,
+      "as": "WeMade FOX"
+     }
+    ],
+    "name": "WeMade FOX",
+    "org": "WeMade FOX"
+   },
+   {
+    "team": "Windigo Gaming",
+    "lp": "https://liquipedia.net/counterstrike/Windigo_Gaming",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "World Electronic Sports Games 2018",
+      "date": "2019-03-17",
+      "top": false,
+      "as": "Windigo Gaming"
+     }
+    ],
+    "name": "Windigo Gaming",
+    "org": "Windigo Gaming"
+   },
+   {
+    "team": "X3 Blue",
+    "lp": "",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "2001 Speakeasy CPL",
+      "date": "2001-04-15",
+      "top": false,
+      "as": "X3 Blue"
+     }
+    ],
+    "name": "X3 Blue",
+    "org": "X3 Blue"
+   }
+  ]
+ },
+ "valorant": {
+  "events": 59,
+  "first": "2021-05-30",
+  "last": "2026-10-18",
+  "teams": [
+   {
+    "team": "EDward Gaming",
+    "lp": "https://liquipedia.net/valorant/EDward_Gaming",
+    "wp_en": "https://en.wikipedia.org/wiki/Edward_Gaming",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Edward_Gaming",
+    "n": 6,
+    "top": 1,
+    "events": [
+     {
+      "name": "VCT 2024: China Kickoff",
+      "date": "2024-03-02",
+      "top": false,
+      "as": "EDward Gaming"
+     },
+     {
+      "name": "VCT 2024: China Stage 1",
+      "date": "2024-05-12",
+      "top": false,
+      "as": "EDward Gaming"
+     },
+     {
+      "name": "VCT 2024: China Stage 2",
+      "date": "2024-07-20",
+      "top": false,
+      "as": "EDward Gaming"
+     },
+     {
+      "name": "VALORANT Champions 2024",
+      "date": "2024-08-25",
+      "top": true,
+      "as": "EDward Gaming"
+     },
+     {
+      "name": "VCT 2025: China Kickoff",
+      "date": "2025-01-25",
+      "top": false,
+      "as": "EDward Gaming"
+     },
+     {
+      "name": "VCT 2026: China Stage 1",
+      "date": "2026-05-10",
+      "top": false,
+      "as": "EDward Gaming"
+     }
+    ],
+    "name": "EDward Gaming",
+    "org": "EDward Gaming"
+   },
+   {
+    "team": "Fnatic",
+    "lp": "https://liquipedia.net/valorant/Fnatic",
+    "wp_en": "https://en.wikipedia.org/wiki/Fnatic",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Fnatic",
+    "n": 5,
+    "top": 0,
+    "events": [
+     {
+      "name": "VCT 2023: LOCK//IN São Paulo",
+      "date": "2023-03-04",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "VALORANT Masters Tokyo 2023",
+      "date": "2023-06-25",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "VCT 2024: EMEA Stage 1",
+      "date": "2024-05-12",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "VCT 2024: EMEA Stage 2",
+      "date": "2024-07-20",
+      "top": false,
+      "as": "Fnatic"
+     },
+     {
+      "name": "VCT 2025: EMEA Stage 1",
+      "date": "2025-05-18",
+      "top": false,
+      "as": "Fnatic"
+     }
+    ],
+    "name": "Fnatic",
+    "org": "Fnatic"
+   },
+   {
+    "team": "Paper Rex",
+    "lp": "https://liquipedia.net/valorant/Paper_Rex",
+    "wp_en": "https://en.wikipedia.org/wiki/Paper_Rex",
+    "wp_pt": "",
+    "n": 5,
+    "top": 0,
+    "events": [
+     {
+      "name": "VCT 2023: Pacific League",
+      "date": "2023-05-28",
+      "top": false,
+      "as": "Paper Rex"
+     },
+     {
+      "name": "VCT 2024: Pacific Stage 1",
+      "date": "2024-05-12",
+      "top": false,
+      "as": "Paper Rex"
+     },
+     {
+      "name": "VALORANT Masters Toronto 2025",
+      "date": "2025-06-22",
+      "top": false,
+      "as": "Paper Rex"
+     },
+     {
+      "name": "VCT 2025: Pacific Stage 2",
+      "date": "2025-08-31",
+      "top": false,
+      "as": "Paper Rex"
+     },
+     {
+      "name": "VCT 2026: Pacific Stage 1",
+      "date": "2026-05-17",
+      "top": false,
+      "as": "Paper Rex"
+     }
+    ],
+    "name": "Paper Rex",
+    "org": "Paper Rex"
+   },
+   {
+    "team": "G2 Esports",
+    "lp": "https://liquipedia.net/valorant/G2_Esports",
+    "wp_en": "https://en.wikipedia.org/wiki/G2_Esports",
+    "wp_pt": "https://pt.wikipedia.org/wiki/G2_Esports",
+    "n": 4,
+    "top": 0,
+    "events": [
+     {
+      "name": "VCT 2025: Americas Kickoff",
+      "date": "2025-02-08",
+      "top": false,
+      "as": "G2 Esports"
+     },
+     {
+      "name": "VCT 2025: Americas Stage 1",
+      "date": "2025-05-04",
+      "top": false,
+      "as": "G2 Esports"
+     },
+     {
+      "name": "VCT 2025: Americas Stage 2",
+      "date": "2025-08-31",
+      "top": false,
+      "as": "G2 Esports"
+     },
+     {
+      "name": "VCT 2026: Americas Stage 1",
+      "date": "2026-05-24",
+      "top": false,
+      "as": "G2 Esports"
+     }
+    ],
+    "name": "G2 Esports",
+    "org": "G2 Esports"
+   },
+   {
+    "team": "LOUD",
+    "lp": "https://liquipedia.net/valorant/LOUD",
+    "wp_en": "https://en.wikipedia.org/wiki/Loud_%28esports%29",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Loud_%28organiza%C3%A7%C3%A3o%29",
+    "n": 3,
+    "top": 2,
+    "events": [
+     {
+      "name": "VALORANT Champions 2022",
+      "date": "2022-09-18",
+      "top": true,
+      "as": "LOUD"
+     },
+     {
+      "name": "VCT 2023: Americas League",
+      "date": "2023-05-28",
+      "top": false,
+      "as": "LOUD"
+     },
+     {
+      "name": "VALORANT Champions 2026",
+      "date": "2026-10-18",
+      "top": true,
+      "as": "LOUD"
+     }
+    ],
+    "name": "LOUD",
+    "org": "LOUD"
+   },
+   {
+    "team": "100 Thieves",
+    "lp": "https://liquipedia.net/valorant/100_Thieves",
+    "wp_en": "https://en.wikipedia.org/wiki/100_Thieves",
+    "wp_pt": "https://pt.wikipedia.org/wiki/100_Thieves",
+    "n": 3,
+    "top": 0,
+    "events": [
+     {
+      "name": "VCT 2024: Americas Stage 1",
+      "date": "2024-05-12",
+      "top": false,
+      "as": "100 Thieves"
+     },
+     {
+      "name": "Esports World Cup 2026",
+      "date": "2026-07-12",
+      "top": false,
+      "as": "100 Thieves"
+     },
+     {
+      "name": "VCT 2026: Americas Stage 2",
+      "date": "2026-09-06",
+      "top": false,
+      "as": "100 Thieves"
+     }
+    ],
+    "name": "100 Thieves",
+    "org": "100 Thieves"
+   },
+   {
+    "team": "Gen.G Esports",
+    "lp": "https://liquipedia.net/valorant/Gen.G_Esports",
+    "wp_en": "https://en.wikipedia.org/wiki/Gen.G",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Gen.G",
+    "n": 3,
+    "top": 0,
+    "events": [
+     {
+      "name": "VCT 2024: Pacific Kickoff",
+      "date": "2024-02-25",
+      "top": false,
+      "as": "Gen.G Esports"
+     },
+     {
+      "name": "VALORANT Masters Shanghai 2024",
+      "date": "2024-06-09",
+      "top": false,
+      "as": "Gen.G Esports"
+     },
+     {
+      "name": "VCT 2024: Pacific Stage 2",
+      "date": "2024-07-21",
+      "top": false,
+      "as": "Gen.G Esports"
+     }
+    ],
+    "name": "Gen.G Esports",
+    "org": "Gen.G Esports"
+   },
+   {
+    "team": "Sentinels",
+    "lp": "https://liquipedia.net/valorant/Sentinels",
+    "wp_en": "https://en.wikipedia.org/wiki/Sentinels_%28esports%29",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Sentinels",
+    "n": 3,
+    "top": 0,
+    "events": [
+     {
+      "name": "VALORANT Masters Reykjavík 2021",
+      "date": "2021-05-30",
+      "top": false,
+      "as": "Sentinels"
+     },
+     {
+      "name": "VCT 2024: Americas Kickoff",
+      "date": "2024-03-03",
+      "top": false,
+      "as": "Sentinels"
+     },
+     {
+      "name": "VALORANT Masters Madrid 2024",
+      "date": "2024-03-24",
+      "top": false,
+      "as": "Sentinels"
+     }
+    ],
+    "name": "Sentinels",
+    "org": "Sentinels"
+   },
+   {
+    "team": "Karmine Corp",
+    "lp": "https://liquipedia.net/valorant/Karmine_Corp",
+    "wp_en": "https://en.wikipedia.org/wiki/Karmine_Corp",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Karmine_Corp",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "VCT 2024: EMEA Kickoff",
+      "date": "2024-03-01",
+      "top": false,
+      "as": "Karmine Corp"
+     },
+     {
+      "name": "VCT 2026: EMEA Stage 2",
+      "date": "2026-08-30",
+      "top": false,
+      "as": "Karmine Corp"
+     }
+    ],
+    "name": "Karmine Corp",
+    "org": "Karmine Corp"
+   },
+   {
+    "team": "Leviatán",
+    "lp": "https://liquipedia.net/valorant/Leviat%C3%A1n",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "VCT 2024: Americas Stage 2",
+      "date": "2024-07-21",
+      "top": false,
+      "as": "Leviatán"
+     },
+     {
+      "name": "VALORANT Masters London 2026",
+      "date": "2026-06-21",
+      "top": false,
+      "as": "Leviatán"
+     }
+    ],
+    "name": "Leviatán",
+    "org": "Leviatán"
+   },
+   {
+    "team": "Nongshim RedForce",
+    "lp": "https://liquipedia.net/valorant/Nongshim_RedForce",
+    "wp_en": "https://en.wikipedia.org/wiki/Nongshim_RedForce",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "VCT 2026: Pacific Kickoff",
+      "date": "2026-02-15",
+      "top": false,
+      "as": "Nongshim RedForce"
+     },
+     {
+      "name": "VALORANT Masters Santiago 2026",
+      "date": "2026-03-15",
+      "top": false,
+      "as": "Nongshim RedForce"
+     }
+    ],
+    "name": "Nongshim RedForce",
+    "org": "Nongshim RedForce"
+   },
+   {
+    "team": "Team Heretics",
+    "lp": "https://liquipedia.net/valorant/Team_Heretics",
+    "wp_en": "https://en.wikipedia.org/wiki/Team_Heretics",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "Esports World Cup 2025",
+      "date": "2025-07-13",
+      "top": false,
+      "as": "Team Heretics"
+     },
+     {
+      "name": "VCT 2026: EMEA Stage 1",
+      "date": "2026-05-17",
+      "top": false,
+      "as": "Team Heretics"
+     }
+    ],
+    "name": "Team Heretics",
+    "org": "Team Heretics"
+   },
+   {
+    "team": "Team Liquid",
+    "lp": "https://liquipedia.net/valorant/Team_Liquid",
+    "wp_en": "https://en.wikipedia.org/wiki/Team_Liquid",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Team_Liquid",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "VCT 2023: EMEA League",
+      "date": "2023-05-28",
+      "top": false,
+      "as": "Team Liquid"
+     },
+     {
+      "name": "VCT 2025: EMEA Stage 2",
+      "date": "2025-08-31",
+      "top": false,
+      "as": "Team Liquid"
+     }
+    ],
+    "name": "Team Liquid",
+    "org": "Team Liquid"
+   },
+   {
+    "team": "Acend",
+    "lp": "https://liquipedia.net/valorant/Acend",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 1,
+    "events": [
+     {
+      "name": "VALORANT Champions 2021",
+      "date": "2021-12-12",
+      "top": true,
+      "as": "Acend"
+     }
+    ],
+    "name": "Acend",
+    "org": "Acend"
+   },
+   {
+    "team": "Evil Geniuses",
+    "lp": "https://liquipedia.net/valorant/Evil_Geniuses",
+    "wp_en": "https://en.wikipedia.org/wiki/Evil_Geniuses",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Evil_Geniuses",
+    "n": 1,
+    "top": 1,
+    "events": [
+     {
+      "name": "VALORANT Champions 2023",
+      "date": "2023-08-26",
+      "top": true,
+      "as": "Evil Geniuses"
+     }
+    ],
+    "name": "Evil Geniuses",
+    "org": "Evil Geniuses"
+   },
+   {
+    "team": "NRG",
+    "lp": "https://liquipedia.net/valorant/NRG",
+    "wp_en": "https://en.wikipedia.org/wiki/NRG_Esports",
+    "wp_pt": "",
+    "n": 1,
+    "top": 1,
+    "events": [
+     {
+      "name": "VALORANT Champions 2025",
+      "date": "2025-10-05",
+      "top": true,
+      "as": "NRG"
+     }
+    ],
+    "name": "NRG",
+    "org": "NRG"
+   },
+   {
+    "team": "All Gamers",
+    "lp": "https://liquipedia.net/valorant/All_Gamers",
+    "wp_en": "https://en.wikipedia.org/wiki/All_Gamers",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "VCT 2026: China Kickoff",
+      "date": "2026-02-09",
+      "top": false,
+      "as": "All Gamers"
+     }
+    ],
+    "name": "All Gamers",
+    "org": "All Gamers"
+   },
+   {
+    "team": "BBL Esports",
+    "lp": "https://liquipedia.net/valorant/BBL_Esports",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "VCT 2026: EMEA Kickoff",
+      "date": "2026-02-15",
+      "top": false,
+      "as": "BBL Esports"
+     }
+    ],
+    "name": "BBL Esports",
+    "org": "BBL Esports"
+   },
+   {
+    "team": "Bilibili Gaming",
+    "lp": "https://liquipedia.net/valorant/Bilibili_Gaming",
+    "wp_en": "https://en.wikipedia.org/wiki/Bilibili_Gaming",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Bilibili_Gaming",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "VCT 2025: China Stage 2",
+      "date": "2025-08-24",
+      "top": false,
+      "as": "Bilibili Gaming"
+     }
+    ],
+    "name": "Bilibili Gaming",
+    "org": "Bilibili Gaming"
+   },
+   {
+    "team": "DRX",
+    "lp": "https://liquipedia.net/valorant/DRX",
+    "wp_en": "https://en.wikipedia.org/wiki/DRX_%28esports%29",
+    "wp_pt": "https://pt.wikipedia.org/wiki/DRX",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "VCT 2025: Pacific Kickoff",
+      "date": "2025-02-09",
+      "top": false,
+      "as": "DRX"
+     }
+    ],
+    "name": "DRX",
+    "org": "DRX"
+   },
+   {
+    "team": "FunPlus Phoenix",
+    "lp": "https://liquipedia.net/valorant/FunPlus_Phoenix",
+    "wp_en": "https://en.wikipedia.org/wiki/FunPlus_Phoenix",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "VALORANT Masters Copenhagen 2022",
+      "date": "2022-07-24",
+      "top": false,
+      "as": "FunPlus Phoenix"
+     }
+    ],
+    "name": "FunPlus Phoenix",
+    "org": "FunPlus Phoenix"
+   },
+   {
+    "team": "FURIA",
+    "lp": "https://liquipedia.net/valorant/FURIA",
+    "wp_en": "https://en.wikipedia.org/wiki/Furia_Esports",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Furia_Esports",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "VCT 2026: Americas Kickoff",
+      "date": "2026-02-15",
+      "top": false,
+      "as": "FURIA"
+     }
+    ],
+    "name": "FURIA",
+    "org": "FURIA"
+   },
+   {
+    "team": "Gambit Esports",
+    "lp": "https://liquipedia.net/valorant/Gambit_Esports",
+    "wp_en": "https://en.wikipedia.org/wiki/Gambit_Esports",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "VALORANT Masters Berlin 2021",
+      "date": "2021-09-19",
+      "top": false,
+      "as": "Gambit Esports"
+     }
+    ],
+    "name": "Gambit Esports",
+    "org": "Gambit Esports"
+   },
+   {
+    "team": "Global Esports",
+    "lp": "https://liquipedia.net/valorant/Global_Esports",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "VCT 2026: Pacific Stage 2",
+      "date": "2026-09-06",
+      "top": false,
+      "as": "Global Esports"
+     }
+    ],
+    "name": "Global Esports",
+    "org": "Global Esports"
+   },
+   {
+    "team": "OpTic Gaming",
+    "lp": "https://liquipedia.net/valorant/OpTic_Gaming",
+    "wp_en": "https://en.wikipedia.org/wiki/OpTic_Gaming",
+    "wp_pt": "https://pt.wikipedia.org/wiki/OpTic_Gaming",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "VALORANT Masters Reykjavík 2022",
+      "date": "2022-04-24",
+      "top": false,
+      "as": "OpTic Gaming"
+     }
+    ],
+    "name": "OpTic Gaming",
+    "org": "OpTic Gaming"
+   },
+   {
+    "team": "Rex Regum Qeon",
+    "lp": "https://liquipedia.net/valorant/Rex_Regum_Qeon",
+    "wp_en": "https://en.wikipedia.org/wiki/RRQ_%28esports%29",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "VCT 2025: Pacific Stage 1",
+      "date": "2025-05-11",
+      "top": false,
+      "as": "Rex Regum Qeon"
+     }
+    ],
+    "name": "Rex Regum Qeon",
+    "org": "Rex Regum Qeon"
+   },
+   {
+    "team": "T1",
+    "lp": "https://liquipedia.net/valorant/T1",
+    "wp_en": "https://en.wikipedia.org/wiki/T1_%28esports%29",
+    "wp_pt": "https://pt.wikipedia.org/wiki/T1_%28esporte_eletr%C3%B4nico%29",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "VALORANT Masters Bangkok 2025",
+      "date": "2025-03-02",
+      "top": false,
+      "as": "T1"
+     }
+    ],
+    "name": "T1",
+    "org": "T1"
+   },
+   {
+    "team": "Team Vitality",
+    "lp": "https://liquipedia.net/valorant/Team_Vitality",
+    "wp_en": "https://en.wikipedia.org/wiki/Team_Vitality",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Team_Vitality",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "VCT 2025: EMEA Kickoff",
+      "date": "2025-02-09",
+      "top": false,
+      "as": "Team Vitality"
+     }
+    ],
+    "name": "Team Vitality",
+    "org": "Team Vitality"
+   },
+   {
+    "team": "TYLOO",
+    "lp": "https://liquipedia.net/valorant/TYLOO",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "VCT 2026: China Stage 2",
+      "date": "2026-08-23",
+      "top": false,
+      "as": "TYLOO"
+     }
+    ],
+    "name": "TYLOO",
+    "org": "TYLOO"
+   },
+   {
+    "team": "XLG Esports",
+    "lp": "https://liquipedia.net/valorant/XLG_Esports",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "VCT 2025: China Stage 1",
+      "date": "2025-05-04",
+      "top": false,
+      "as": "XLG Esports"
+     }
+    ],
+    "name": "XLG Esports",
+    "org": "XLG Esports"
+   }
+  ]
+ },
+ "r6": {
+  "events": 41,
+  "first": "2016-05-07",
+  "last": "2026-11-15",
+  "teams": [
+   {
+    "team": "FaZe Clan",
+    "lp": "https://liquipedia.net/rainbowsix/FaZe_Clan",
+    "wp_en": "https://en.wikipedia.org/wiki/FaZe_Clan",
+    "wp_pt": "https://pt.wikipedia.org/wiki/FaZe_Clan",
+    "n": 5,
+    "top": 2,
+    "events": [
+     {
+      "name": "Six Sweden Major 2021",
+      "date": "2021-11-14",
+      "top": false,
+      "as": "FaZe Clan"
+     },
+     {
+      "name": "Six Invitational 2025",
+      "date": "2025-02-16",
+      "top": true,
+      "as": "FaZe Clan"
+     },
+     {
+      "name": "Six Invitational 2026",
+      "date": "2026-02-15",
+      "top": true,
+      "as": "FaZe Clan"
+     },
+     {
+      "name": "Esports World Cup 2026",
+      "date": "2026-08-15",
+      "top": false,
+      "as": "FaZe Clan"
+     },
+     {
+      "name": "BLAST R6 Major Osaka 2026",
+      "date": "2026-11-15",
+      "top": false,
+      "as": "FaZe Clan"
+     }
+    ],
+    "name": "FaZe Clan",
+    "org": "FaZe Clan"
+   },
+   {
+    "team": "G2 Esports",
+    "lp": "https://liquipedia.net/rainbowsix/G2_Esports",
+    "wp_en": "https://en.wikipedia.org/wiki/G2_Esports",
+    "wp_pt": "https://pt.wikipedia.org/wiki/G2_Esports",
+    "n": 4,
+    "top": 2,
+    "events": [
+     {
+      "name": "Six Major Paris 2018",
+      "date": "2018-08-19",
+      "top": false,
+      "as": "G2 Esports"
+     },
+     {
+      "name": "Pro League Season 8 - Finals",
+      "date": "2018-11-18",
+      "top": false,
+      "as": "G2 Esports"
+     },
+     {
+      "name": "Six Invitational 2019",
+      "date": "2019-02-17",
+      "top": true,
+      "as": "G2 Esports"
+     },
+     {
+      "name": "Six Invitational 2023",
+      "date": "2023-02-19",
+      "top": true,
+      "as": "G2 Esports"
+     }
+    ],
+    "name": "G2 Esports",
+    "org": "G2 Esports"
+   },
+   {
+    "team": "PENTA Sports",
+    "lp": "https://liquipedia.net/rainbowsix/PENTA_Sports",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 4,
+    "top": 1,
+    "events": [
+     {
+      "name": "Pro League Year 1 Season 1 - Finals - PC",
+      "date": "2016-05-07",
+      "top": false,
+      "as": "PENTA Sports"
+     },
+     {
+      "name": "Pro League Year 2 Season 1 - Finals",
+      "date": "2017-05-21",
+      "top": false,
+      "as": "PENTA Sports"
+     },
+     {
+      "name": "Pro League Year 2 Season 2 - Finals",
+      "date": "2017-08-26",
+      "top": false,
+      "as": "PENTA Sports"
+     },
+     {
+      "name": "Six Invitational 2018",
+      "date": "2018-02-18",
+      "top": true,
+      "as": "PENTA Sports"
+     }
+    ],
+    "name": "PENTA Sports",
+    "org": "PENTA Sports"
+   },
+   {
+    "team": "W7m esports",
+    "lp": "https://liquipedia.net/rainbowsix/W7m_esports",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 4,
+    "top": 1,
+    "events": [
+     {
+      "name": "BLAST R6 Major Copenhagen 2023",
+      "date": "2023-05-07",
+      "top": false,
+      "as": "w7m esports"
+     },
+     {
+      "name": "BLAST R6 Major Atlanta 2023",
+      "date": "2023-11-12",
+      "top": false,
+      "as": "w7m esports"
+     },
+     {
+      "name": "Six Invitational 2024",
+      "date": "2024-02-25",
+      "top": true,
+      "as": "w7m esports"
+     },
+     {
+      "name": "BLAST R6 Major Montreal 2024",
+      "date": "2024-11-17",
+      "top": false,
+      "as": "w7m esports"
+     }
+    ],
+    "name": "w7m esports",
+    "org": "W7m esports"
+   },
+   {
+    "team": "Team BDS",
+    "lp": "https://liquipedia.net/rainbowsix/Team_BDS",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 4,
+    "top": 0,
+    "events": [
+     {
+      "name": "Gamers8 2022",
+      "date": "2022-08-07",
+      "top": false,
+      "as": "Team BDS"
+     },
+     {
+      "name": "Six Jönköping Major 2022",
+      "date": "2022-11-27",
+      "top": false,
+      "as": "Team BDS"
+     },
+     {
+      "name": "Gamers8 2023",
+      "date": "2023-07-16",
+      "top": false,
+      "as": "Team BDS"
+     },
+     {
+      "name": "Esports World Cup 2024",
+      "date": "2024-08-04",
+      "top": false,
+      "as": "Team BDS"
+     }
+    ],
+    "name": "Team BDS",
+    "org": "Team BDS"
+   },
+   {
+    "team": "Continuum",
+    "lp": "https://liquipedia.net/rainbowsix/Continuum",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 2,
+    "top": 1,
+    "events": [
+     {
+      "name": "Pro League Year 1 Season 3 - Finals - PC",
+      "date": "2016-11-13",
+      "top": false,
+      "as": "Continuum"
+     },
+     {
+      "name": "Six Invitational 2017 - PC",
+      "date": "2017-02-05",
+      "top": true,
+      "as": "Continuum"
+     }
+    ],
+    "name": "Continuum",
+    "org": "Continuum"
+   },
+   {
+    "team": "DarkZero Esports",
+    "lp": "https://liquipedia.net/rainbowsix/DarkZero_Esports",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "Six Charlotte Major 2022",
+      "date": "2022-05-22",
+      "top": false,
+      "as": "DarkZero Esports"
+     },
+     {
+      "name": "BLAST R6 Major Salt Lake City 2026",
+      "date": "2026-05-17",
+      "top": false,
+      "as": "DarkZero"
+     }
+    ],
+    "name": "DarkZero",
+    "org": "DarkZero Esports"
+   },
+   {
+    "team": "Team Empire",
+    "lp": "https://liquipedia.net/rainbowsix/Team_Empire",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "Pro League Season 9 - Finals",
+      "date": "2019-05-19",
+      "top": false,
+      "as": "Team Empire"
+     },
+     {
+      "name": "Six Major Raleigh 2019",
+      "date": "2019-08-18",
+      "top": false,
+      "as": "Team Empire"
+     }
+    ],
+    "name": "Team Empire",
+    "org": "Team Empire"
+   },
+   {
+    "team": "Ninjas in Pyjamas",
+    "lp": "https://liquipedia.net/rainbowsix/Ninjas_in_Pyjamas",
+    "wp_en": "https://en.wikipedia.org/wiki/Ninjas_in_Pyjamas",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Ninjas_in_Pyjamas",
+    "n": 1,
+    "top": 1,
+    "events": [
+     {
+      "name": "Six Invitational 2021",
+      "date": "2021-05-23",
+      "top": true,
+      "as": "Ninjas in Pyjamas"
+     }
+    ],
+    "name": "Ninjas in Pyjamas",
+    "org": "Ninjas in Pyjamas"
+   },
+   {
+    "team": "Spacestation Gaming",
+    "lp": "https://liquipedia.net/rainbowsix/Spacestation_Gaming",
+    "wp_en": "https://en.wikipedia.org/wiki/Spacestation_Gaming",
+    "wp_pt": "",
+    "n": 1,
+    "top": 1,
+    "events": [
+     {
+      "name": "Six Invitational 2020",
+      "date": "2020-02-16",
+      "top": true,
+      "as": "Spacestation Gaming"
+     }
+    ],
+    "name": "Spacestation Gaming",
+    "org": "Spacestation Gaming"
+   },
+   {
+    "team": "TSM",
+    "lp": "https://liquipedia.net/rainbowsix/TSM",
+    "wp_en": "https://en.wikipedia.org/wiki/TSM_%28esports%29",
+    "wp_pt": "",
+    "n": 1,
+    "top": 1,
+    "events": [
+     {
+      "name": "Six Invitational 2022",
+      "date": "2022-02-20",
+      "top": true,
+      "as": "TSM"
+     }
+    ],
+    "name": "TSM",
+    "org": "TSM"
+   },
+   {
+    "team": "Beastcoast",
+    "lp": "https://liquipedia.net/rainbowsix/Beastcoast",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "BLAST R6 Major Manchester 2024",
+      "date": "2024-05-26",
+      "top": false,
+      "as": "beastcoast"
+     }
+    ],
+    "name": "beastcoast",
+    "org": "Beastcoast"
+   },
+   {
+    "team": "Elevate/One",
+    "lp": "https://liquipedia.net/rainbowsix/Elevate/One",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Six Invitational 2017 - One",
+      "date": "2017-02-05",
+      "top": false,
+      "as": "Elevate.One"
+     }
+    ],
+    "name": "Elevate.One",
+    "org": "Elevate/One"
+   },
+   {
+    "team": "ENCE eSports",
+    "lp": "https://liquipedia.net/rainbowsix/ENCE_eSports",
+    "wp_en": "https://en.wikipedia.org/wiki/Ence_(esports)",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Pro League Year 2 Season 3 - Finals",
+      "date": "2017-11-19",
+      "top": false,
+      "as": "ENCE eSports"
+     }
+    ],
+    "name": "ENCE eSports",
+    "org": "ENCE"
+   },
+   {
+    "team": "FURIA",
+    "lp": "https://liquipedia.net/rainbowsix/FURIA",
+    "wp_en": "https://en.wikipedia.org/wiki/Furia_Esports",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Furia_Esports",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "RE:L0:AD 2025",
+      "date": "2025-05-18",
+      "top": false,
+      "as": "FURIA"
+     }
+    ],
+    "name": "FURIA",
+    "org": "FURIA"
+   },
+   {
+    "team": "M80",
+    "lp": "https://liquipedia.net/rainbowsix/M80",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "BLAST R6 Major Munich 2025",
+      "date": "2025-11-16",
+      "top": false,
+      "as": "M80"
+     }
+    ],
+    "name": "M80",
+    "org": "M80"
+   },
+   {
+    "team": "Natus Vincere",
+    "lp": "https://liquipedia.net/rainbowsix/Natus_Vincere",
+    "wp_en": "https://en.wikipedia.org/wiki/Natus_Vincere",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Natus_Vincere",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Pro League Season 10 - Finals",
+      "date": "2019-11-10",
+      "top": false,
+      "as": "Natus Vincere"
+     }
+    ],
+    "name": "Natus Vincere",
+    "org": "Natus Vincere"
+   },
+   {
+    "team": "Rogue",
+    "lp": "https://liquipedia.net/rainbowsix/Rogue",
+    "wp_en": "https://en.wikipedia.org/wiki/Rogue_%28esports%29",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Six Berlin Major 2022",
+      "date": "2022-08-21",
+      "top": false,
+      "as": "Rogue"
+     }
+    ],
+    "name": "Rogue",
+    "org": "Rogue"
+   },
+   {
+    "team": "Team Liquid",
+    "lp": "https://liquipedia.net/rainbowsix/Team_Liquid",
+    "wp_en": "https://en.wikipedia.org/wiki/Team_Liquid",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Team_Liquid",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Pro League Season 7 - Finals",
+      "date": "2018-05-20",
+      "top": false,
+      "as": "Team Liquid"
+     }
+    ],
+    "name": "Team Liquid",
+    "org": "Team Liquid"
+   },
+   {
+    "team": "Team oNe eSports",
+    "lp": "https://liquipedia.net/rainbowsix/Team_oNe_eSports",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Six Mexico Major 2021",
+      "date": "2021-08-22",
+      "top": false,
+      "as": "Team oNe eSports"
+     }
+    ],
+    "name": "Team oNe eSports",
+    "org": "Team oNe eSports"
+   },
+   {
+    "team": "Team Secret",
+    "lp": "https://liquipedia.net/rainbowsix/Team_Secret",
+    "wp_en": "https://en.wikipedia.org/wiki/Team_Secret",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Team_Secret",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Esports World Cup 2025",
+      "date": "2025-08-09",
+      "top": false,
+      "as": "Team Secret"
+     }
+    ],
+    "name": "Team Secret",
+    "org": "Team Secret"
+   },
+   {
+    "team": "Yunktis",
+    "lp": "https://liquipedia.net/rainbowsix/Yunktis",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Pro League Year 1 Season 2 - Finals - PC",
+      "date": "2016-08-06",
+      "top": false,
+      "as": "Yunktis"
+     }
+    ],
+    "name": "Yunktis",
+    "org": "Yunktis"
+   }
+  ]
+ },
+ "cod": {
+  "events": 88,
+  "first": "2004-08-01",
+  "last": "2026-12-13",
+  "teams": [
+   {
+    "team": "Atlanta FaZe",
+    "lp": "https://liquipedia.net/callofduty/Atlanta_FaZe",
+    "wp_en": "https://en.wikipedia.org/wiki/FaZe_Vegas",
+    "wp_pt": "",
+    "n": 12,
+    "top": 1,
+    "events": [
+     {
+      "name": "Call of Duty League 2020 Week 3 - Atlanta",
+      "date": "2020-02-23",
+      "top": false,
+      "as": "Atlanta FaZe"
+     },
+     {
+      "name": "Call of Duty League 2020 Week 7 - Florida",
+      "date": "2020-05-10",
+      "top": false,
+      "as": "Atlanta FaZe"
+     },
+     {
+      "name": "Call of Duty League 2021: Stage 1 Major",
+      "date": "2021-03-07",
+      "top": false,
+      "as": "Atlanta FaZe"
+     },
+     {
+      "name": "Call of Duty League 2021: Stage 3 Major",
+      "date": "2021-05-16",
+      "top": false,
+      "as": "Atlanta FaZe"
+     },
+     {
+      "name": "Call of Duty League 2021: Stage 4 Major",
+      "date": "2021-06-20",
+      "top": false,
+      "as": "Atlanta FaZe"
+     },
+     {
+      "name": "Call of Duty League 2021: Playoffs",
+      "date": "2021-08-22",
+      "top": true,
+      "as": "Atlanta FaZe"
+     },
+     {
+      "name": "Call of Duty League 2023: Stage 2 Major",
+      "date": "2023-02-05",
+      "top": false,
+      "as": "Atlanta FaZe"
+     },
+     {
+      "name": "Call of Duty League 2024: Stage 2 Major",
+      "date": "2024-03-24",
+      "top": false,
+      "as": "Atlanta FaZe"
+     },
+     {
+      "name": "Esports World Cup 2024 - MWIII",
+      "date": "2024-08-18",
+      "top": false,
+      "as": "Atlanta FaZe"
+     },
+     {
+      "name": "Call of Duty League 2025: Stage 1 Minor",
+      "date": "2025-01-12",
+      "top": false,
+      "as": "Atlanta FaZe"
+     },
+     {
+      "name": "Call of Duty League 2025: Stage 1 Major",
+      "date": "2025-02-02",
+      "top": false,
+      "as": "Atlanta FaZe"
+     },
+     {
+      "name": "Call of Duty League 2025: Stage 2 Major",
+      "date": "2025-03-23",
+      "top": false,
+      "as": "Atlanta FaZe"
+     }
+    ],
+    "name": "Atlanta FaZe",
+    "org": "FaZe Clan"
+   },
+   {
+    "team": "Los Angeles Thieves",
+    "lp": "https://liquipedia.net/callofduty/Los_Angeles_Thieves",
+    "wp_en": "https://en.wikipedia.org/wiki/Los_Angeles_Thieves",
+    "wp_pt": "",
+    "n": 9,
+    "top": 1,
+    "events": [
+     {
+      "name": "Call of Duty League 2022: Stage 4 Major",
+      "date": "2022-07-17",
+      "top": false,
+      "as": "Los Angeles Thieves"
+     },
+     {
+      "name": "Call of Duty League 2022: Playoffs",
+      "date": "2022-08-07",
+      "top": true,
+      "as": "Los Angeles Thieves"
+     },
+     {
+      "name": "Call of Duty League 2023: Stage 4 Major",
+      "date": "2023-04-23",
+      "top": false,
+      "as": "Los Angeles Thieves"
+     },
+     {
+      "name": "Call of Duty League 2025: Stage 2 Minor",
+      "date": "2025-03-02",
+      "top": false,
+      "as": "Los Angeles Thieves"
+     },
+     {
+      "name": "Call of Duty League 2025: Stage 3 Major",
+      "date": "2025-04-27",
+      "top": false,
+      "as": "Los Angeles Thieves"
+     },
+     {
+      "name": "Call of Duty League 2025: Stage 4 Major",
+      "date": "2025-05-25",
+      "top": false,
+      "as": "Los Angeles Thieves"
+     },
+     {
+      "name": "Call of Duty League 2026: Stage 3 Minor",
+      "date": "2026-04-26",
+      "top": false,
+      "as": "Los Angeles Thieves"
+     },
+     {
+      "name": "Call of Duty League 2026: Stage 3 Major",
+      "date": "2026-05-17",
+      "top": false,
+      "as": "Los Angeles Thieves"
+     },
+     {
+      "name": "Call of Duty League 2026: Stage 4 Minor",
+      "date": "2026-06-07",
+      "top": false,
+      "as": "Los Angeles Thieves"
+     }
+    ],
+    "name": "Los Angeles Thieves",
+    "org": "100 Thieves"
+   },
+   {
+    "team": "OpTic Gaming",
+    "lp": "https://liquipedia.net/callofduty/OpTic_Gaming",
+    "wp_en": "https://en.wikipedia.org/wiki/OpTic_Gaming",
+    "wp_pt": "https://pt.wikipedia.org/wiki/OpTic_Gaming",
+    "n": 9,
+    "top": 1,
+    "events": [
+     {
+      "name": "Call of Duty XP 2011",
+      "date": "2011-09-03",
+      "top": false,
+      "as": "OpTic Gaming"
+     },
+     {
+      "name": "MLG Pro League 2015 Season 1",
+      "date": "2015-02-22",
+      "top": false,
+      "as": "OpTic Gaming"
+     },
+     {
+      "name": "MLG Pro League 2015 Season 2",
+      "date": "2015-06-07",
+      "top": false,
+      "as": "OpTic Gaming"
+     },
+     {
+      "name": "MLG World Finals 2015",
+      "date": "2015-10-18",
+      "top": false,
+      "as": "OpTic Gaming"
+     },
+     {
+      "name": "CWL Pro Division 2016: North America Stage 1",
+      "date": "2016-04-03",
+      "top": false,
+      "as": "OpTic Gaming"
+     },
+     {
+      "name": "CWL 2017 Global Pro League Stage 2",
+      "date": "2017-07-30",
+      "top": false,
+      "as": "OpTic Gaming"
+     },
+     {
+      "name": "Call of Duty World League Championship 2017",
+      "date": "2017-08-13",
+      "top": true,
+      "as": "OpTic Gaming"
+     },
+     {
+      "name": "Esports World Cup 2025 - BO6",
+      "date": "2025-07-27",
+      "top": false,
+      "as": "OpTic Gaming"
+     },
+     {
+      "name": "Esports World Cup 2026 - BO7",
+      "date": "2026-08-09",
+      "top": false,
+      "as": "OpTic Gaming"
+     }
+    ],
+    "name": "OpTic Gaming",
+    "org": "OpTic Gaming"
+   },
+   {
+    "team": "New York Subliners",
+    "lp": "https://liquipedia.net/callofduty/New_York_Subliners",
+    "wp_en": "https://en.wikipedia.org/wiki/Cloud9_New_York",
+    "wp_pt": "",
+    "n": 6,
+    "top": 1,
+    "events": [
+     {
+      "name": "Call of Duty League 2020 Week 11 - New York",
+      "date": "2020-07-12",
+      "top": false,
+      "as": "New York Subliners"
+     },
+     {
+      "name": "Call of Duty League 2022: Pro-Am Classic",
+      "date": "2022-05-08",
+      "top": false,
+      "as": "New York Subliners"
+     },
+     {
+      "name": "Call of Duty League 2023: Stage 1 Major",
+      "date": "2022-12-18",
+      "top": false,
+      "as": "New York Subliners"
+     },
+     {
+      "name": "Call of Duty League 2023: Stage 5 Major",
+      "date": "2023-05-28",
+      "top": false,
+      "as": "New York Subliners"
+     },
+     {
+      "name": "Call of Duty League 2023: Playoffs",
+      "date": "2023-06-18",
+      "top": true,
+      "as": "New York Subliners"
+     },
+     {
+      "name": "Call of Duty League 2024: Stage 4 Major",
+      "date": "2024-06-30",
+      "top": false,
+      "as": "New York Subliners"
+     }
+    ],
+    "name": "New York Subliners",
+    "org": "New York Subliners"
+   },
+   {
+    "team": "OpTic Texas",
+    "lp": "https://liquipedia.net/callofduty/OpTic_Texas",
+    "wp_en": "https://en.wikipedia.org/wiki/OpTic_Texas",
+    "wp_pt": "",
+    "n": 5,
+    "top": 2,
+    "events": [
+     {
+      "name": "Call of Duty League 2022: Stage 1 Major",
+      "date": "2022-03-06",
+      "top": false,
+      "as": "OpTic Texas"
+     },
+     {
+      "name": "Call of Duty League 2024: Stage 3 Major",
+      "date": "2024-05-19",
+      "top": false,
+      "as": "OpTic Texas"
+     },
+     {
+      "name": "Call of Duty League 2024: Playoffs",
+      "date": "2024-07-21",
+      "top": true,
+      "as": "OpTic Texas"
+     },
+     {
+      "name": "Call of Duty League 2025: Playoffs",
+      "date": "2025-06-29",
+      "top": true,
+      "as": "OpTic Texas"
+     },
+     {
+      "name": "Call of Duty League 2026: Stage 4 Major",
+      "date": "2026-06-28",
+      "top": false,
+      "as": "OpTic Texas"
+     }
+    ],
+    "name": "OpTic Texas",
+    "org": "OpTic Gaming"
+   },
+   {
+    "team": "Toronto Ultra",
+    "lp": "https://liquipedia.net/callofduty/Toronto_Ultra",
+    "wp_en": "https://en.wikipedia.org/wiki/Toronto_KOI",
+    "wp_pt": "",
+    "n": 5,
+    "top": 0,
+    "events": [
+     {
+      "name": "Call of Duty League 2020 Week 13 - Toronto",
+      "date": "2020-07-26",
+      "top": false,
+      "as": "Toronto Ultra"
+     },
+     {
+      "name": "Call of Duty League 2021: Stage 2 Major",
+      "date": "2021-04-11",
+      "top": false,
+      "as": "Toronto Ultra"
+     },
+     {
+      "name": "Call of Duty League 2022 - Kickoff Classic",
+      "date": "2022-01-23",
+      "top": false,
+      "as": "Toronto Ultra"
+     },
+     {
+      "name": "Call of Duty League 2023: Stage 3 Major",
+      "date": "2023-03-12",
+      "top": false,
+      "as": "Toronto Ultra"
+     },
+     {
+      "name": "Call of Duty League 2024: Stage 1 Major",
+      "date": "2024-01-28",
+      "top": false,
+      "as": "Toronto Ultra"
+     }
+    ],
+    "name": "Toronto Ultra",
+    "org": "Toronto Ultra"
+   },
+   {
+    "team": "Dallas Empire",
+    "lp": "https://liquipedia.net/callofduty/Dallas_Empire",
+    "wp_en": "https://en.wikipedia.org/wiki/OpTic_Texas",
+    "wp_pt": "",
+    "n": 4,
+    "top": 1,
+    "events": [
+     {
+      "name": "Call of Duty League 2020 Week 4 - Los Angeles",
+      "date": "2020-03-08",
+      "top": false,
+      "as": "Dallas Empire"
+     },
+     {
+      "name": "Call of Duty League 2020 Week 6 - Chicago",
+      "date": "2020-04-26",
+      "top": false,
+      "as": "Dallas Empire"
+     },
+     {
+      "name": "Call of Duty League 2020 Week 12 - London",
+      "date": "2020-07-19",
+      "top": false,
+      "as": "Dallas Empire"
+     },
+     {
+      "name": "Call of Duty League 2020: Playoffs",
+      "date": "2020-08-30",
+      "top": true,
+      "as": "Dallas Empire"
+     }
+    ],
+    "name": "Dallas Empire",
+    "org": "Dallas Empire"
+   },
+   {
+    "team": "ENVY",
+    "lp": "https://liquipedia.net/callofduty/ENVY",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 3,
+    "top": 1,
+    "events": [
+     {
+      "name": "MLG Call of Duty League 2014 Season 3",
+      "date": "2014-10-26",
+      "top": false,
+      "as": "Team EnVyUs"
+     },
+     {
+      "name": "CWL Pro Division 2016: North America Stage 2",
+      "date": "2016-07-17",
+      "top": false,
+      "as": "Team EnVyUs"
+     },
+     {
+      "name": "Call of Duty World League Championship 2016",
+      "date": "2016-09-04",
+      "top": true,
+      "as": "Team EnVyUs"
+     }
+    ],
+    "name": "Team EnVyUs",
+    "org": "Envy"
+   },
+   {
+    "team": "EUnited",
+    "lp": "https://liquipedia.net/callofduty/EUnited",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 3,
+    "top": 1,
+    "events": [
+     {
+      "name": "CWL Pro League 2019",
+      "date": "2019-07-05",
+      "top": false,
+      "as": "eUnited"
+     },
+     {
+      "name": "CWL Pro League Finals 2019",
+      "date": "2019-07-21",
+      "top": false,
+      "as": "eUnited"
+     },
+     {
+      "name": "Call of Duty World League Championship 2019",
+      "date": "2019-08-18",
+      "top": true,
+      "as": "eUnited"
+     }
+    ],
+    "name": "eUnited",
+    "org": "EUnited"
+   },
+   {
+    "team": "FaZe Vegas",
+    "lp": "https://liquipedia.net/callofduty/FaZe_Vegas",
+    "wp_en": "https://en.wikipedia.org/wiki/FaZe_Vegas",
+    "wp_pt": "",
+    "n": 3,
+    "top": 1,
+    "events": [
+     {
+      "name": "Call of Duty League 2026: Stage 2 Major",
+      "date": "2026-03-29",
+      "top": false,
+      "as": "FaZe Vegas"
+     },
+     {
+      "name": "Call of Duty League 2026: Playoffs",
+      "date": "2026-07-19",
+      "top": true,
+      "as": "FaZe Vegas"
+     },
+     {
+      "name": "Call of Duty League 2027: Kickoff Classic",
+      "date": "2026-12-13",
+      "top": false,
+      "as": "FaZe Vegas"
+     }
+    ],
+    "name": "FaZe Vegas",
+    "org": "FaZe Clan"
+   },
+   {
+    "team": "FaZe Clan",
+    "lp": "https://liquipedia.net/callofduty/FaZe_Clan",
+    "wp_en": "https://en.wikipedia.org/wiki/FaZe_Clan",
+    "wp_pt": "https://pt.wikipedia.org/wiki/FaZe_Clan",
+    "n": 3,
+    "top": 0,
+    "events": [
+     {
+      "name": "Gfinity Summer Championship 2015",
+      "date": "2015-08-02",
+      "top": false,
+      "as": "FaZe Clan"
+     },
+     {
+      "name": "MLG Pro League 2015 Season 3",
+      "date": "2015-09-20",
+      "top": false,
+      "as": "FaZe Clan"
+     },
+     {
+      "name": "CWL Pro League 2018 Stage 1",
+      "date": "2018-04-08",
+      "top": false,
+      "as": "FaZe Clan"
+     }
+    ],
+    "name": "FaZe Clan",
+    "org": "FaZe Clan"
+   },
+   {
+    "team": "Florida Mutineers",
+    "lp": "https://liquipedia.net/callofduty/Florida_Mutineers",
+    "wp_en": "https://en.wikipedia.org/wiki/Miami_Heretics",
+    "wp_pt": "",
+    "n": 3,
+    "top": 0,
+    "events": [
+     {
+      "name": "Call of Duty League 2020 Week 5 - Dallas",
+      "date": "2020-04-12",
+      "top": false,
+      "as": "Florida Mutineers"
+     },
+     {
+      "name": "Call of Duty League 2020 Week 9 - Minnesota",
+      "date": "2020-06-14",
+      "top": false,
+      "as": "Florida Mutineers"
+     },
+     {
+      "name": "Call of Duty League 2020 Week 10 - Paris",
+      "date": "2020-06-21",
+      "top": false,
+      "as": "Florida Mutineers"
+     }
+    ],
+    "name": "Florida Mutineers",
+    "org": "Florida Mutineers"
+   },
+   {
+    "team": "Complexity Gaming",
+    "lp": "https://liquipedia.net/callofduty/Complexity_Gaming",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 2,
+    "top": 1,
+    "events": [
+     {
+      "name": "Call of Duty Championship 2014",
+      "date": "2014-03-30",
+      "top": true,
+      "as": "compLexity Gaming"
+     },
+     {
+      "name": "MLG Call of Duty League 2014 Season 1",
+      "date": "2014-04-13",
+      "top": false,
+      "as": "compLexity Gaming"
+     }
+    ],
+    "name": "compLexity Gaming",
+    "org": "Complexity Gaming"
+   },
+   {
+    "team": "Evil Geniuses",
+    "lp": "https://liquipedia.net/callofduty/Evil_Geniuses",
+    "wp_en": "https://en.wikipedia.org/wiki/Evil_Geniuses",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Evil_Geniuses",
+    "n": 2,
+    "top": 1,
+    "events": [
+     {
+      "name": "MLG Call of Duty League 2014 Season 2",
+      "date": "2014-06-22",
+      "top": false,
+      "as": "Evil Geniuses"
+     },
+     {
+      "name": "Call of Duty World League Championship 2018",
+      "date": "2018-08-19",
+      "top": true,
+      "as": "Evil Geniuses"
+     }
+    ],
+    "name": "Evil Geniuses",
+    "org": "Evil Geniuses"
+   },
+   {
+    "team": "Chicago Huntsmen",
+    "lp": "https://liquipedia.net/callofduty/Chicago_Huntsmen",
+    "wp_en": "https://en.wikipedia.org/wiki/OpTic_Chicago",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "Call of Duty League 2020 Week 2 - London",
+      "date": "2020-02-09",
+      "top": false,
+      "as": "Chicago Huntsmen"
+     },
+     {
+      "name": "Call of Duty League 2020 Week 8 - Seattle",
+      "date": "2020-05-24",
+      "top": false,
+      "as": "Chicago Huntsmen"
+     }
+    ],
+    "name": "Chicago Huntsmen",
+    "org": "Chicago Huntsmen"
+   },
+   {
+    "team": "Millenium",
+    "lp": "https://liquipedia.net/callofduty/Millenium",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "CWL Pro Division 2016: Europe Stage 1",
+      "date": "2016-03-28",
+      "top": false,
+      "as": "Millenium"
+     },
+     {
+      "name": "CWL Pro Division 2016: Europe Stage 2",
+      "date": "2016-07-17",
+      "top": false,
+      "as": "Millenium"
+     }
+    ],
+    "name": "Millenium",
+    "org": "Millenium"
+   },
+   {
+    "team": "Mindfreak",
+    "lp": "https://liquipedia.net/callofduty/Mindfreak",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "CWL Pro Division 2016: ANZ Stage 1",
+      "date": "2016-03-20",
+      "top": false,
+      "as": "Mindfreak"
+     },
+     {
+      "name": "CWL Pro Division 2016: ANZ Stage 2",
+      "date": "2016-07-16",
+      "top": false,
+      "as": "Mindfreak"
+     }
+    ],
+    "name": "Mindfreak",
+    "org": "Mindfreak"
+   },
+   {
+    "team": "Denial Esports",
+    "lp": "https://liquipedia.net/callofduty/Denial_Esports",
+    "wp_en": "https://en.wikipedia.org/wiki/Denial_Esports",
+    "wp_pt": "",
+    "n": 1,
+    "top": 1,
+    "events": [
+     {
+      "name": "Call of Duty Championship 2015",
+      "date": "2015-03-29",
+      "top": true,
+      "as": "Denial Esports"
+     }
+    ],
+    "name": "Denial Esports",
+    "org": "Denial Esports"
+   },
+   {
+    "team": "Fariko Impact",
+    "lp": "https://liquipedia.net/callofduty/Fariko_Impact",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 1,
+    "events": [
+     {
+      "name": "Call of Duty Championship 2013",
+      "date": "2013-04-07",
+      "top": true,
+      "as": "Fariko Impact"
+     }
+    ],
+    "name": "Fariko Impact",
+    "org": "Fariko Impact"
+   },
+   {
+    "team": "Influence",
+    "lp": "",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "MLG National Championship 2010",
+      "date": "2010-11-07",
+      "top": false,
+      "as": "Influence"
+     }
+    ],
+    "name": "Influence",
+    "org": "Influence"
+   },
+   {
+    "team": "Los Angeles Guerrillas",
+    "lp": "https://liquipedia.net/callofduty/Los_Angeles_Guerrillas",
+    "wp_en": "https://en.wikipedia.org/wiki/Paris_Gentle_Mates",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Call of Duty League 2022: Stage 2 Major",
+      "date": "2022-04-03",
+      "top": false,
+      "as": "Los Angeles Guerrillas"
+     }
+    ],
+    "name": "Los Angeles Guerrillas",
+    "org": "Los Angeles Guerrillas"
+   },
+   {
+    "team": "Minnesota RØKKR",
+    "lp": "https://liquipedia.net/callofduty/Minnesota_R%C3%98KKR",
+    "wp_en": "https://en.wikipedia.org/wiki/Houston_Empire",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Call of Duty League 2021: Stage 5 Major",
+      "date": "2021-08-01",
+      "top": false,
+      "as": "Minnesota RØKKR"
+     }
+    ],
+    "name": "Minnesota RØKKR",
+    "org": "Minnesota RØKKR"
+   },
+   {
+    "team": "Paris Gentle Mates",
+    "lp": "https://liquipedia.net/callofduty/Paris_Gentle_Mates",
+    "wp_en": "https://en.wikipedia.org/wiki/Paris_Gentle_Mates",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Call of Duty League 2026: Stage 1 Major",
+      "date": "2026-02-01",
+      "top": false,
+      "as": "Paris Gentle Mates"
+     }
+    ],
+    "name": "Paris Gentle Mates",
+    "org": "Paris Gentle Mates"
+   },
+   {
+    "team": "Paris Legion",
+    "lp": "https://liquipedia.net/callofduty/Paris_Legion",
+    "wp_en": "https://en.wikipedia.org/wiki/Riyadh_Falcons",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Call of Duty League 2021 - Kickoff Classic",
+      "date": "2021-01-24",
+      "top": false,
+      "as": "Paris Legion"
+     }
+    ],
+    "name": "Paris Legion",
+    "org": "Paris Legion"
+   },
+   {
+    "team": "Quantic Nex-TT-hreat",
+    "lp": "https://liquipedia.net/callofduty/Quantic_Nex-TT-hreat",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "MLG National Championship 2011",
+      "date": "2011-11-20",
+      "top": false,
+      "as": "Quantic Nex-TT-hreat"
+     }
+    ],
+    "name": "Quantic Nex-TT-hreat",
+    "org": "Quantic Nex-TT-hreat"
+   },
+   {
+    "team": "Seattle Surge",
+    "lp": "https://liquipedia.net/callofduty/Seattle_Surge",
+    "wp_en": "https://en.wikipedia.org/wiki/Vancouver_Surge",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Call of Duty League 2022: Stage 3 Major",
+      "date": "2022-06-05",
+      "top": false,
+      "as": "Seattle Surge"
+     }
+    ],
+    "name": "Seattle Surge",
+    "org": "Seattle Surge"
+   },
+   {
+    "team": "Team FeaR",
+    "lp": "https://liquipedia.net/callofduty/Team_FeaR",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "MLG National Championship 2008",
+      "date": "2008-11-23",
+      "top": false,
+      "as": "Team FeaR"
+     }
+    ],
+    "name": "Team FeaR",
+    "org": "Team FeaR"
+   },
+   {
+    "team": "Team Kaliber",
+    "lp": "https://liquipedia.net/callofduty/Team_Kaliber",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "CWL Pro League 2018 Stage 2",
+      "date": "2018-07-19",
+      "top": false,
+      "as": "Team Kaliber"
+     }
+    ],
+    "name": "Team Kaliber",
+    "org": "Team Kaliber"
+   },
+   {
+    "team": "United5",
+    "lp": "",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "CPL Summer 2004",
+      "date": "2004-08-01",
+      "top": false,
+      "as": "United5"
+     }
+    ],
+    "name": "United5",
+    "org": "United5"
+   },
+   {
+    "team": "Xtravagant",
+    "lp": "https://liquipedia.net/callofduty/Xtravagant",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "MLG National Championship 2009",
+      "date": "2009-11-08",
+      "top": false,
+      "as": "Xtravagant"
+     }
+    ],
+    "name": "Xtravagant",
+    "org": "Xtravagant"
+   }
+  ]
+ },
+ "ow": {
+  "events": 68,
+  "first": "2016-08-21",
+  "last": "2026-12-06",
+  "teams": [
+   {
+    "team": "Shanghai Dragons",
+    "lp": "https://liquipedia.net/overwatch/Shanghai_Dragons",
+    "wp_en": "https://en.wikipedia.org/wiki/Shanghai_Dragons_(esports)",
+    "wp_pt": "",
+    "n": 9,
+    "top": 1,
+    "events": [
+     {
+      "name": "Overwatch League 2019 - Stage 3 Playoffs",
+      "date": "2019-07-14",
+      "top": false,
+      "as": "Shanghai Dragons"
+     },
+     {
+      "name": "Esports Shanghai Masters - Overwatch Shanghai Masters Invitational - 2019",
+      "date": "2019-12-01",
+      "top": false,
+      "as": "Shanghai Dragons"
+     },
+     {
+      "name": "Overwatch League 2020 - May Melee",
+      "date": "2020-05-24",
+      "top": false,
+      "as": "Shanghai Dragons"
+     },
+     {
+      "name": "Overwatch League 2020 - Countdown Cup",
+      "date": "2020-08-09",
+      "top": false,
+      "as": "Shanghai Dragons"
+     },
+     {
+      "name": "Overwatch League 2020 - Asia Playoffs",
+      "date": "2020-09-13",
+      "top": false,
+      "as": "Shanghai Dragons"
+     },
+     {
+      "name": "Esports Shanghai Masters - Overwatch Shanghai Masters Invitational - 2020",
+      "date": "2020-12-06",
+      "top": false,
+      "as": "Shanghai Dragons"
+     },
+     {
+      "name": "Overwatch League 2021 - June Joust",
+      "date": "2021-06-13",
+      "top": false,
+      "as": "Shanghai Dragons"
+     },
+     {
+      "name": "Overwatch League 2021 - Summer Showdown",
+      "date": "2021-07-18",
+      "top": false,
+      "as": "Shanghai Dragons"
+     },
+     {
+      "name": "Overwatch League 2021 - Playoffs",
+      "date": "2021-09-25",
+      "top": true,
+      "as": "Shanghai Dragons"
+     }
+    ],
+    "name": "Shanghai Dragons",
+    "org": "Shanghai Dragons"
+   },
+   {
+    "team": "San Francisco Shock",
+    "lp": "https://liquipedia.net/overwatch/San_Francisco_Shock",
+    "wp_en": "https://en.wikipedia.org/wiki/San_Francisco_Shock",
+    "wp_pt": "",
+    "n": 6,
+    "top": 2,
+    "events": [
+     {
+      "name": "California Cup - Oakland",
+      "date": "2018-11-10",
+      "top": false,
+      "as": "San Francisco Shock"
+     },
+     {
+      "name": "Overwatch League 2019 - Stage 2 Playoffs",
+      "date": "2019-05-12",
+      "top": false,
+      "as": "San Francisco Shock"
+     },
+     {
+      "name": "Overwatch League 2019 - Playoffs",
+      "date": "2019-09-29",
+      "top": true,
+      "as": "San Francisco Shock"
+     },
+     {
+      "name": "Overwatch League 2020 - North America Playoffs",
+      "date": "2020-09-13",
+      "top": false,
+      "as": "San Francisco Shock"
+     },
+     {
+      "name": "Overwatch League 2020 - Playoffs - Grand Finals",
+      "date": "2020-10-10",
+      "top": true,
+      "as": "San Francisco Shock"
+     },
+     {
+      "name": "ESET Runback Series",
+      "date": "2022-12-27",
+      "top": false,
+      "as": "San Francisco Shock"
+     }
+    ],
+    "name": "San Francisco Shock",
+    "org": "San Francisco Shock"
+   },
+   {
+    "team": "Crazy Raccoon",
+    "lp": "https://liquipedia.net/overwatch/Crazy_Raccoon",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 4,
+    "top": 0,
+    "events": [
+     {
+      "name": "Overwatch Champions Series 2024 Major",
+      "date": "2024-06-02",
+      "top": false,
+      "as": "Crazy Raccoon"
+     },
+     {
+      "name": "Esports World Cup 2024",
+      "date": "2024-07-28",
+      "top": false,
+      "as": "Crazy Raccoon"
+     },
+     {
+      "name": "Overwatch Champions Series 2025 Champions Clash",
+      "date": "2025-04-20",
+      "top": false,
+      "as": "Crazy Raccoon"
+     },
+     {
+      "name": "Overwatch Champions Series 2026 Champions Clash",
+      "date": "2026-05-24",
+      "top": false,
+      "as": "Crazy Raccoon"
+     }
+    ],
+    "name": "Crazy Raccoon",
+    "org": "Crazy Raccoon"
+   },
+   {
+    "team": "South Korea",
+    "lp": "https://liquipedia.net/overwatch/South_Korea",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 4,
+    "top": 0,
+    "events": [
+     {
+      "name": "Overwatch World Cup 2016",
+      "date": "2016-11-05",
+      "top": false,
+      "as": "South Korea"
+     },
+     {
+      "name": "Overwatch World Cup 2017",
+      "date": "2017-11-04",
+      "top": false,
+      "as": "South Korea"
+     },
+     {
+      "name": "Overwatch World Cup 2018",
+      "date": "2018-11-03",
+      "top": false,
+      "as": "South Korea"
+     },
+     {
+      "name": "Overwatch World Cup 2026",
+      "date": "2026-09-13",
+      "top": false,
+      "as": "South Korea"
+     }
+    ],
+    "name": "South Korea",
+    "org": "South Korea"
+   },
+   {
+    "team": "Dallas Fuel",
+    "lp": "https://liquipedia.net/overwatch/Dallas_Fuel",
+    "wp_en": "https://en.wikipedia.org/wiki/Dallas_Fuel",
+    "wp_pt": "",
+    "n": 3,
+    "top": 1,
+    "events": [
+     {
+      "name": "Overwatch League 2021 - May Melee",
+      "date": "2021-05-09",
+      "top": false,
+      "as": "Dallas Fuel"
+     },
+     {
+      "name": "Overwatch League 2022 - Summer Showdown",
+      "date": "2022-09-11",
+      "top": false,
+      "as": "Dallas Fuel"
+     },
+     {
+      "name": "Overwatch League 2022 - Playoffs",
+      "date": "2022-11-04",
+      "top": true,
+      "as": "Dallas Fuel"
+     }
+    ],
+    "name": "Dallas Fuel",
+    "org": "Dallas Fuel"
+   },
+   {
+    "team": "Florida Mayhem",
+    "lp": "https://liquipedia.net/overwatch/Florida_Mayhem",
+    "wp_en": "https://en.wikipedia.org/wiki/Florida_Mayhem",
+    "wp_pt": "",
+    "n": 3,
+    "top": 1,
+    "events": [
+     {
+      "name": "Overwatch League 2022 - Countdown Cup",
+      "date": "2022-10-22",
+      "top": false,
+      "as": "Florida Mayhem"
+     },
+     {
+      "name": "Overwatch League 2023 - Pro-Am",
+      "date": "2023-04-09",
+      "top": false,
+      "as": "Florida Mayhem"
+     },
+     {
+      "name": "Overwatch League 2023 - Playoffs",
+      "date": "2023-10-01",
+      "top": true,
+      "as": "Florida Mayhem"
+     }
+    ],
+    "name": "Florida Mayhem",
+    "org": "Florida Mayhem"
+   },
+   {
+    "team": "Los Angeles Gladiators",
+    "lp": "https://liquipedia.net/overwatch/Los_Angeles_Gladiators",
+    "wp_en": "https://en.wikipedia.org/wiki/Los_Angeles_Gladiators",
+    "wp_pt": "",
+    "n": 3,
+    "top": 0,
+    "events": [
+     {
+      "name": "SteelSeries Invitational",
+      "date": "2021-02-28",
+      "top": false,
+      "as": "Los Angeles Gladiators"
+     },
+     {
+      "name": "Overwatch League 2021 - Countdown Cup",
+      "date": "2021-08-22",
+      "top": false,
+      "as": "Los Angeles Gladiators"
+     },
+     {
+      "name": "Overwatch League 2022 - Midseason Madness",
+      "date": "2022-07-23",
+      "top": false,
+      "as": "Los Angeles Gladiators"
+     }
+    ],
+    "name": "Los Angeles Gladiators",
+    "org": "Los Angeles Gladiators"
+   },
+   {
+    "team": "London Spitfire",
+    "lp": "https://liquipedia.net/overwatch/London_Spitfire",
+    "wp_en": "https://en.wikipedia.org/wiki/London_Spitfire",
+    "wp_pt": "",
+    "n": 2,
+    "top": 1,
+    "events": [
+     {
+      "name": "Overwatch League 2018 - Stage 1 Title Matches",
+      "date": "2018-02-10",
+      "top": false,
+      "as": "London Spitfire"
+     },
+     {
+      "name": "Overwatch League 2018 - Season Playoffs",
+      "date": "2018-07-28",
+      "top": true,
+      "as": "London Spitfire"
+     }
+    ],
+    "name": "London Spitfire",
+    "org": "London Spitfire"
+   },
+   {
+    "team": "Team Falcons",
+    "lp": "https://liquipedia.net/overwatch/Team_Falcons",
+    "wp_en": "https://en.wikipedia.org/wiki/Team_Falcons",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Team_Falcons",
+    "n": 2,
+    "top": 1,
+    "events": [
+     {
+      "name": "Overwatch Champions Series 2024 World Finals",
+      "date": "2024-11-24",
+      "top": true,
+      "as": "Team Falcons"
+     },
+     {
+      "name": "Overwatch Champions Series 2025 Midseason Championship",
+      "date": "2025-08-03",
+      "top": false,
+      "as": "Team Falcons"
+     }
+    ],
+    "name": "Team Falcons",
+    "org": "Team Falcons"
+   },
+   {
+    "team": "Twisted Minds",
+    "lp": "https://liquipedia.net/overwatch/Twisted_Minds",
+    "wp_en": "https://en.wikipedia.org/wiki/Twisted_Minds",
+    "wp_pt": "",
+    "n": 2,
+    "top": 1,
+    "events": [
+     {
+      "name": "Overwatch Champions Series 2025 World Finals",
+      "date": "2025-11-30",
+      "top": true,
+      "as": "Twisted Minds"
+     },
+     {
+      "name": "Overwatch Champions Series 2026 Pre-Season Bootcamp",
+      "date": "2026-02-15",
+      "top": false,
+      "as": "Twisted Minds"
+     }
+    ],
+    "name": "Twisted Minds",
+    "org": "Twisted Minds"
+   },
+   {
+    "team": "GC Busan",
+    "lp": "https://liquipedia.net/overwatch/GC_Busan",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "Overwatch APEX Season 4",
+      "date": "2017-10-21",
+      "top": false,
+      "as": "GC Busan"
+     },
+     {
+      "name": "APAC Premier 2017",
+      "date": "2017-10-29",
+      "top": false,
+      "as": "GC Busan"
+     }
+    ],
+    "name": "GC Busan",
+    "org": "GC Busan"
+   },
+   {
+    "team": "Los Angeles Valiant",
+    "lp": "https://liquipedia.net/overwatch/Los_Angeles_Valiant",
+    "wp_en": "https://en.wikipedia.org/wiki/Los_Angeles_Valiant",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "Overwatch League 2018 - Stage 4 Title Matches",
+      "date": "2018-06-17",
+      "top": false,
+      "as": "Los Angeles Valiant"
+     },
+     {
+      "name": "California Cup - Santa Ana",
+      "date": "2018-10-20",
+      "top": false,
+      "as": "Los Angeles Valiant"
+     }
+    ],
+    "name": "Los Angeles Valiant",
+    "org": "Los Angeles Valiant"
+   },
+   {
+    "team": "Lunatic-Hai",
+    "lp": "https://liquipedia.net/overwatch/Lunatic-Hai",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "Overwatch APEX Season 2",
+      "date": "2017-04-08",
+      "top": false,
+      "as": "Lunatic-Hai"
+     },
+     {
+      "name": "Overwatch APEX Season 3",
+      "date": "2017-07-29",
+      "top": false,
+      "as": "Lunatic-Hai"
+     }
+    ],
+    "name": "Lunatic-Hai",
+    "org": "Lunatic-Hai"
+   },
+   {
+    "team": "Miraculous Youngster",
+    "lp": "https://liquipedia.net/overwatch/Miraculous_Youngster",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "Overwatch Premier Series 2017 - Summer",
+      "date": "2017-09-24",
+      "top": false,
+      "as": "Miraculous Youngster"
+     },
+     {
+      "name": "Overwatch Premier Series 2017 - Grand Finals",
+      "date": "2017-10-01",
+      "top": false,
+      "as": "Miraculous Youngster"
+     }
+    ],
+    "name": "Miraculous Youngster",
+    "org": "Miraculous Youngster"
+   },
+   {
+    "team": "New York Excelsior",
+    "lp": "https://liquipedia.net/overwatch/New_York_Excelsior",
+    "wp_en": "https://en.wikipedia.org/wiki/New_York_Excelsior",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "Overwatch League 2018 - Stage 2 Title Matches",
+      "date": "2018-03-25",
+      "top": false,
+      "as": "New York Excelsior"
+     },
+     {
+      "name": "Overwatch League 2018 - Stage 3 Title Matches",
+      "date": "2018-05-06",
+      "top": false,
+      "as": "New York Excelsior"
+     }
+    ],
+    "name": "New York Excelsior",
+    "org": "New York Excelsior"
+   },
+   {
+    "team": "Rogue",
+    "lp": "https://liquipedia.net/overwatch/Rogue",
+    "wp_en": "https://en.wikipedia.org/wiki/Rogue_%28esports%29",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "2016 ESL Overwatch Atlantic Showdown - Gamescom",
+      "date": "2016-08-21",
+      "top": false,
+      "as": "Rogue"
+     },
+     {
+      "name": "APAC Premier 2016",
+      "date": "2016-10-16",
+      "top": false,
+      "as": "Rogue"
+     }
+    ],
+    "name": "Rogue",
+    "org": "Rogue"
+   },
+   {
+    "team": "Seoul Dynasty",
+    "lp": "https://liquipedia.net/overwatch/Seoul_Dynasty",
+    "wp_en": "https://en.wikipedia.org/wiki/Seoul_Dynasty",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "Overwatch League 2018 - Preseason",
+      "date": "2017-12-09",
+      "top": false,
+      "as": "Seoul Dynasty"
+     },
+     {
+      "name": "Overwatch League 2022 - Kickoff Clash",
+      "date": "2022-06-05",
+      "top": false,
+      "as": "Seoul Dynasty"
+     }
+    ],
+    "name": "Seoul Dynasty",
+    "org": "Seoul Dynasty"
+   },
+   {
+    "team": "United States",
+    "lp": "https://liquipedia.net/overwatch/United_States",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 2,
+    "top": 0,
+    "events": [
+     {
+      "name": "Twitch Esports Arena 2017",
+      "date": "2017-06-15",
+      "top": false,
+      "as": "United States"
+     },
+     {
+      "name": "Overwatch World Cup 2019",
+      "date": "2019-11-02",
+      "top": false,
+      "as": "United States"
+     }
+    ],
+    "name": "United States",
+    "org": "United States"
+   },
+   {
+    "team": "T1",
+    "lp": "https://liquipedia.net/overwatch/T1",
+    "wp_en": "https://en.wikipedia.org/wiki/T1_%28esports%29",
+    "wp_pt": "https://pt.wikipedia.org/wiki/T1_%28esporte_eletr%C3%B4nico%29",
+    "n": 1,
+    "top": 1,
+    "events": [
+     {
+      "name": "Overwatch Champions Series 2026 World Finals",
+      "date": "2026-12-06",
+      "top": true,
+      "as": "T1"
+     }
+    ],
+    "name": "T1",
+    "org": "T1"
+   },
+   {
+    "team": "1246",
+    "lp": "https://liquipedia.net/overwatch/1246",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Overwatch Premier Series 2017 - Spring",
+      "date": "2017-06-24",
+      "top": false,
+      "as": "1246"
+     }
+    ],
+    "name": "1246",
+    "org": "1246"
+   },
+   {
+    "team": "Ardeont",
+    "lp": "https://liquipedia.net/overwatch/Ardeont",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Overwatch Pacific Championship 2017 - Season 2",
+      "date": "2017-10-08",
+      "top": false,
+      "as": "Ardeont"
+     }
+    ],
+    "name": "Ardeont",
+    "org": "Ardeont"
+   },
+   {
+    "team": "Atlanta Reign",
+    "lp": "https://liquipedia.net/overwatch/Atlanta_Reign",
+    "wp_en": "https://en.wikipedia.org/wiki/Atlanta_Reign",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Overwatch League 2023 - Midseason Madness",
+      "date": "2023-06-18",
+      "top": false,
+      "as": "Atlanta Reign"
+     }
+    ],
+    "name": "Atlanta Reign",
+    "org": "Atlanta Reign"
+   },
+   {
+    "team": "Away Team",
+    "lp": "",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Overwatch League 2019 Season - Community Countdown",
+      "date": "2019-02-13",
+      "top": false,
+      "as": "Away Team"
+     }
+    ],
+    "name": "Away Team",
+    "org": "Away Team"
+   },
+   {
+    "team": "Flash Wolves",
+    "lp": "https://liquipedia.net/overwatch/Flash_Wolves",
+    "wp_en": "https://en.wikipedia.org/wiki/Flash_Wolves",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Overwatch Pacific Championship 2017 - Season 1",
+      "date": "2017-07-01",
+      "top": false,
+      "as": "Flash Wolves"
+     }
+    ],
+    "name": "Flash Wolves",
+    "org": "Flash Wolves"
+   },
+   {
+    "team": "Misfits",
+    "lp": "https://liquipedia.net/overwatch/Misfits",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Overwatch Open",
+      "date": "2016-09-30",
+      "top": false,
+      "as": "Misfits"
+     }
+    ],
+    "name": "Misfits",
+    "org": "Misfits"
+   },
+   {
+    "team": "Paris Eternal",
+    "lp": "https://liquipedia.net/overwatch/Paris_Eternal",
+    "wp_en": "https://en.wikipedia.org/wiki/Paris_Eternal",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Overwatch League 2020 - Summer Showdown",
+      "date": "2020-07-05",
+      "top": false,
+      "as": "Paris Eternal"
+     }
+    ],
+    "name": "Paris Eternal",
+    "org": "Paris Eternal"
+   },
+   {
+    "team": "Saudi Arabia",
+    "lp": "https://liquipedia.net/overwatch/Saudi_Arabia",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Overwatch World Cup 2023",
+      "date": "2023-11-04",
+      "top": false,
+      "as": "Saudi Arabia"
+     }
+    ],
+    "name": "Saudi Arabia",
+    "org": "Saudi Arabia"
+   },
+   {
+    "team": "Team EnVyUs",
+    "lp": "https://liquipedia.net/overwatch/Team_EnVyUs",
+    "wp_en": "https://en.wikipedia.org/wiki/Envy_%28esports%29",
+    "wp_pt": "https://pt.wikipedia.org/wiki/Team_Envy",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Overwatch APEX Season 1",
+      "date": "2016-12-03",
+      "top": false,
+      "as": "Team EnVyUs"
+     }
+    ],
+    "name": "Team EnVyUs",
+    "org": "Envy"
+   },
+   {
+    "team": "Team KongDoo Panthera",
+    "lp": "https://liquipedia.net/overwatch/Team_KongDoo_Panthera",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Overwatch Legends Battle",
+      "date": "2022-12-17",
+      "top": false,
+      "as": "Team KongDoo Panthera"
+     }
+    ],
+    "name": "Team KongDoo Panthera",
+    "org": "Team KongDoo Panthera"
+   },
+   {
+    "team": "Team Yingchao",
+    "lp": "",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Overwatch League 2021 - Chinese All-Star Showmatch",
+      "date": "2021-06-06",
+      "top": false,
+      "as": "Team Yingchao"
+     }
+    ],
+    "name": "Team Yingchao",
+    "org": "Team Yingchao"
+   },
+   {
+    "team": "Vancouver Titans",
+    "lp": "https://liquipedia.net/overwatch/Vancouver_Titans",
+    "wp_en": "https://en.wikipedia.org/wiki/Vancouver_Titans",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Overwatch League 2019 - Stage 1 Playoffs",
+      "date": "2019-03-24",
+      "top": false,
+      "as": "Vancouver Titans"
+     }
+    ],
+    "name": "Vancouver Titans",
+    "org": "Vancouver Titans"
+   },
+   {
+    "team": "ZETA DIVISION",
+    "lp": "https://liquipedia.net/overwatch/ZETA_DIVISION",
+    "wp_en": "",
+    "wp_pt": "",
+    "n": 1,
+    "top": 0,
+    "events": [
+     {
+      "name": "Overwatch Champions Series 2026 Midseason Championship",
+      "date": "2026-08-02",
+      "top": false,
+      "as": "ZETA DIVISION"
+     }
+    ],
+    "name": "ZETA DIVISION",
+    "org": "ZETA DIVISION"
+   }
+  ]
+ }
+}

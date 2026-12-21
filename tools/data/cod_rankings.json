@@ -1,0 +1,77 @@
+{
+ "_title_en": "BreakingPoint Top 20 players of each game",
+ "_title_pt": "Top 20 de cada jogo da BreakingPoint",
+ "_note_en": "Call of Duty’s season follows the yearly game, so BreakingPoint, the main CoD esports site, ranks the 20 best players of each title when its season ends, with a panel of broadcast talent, media and its own staff. The year is the year the season ended. BreakingPoint says its lists go back to Black Ops 4 (2019), but that one is no longer on its site, so it is left out.",
+ "_note_pt": "No Call of Duty a temporada acompanha o jogo do ano, então a BreakingPoint, principal site de esports de CoD, elege os 20 melhores jogadores de cada título quando a temporada acaba, com um painel de narradores, imprensa e a própria equipe. O ano é o do fim da temporada. A BreakingPoint diz que as listas vêm desde o Black Ops 4 (2019), mas essa não está mais no site, então fica de fora.",
+ "_about_en": "Call of Duty: BreakingPoint’s Top 20 of each game (2020–2026) and the Call of Duty League season MVP. ",
+ "_about_pt": "Call of Duty: o Top 20 de cada jogo da BreakingPoint (2020–2026) e o MVP da temporada da Call of Duty League. ",
+ "_src_en": "BreakingPoint: Call of Duty’s Top 20.",
+ "_src_pt": "BreakingPoint: o Top 20 do Call of Duty.",
+ "bp": {
+  "2026": {"edition": "Black Ops 7", "source": "BreakingPoint", "url": "https://www.breakingpoint.gg/posts/1-simp-top-20-players-of-black-ops-7", "list": [
+   {"pos": 1, "player": "Simp", "team": "FaZe Vegas"}, {"pos": 2, "player": "Dashy", "team": "OpTic Texas"}, {"pos": 3, "player": "Scrap", "team": "LA Thieves"},
+   {"pos": 4, "player": "Mercules", "team": "OpTic Texas"}, {"pos": 5, "player": "Shotzzy", "team": "OpTic Texas"}, {"pos": 6, "player": "HyDra", "team": "LA Thieves"},
+   {"pos": 7, "player": "JoeDeceives", "team": "Paris Gentle Mates"}, {"pos": 8, "player": "Abuzah", "team": "FaZe Vegas"}, {"pos": 9, "player": "Huke", "team": "OpTic Texas"},
+   {"pos": 10, "player": "O4", "team": "FaZe Vegas"}, {"pos": 11, "player": "aBeZy", "team": "LA Thieves"}, {"pos": 12, "player": "Drazah", "team": "FaZe Vegas"},
+   {"pos": 13, "player": "Kremp", "team": "G2 Minnesota"}, {"pos": 14, "player": "Kips", "team": "Toronto KOI"}, {"pos": 15, "player": "Cellium", "team": "Riyadh Falcons"},
+   {"pos": 16, "player": "Nium", "team": "LA Thieves"}, {"pos": 17, "player": "Ghosty", "team": "Paris Gentle Mates"}, {"pos": 18, "player": "Estreal", "team": "Paris Gentle Mates"},
+   {"pos": 19, "player": "RenKoR", "team": "Miami Heretics"}, {"pos": 20, "player": "Neptune", "team": "Paris Gentle Mates"}]},
+  "2025": {"edition": "Black Ops 6", "source": "BreakingPoint", "url": "https://www.breakingpoint.gg/posts/1-scrap-top-20-players-of-black-ops-6", "list": [
+   {"pos": 1, "player": "Scrap", "team": "LA Thieves"}, {"pos": 2, "player": "HyDra", "team": "LA Thieves"}, {"pos": 3, "player": "Shotzzy", "team": "OpTic Texas"},
+   {"pos": 4, "player": "Mercules", "team": "OpTic Texas"}, {"pos": 5, "player": "Cellium", "team": "Atlanta FaZe"}, {"pos": 6, "player": "Dashy", "team": "OpTic Texas"},
+   {"pos": 7, "player": "Neptune", "team": "Vancouver Surge"}, {"pos": 8, "player": "Huke", "team": "OpTic Texas"}, {"pos": 9, "player": "Simp", "team": "Atlanta FaZe"},
+   {"pos": 10, "player": "JoeDeceives", "team": "Toronto Ultra"}, {"pos": 11, "player": "RenKoR", "team": "Miami Heretics"}, {"pos": 12, "player": "Abuzah", "team": "Vancouver Surge"},
+   {"pos": 13, "player": "SupeR", "team": "Miami Heretics"}, {"pos": 14, "player": "CleanX", "team": "Toronto Ultra"}, {"pos": 15, "player": "ReeaL", "team": "Miami Heretics"},
+   {"pos": 16, "player": "aBeZy", "team": "Atlanta FaZe"}, {"pos": 17, "player": "Drazah", "team": "Atlanta FaZe"}, {"pos": 18, "player": "Ghosty", "team": "LA Thieves"},
+   {"pos": 19, "player": "O4", "team": "Vancouver Surge"}, {"pos": 20, "player": "Nastie", "team": "Vancouver Surge"}]},
+  "2024": {"edition": "Modern Warfare III", "source": "BreakingPoint", "url": "https://www.breakingpoint.gg/posts/top-20-players-of-mw3-1-simp", "list": [
+   {"pos": 1, "player": "Simp", "team": "Atlanta FaZe"}, {"pos": 2, "player": "HyDra", "team": "New York Subliners"}, {"pos": 3, "player": "Scrap", "team": "Toronto Ultra"},
+   {"pos": 4, "player": "Shotzzy", "team": "OpTic Texas"}, {"pos": 5, "player": "Dashy", "team": "OpTic Texas"}, {"pos": 6, "player": "Drazah", "team": "Atlanta FaZe"},
+   {"pos": 7, "player": "Pred", "team": "OpTic Texas"}, {"pos": 8, "player": "Cellium", "team": "Atlanta FaZe"}, {"pos": 9, "player": "Ghosty", "team": "LA Thieves"},
+   {"pos": 10, "player": "CleanX", "team": "Toronto Ultra"}, {"pos": 11, "player": "Sib", "team": "New York Subliners"}, {"pos": 12, "player": "aBeZy", "team": "Atlanta FaZe"},
+   {"pos": 13, "player": "Kenny", "team": "OpTic Texas"}, {"pos": 14, "player": "Abuzah", "team": "Seattle Surge"}, {"pos": 15, "player": "Gwinn", "team": "Carolina Royal Ravens"},
+   {"pos": 16, "player": "Skyz", "team": "New York Subliners"}, {"pos": 17, "player": "Attach", "team": "Las Vegas Legion"}, {"pos": 18, "player": "Insight", "team": "Toronto Ultra"},
+   {"pos": 19, "player": "Envoy", "team": "Toronto Ultra"}, {"pos": 20, "player": "Nero", "team": "Las Vegas Legion"}]},
+  "2023": {"edition": "Modern Warfare II", "source": "BreakingPoint", "url": "https://www.breakingpoint.gg/posts/top-20-players-of-modern-warfare-2", "list": [
+   {"pos": 1, "player": "HyDra", "team": "New York Subliners"}, {"pos": 2, "player": "aBeZy", "team": "Atlanta FaZe"}, {"pos": 3, "player": "Scrap", "team": "Toronto Ultra"},
+   {"pos": 4, "player": "Cellium", "team": "Atlanta FaZe"}, {"pos": 5, "player": "KiSMET", "team": "New York Subliners"}, {"pos": 6, "player": "Pred", "team": "Seattle Surge"},
+   {"pos": 7, "player": "Octane", "team": "LA Thieves"}, {"pos": 8, "player": "Dashy", "team": "OpTic Texas"}, {"pos": 9, "player": "Drazah", "team": "LA Thieves"},
+   {"pos": 10, "player": "Simp", "team": "Atlanta FaZe"}, {"pos": 11, "player": "CleanX", "team": "Toronto Ultra"}, {"pos": 12, "player": "Skyz", "team": "New York Subliners"},
+   {"pos": 13, "player": "Shotzzy", "team": "OpTic Texas"}, {"pos": 14, "player": "Envoy", "team": "LA Thieves"}, {"pos": 15, "player": "Sib", "team": "Seattle Surge"},
+   {"pos": 16, "player": "Priestahh", "team": "New York Subliners"}, {"pos": 17, "player": "SlasheR", "team": "Atlanta FaZe"}, {"pos": 18, "player": "Insight", "team": "Toronto Ultra"},
+   {"pos": 19, "player": "Owakening", "team": "Boston Breach"}, {"pos": 20, "player": "Ghosty", "team": "OpTic Texas"}]},
+  "2022": {"edition": "Vanguard", "source": "BreakingPoint", "url": "https://www.breakingpoint.gg/posts/who-were-the-top-20-players-of-vanguard", "list": [
+   {"pos": 1, "player": "Cellium", "team": "Atlanta FaZe"}, {"pos": 2, "player": "Pred", "team": "Seattle Surge"}, {"pos": 3, "player": "Dashy", "team": "OpTic Texas"},
+   {"pos": 4, "player": "Shotzzy", "team": "OpTic Texas"}, {"pos": 5, "player": "Simp", "team": "Atlanta FaZe"}, {"pos": 6, "player": "Sib", "team": "Seattle Surge"},
+   {"pos": 7, "player": "Kenny", "team": "LA Thieves"}, {"pos": 8, "player": "HyDra", "team": "New York Subliners"}, {"pos": 9, "player": "Envoy", "team": "LA Thieves"},
+   {"pos": 10, "player": "Attach", "team": "Minnesota RØKKR"}, {"pos": 11, "player": "Octane", "team": "LA Thieves"}, {"pos": 12, "player": "Scump", "team": "OpTic Texas"},
+   {"pos": 13, "player": "aBeZy", "team": "Atlanta FaZe"}, {"pos": 14, "player": "Owakening", "team": "Florida Mutineers"}, {"pos": 15, "player": "Drazah", "team": "LA Thieves"},
+   {"pos": 16, "player": "Afro", "team": "London Royal Ravens"}, {"pos": 17, "player": "Temp", "team": "Paris Legion"}, {"pos": 18, "player": "CleanX", "team": "Toronto Ultra"},
+   {"pos": 19, "player": "SlasheR", "team": "LA Guerrillas"}, {"pos": 20, "player": "Methodz", "team": "Boston Breach"}]},
+  "2021": {"edition": "Black Ops Cold War", "source": "BreakingPoint", "url": "https://www.breakingpoint.gg/posts/who-were-the-top-20-players-of-cold-war", "list": [
+   {"pos": 1, "player": "Simp", "team": "Atlanta FaZe"}, {"pos": 2, "player": "aBeZy", "team": "Atlanta FaZe"}, {"pos": 3, "player": "Cellium", "team": "Atlanta FaZe"},
+   {"pos": 4, "player": "Cammy", "team": "Toronto Ultra"}, {"pos": 5, "player": "Insight", "team": "Toronto Ultra"}, {"pos": 6, "player": "Shotzzy", "team": "Dallas Empire"},
+   {"pos": 7, "player": "Arcitys", "team": "Atlanta FaZe"}, {"pos": 8, "player": "CleanX", "team": "Toronto Ultra"}, {"pos": 9, "player": "Standy", "team": "Minnesota RØKKR"},
+   {"pos": 10, "player": "HyDra", "team": "New York Subliners"}, {"pos": 11, "player": "Scump", "team": "OpTic Chicago"}, {"pos": 12, "player": "Dashy", "team": "OpTic Chicago"},
+   {"pos": 13, "player": "Bance", "team": "Toronto Ultra"}, {"pos": 14, "player": "Envoy", "team": "OpTic Chicago"}, {"pos": 15, "player": "Asim", "team": "New York Subliners"},
+   {"pos": 16, "player": "Kenny", "team": "LA Thieves"}, {"pos": 17, "player": "Clayster", "team": "New York Subliners"}, {"pos": 18, "player": "Octane", "team": "Seattle Surge"},
+   {"pos": 19, "player": "Neptune", "team": "Florida Mutineers"}, {"pos": 20, "player": "Drazah", "team": "LA Thieves"}]},
+  "2020": {"edition": "Modern Warfare (2019)", "source": "BreakingPoint", "url": "https://www.breakingpoint.gg/posts/who-were-the-top-20-players-of-modern-warfare", "list": [
+   {"pos": 1, "player": "Simp", "team": "Atlanta FaZe"}, {"pos": 2, "player": "Shotzzy", "team": "Dallas Empire"}, {"pos": 3, "player": "aBeZy", "team": "Atlanta FaZe"},
+   {"pos": 4, "player": "Envoy", "team": "Chicago Huntsmen"}, {"pos": 5, "player": "Cellium", "team": "Atlanta FaZe"}, {"pos": 6, "player": "Huke", "team": "Dallas Empire"},
+   {"pos": 7, "player": "Octane", "team": "Seattle Surge"}, {"pos": 8, "player": "Owakening", "team": "Florida Mutineers"}, {"pos": 9, "player": "Skyz", "team": "Florida Mutineers"},
+   {"pos": 10, "player": "Arcitys", "team": "Chicago Huntsmen"}, {"pos": 11, "player": "Fero", "team": "Florida Mutineers"}, {"pos": 12, "player": "Mack", "team": "New York Subliners"},
+   {"pos": 13, "player": "Cammy", "team": "Toronto Ultra"}, {"pos": 14, "player": "iLLeY", "team": "Dallas Empire"}, {"pos": 15, "player": "Clayster", "team": "Dallas Empire"},
+   {"pos": 16, "player": "wuskin", "team": "London Royal Ravens"}, {"pos": 17, "player": "SlasheR", "team": "OpTic Gaming Los Angeles"}, {"pos": 18, "player": "Attach", "team": "New York Subliners"},
+   {"pos": 19, "player": "Priestahh", "team": "Atlanta FaZe"}, {"pos": 20, "player": "Scump", "team": "Chicago Huntsmen"}]}
+ },
+ "season_mvp": [
+  {"year": 2026, "player": "Scrap", "team": "LA Thieves", "url": "https://en.wikipedia.org/wiki/2026_Call_of_Duty_League_season"},
+  {"year": 2025, "player": "Scrap", "team": "LA Thieves", "url": "https://en.wikipedia.org/wiki/2025_Call_of_Duty_League_season"},
+  {"year": 2024, "player": "Simp", "team": "Atlanta FaZe", "url": "https://en.wikipedia.org/wiki/2024_Call_of_Duty_League_season"},
+  {"year": 2023, "player": "HyDra", "team": "New York Subliners", "url": "https://en.wikipedia.org/wiki/2023_Call_of_Duty_League_season"},
+  {"year": 2022, "player": "Cellium", "team": "Atlanta FaZe", "url": "https://en.wikipedia.org/wiki/2022_Call_of_Duty_League_season"},
+  {"year": 2021, "player": "Simp", "team": "Atlanta FaZe", "url": "https://en.wikipedia.org/wiki/2021_Call_of_Duty_League_season"},
+  {"year": 2020, "player": "Shotzzy", "team": "Dallas Empire", "url": "https://en.wikipedia.org/wiki/2020_Call_of_Duty_League_season"}
+ ]
+}
