@@ -317,7 +317,7 @@ h2.sec { font: 700 clamp(24px, 2.6vw, 30px)/1.1 var(--display); text-transform: 
 .mnav-list a[aria-current] { color: var(--gold); }
 .kick-sep { opacity: .6; margin: 0 2px; }
 @media (max-width: 1000px) { .topnav { display: flex; } .mnav { display: none; } }
-@media (max-width: 720px) { .topnav { display: none; } .mnav { display: block; } }
+@media (max-width: 760px) { .topnav { display: none; } .mnav { display: block; } }
 .topnav .ng-menu a[aria-current] { box-shadow: none; }
 .ng:last-of-type .ng-menu { left: auto; right: 0; }
 
