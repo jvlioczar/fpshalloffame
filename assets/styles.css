@@ -435,3 +435,7 @@ details.evs[open] summary::before { content: "▼ "; }
 /* header: language and theme buttons are the same 38 x 38 square */
 .topbar .lang, .topbar .icon-btn { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center;
   width: 38px; height: 38px; padding: 0; line-height: 1; }
+
+/* BiblioVerse bar: lime counter with indigo ink (lime on white was unreadable); our .tag style must not leak into its panel */
+.bvbar .bvbar-count { background: #E8EE3C !important; color: #1E1C55 !important; }
+.bvbar-item .tag { background: none; border: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; color: #E8EE3C; }

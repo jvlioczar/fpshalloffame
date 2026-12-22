@@ -27,7 +27,7 @@ STATIC = TOOLS / "static"
 NAME = "FPS Hall of Fame"            # the site name lives only here
 SITE = "https://fpshalloffame.biblioverse.org"
 UPDATED = datetime.date(2026, 12, 21)
-VERSION = "2026-12-21-r17"            # cache-busting ?v=
+VERSION = "2026-12-22-r2"            # cache-busting ?v=
 CF_TOKEN = ""                        # Cloudflare Web Analytics; empty = no beacon
 LINKEDIN = "https://www.linkedin.com/company/biblioverse.org"
 BAR_KEY = "fpshalloffame"
@@ -522,7 +522,7 @@ def topbar(L, pid, pre):
     other = "pt" if L == "en" else "en"
     lang_link = f'<a class="lang" href="{pre}{path_of(pid, other)}" hreflang="{T[other]["lang"]}" lang="{T[other]["lang"]}">{"PT" if other == "pt" else "EN"}</a>'
     return f'''<body>
-<nav id="bvbar" class="bvbar" data-current="{BAR_KEY}" data-offset="none" data-bg="#2B2A72" data-fg="#ffffff" data-accent="#E8EE3C" aria-label="BiblioVerse" style="position:relative;height:36px;z-index:9000;background:#2B2A72"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
+<nav id="bvbar" class="bvbar" data-current="{BAR_KEY}" data-offset="none" data-bg="#1F1E5B" data-fg="#ffffff" data-accent="#E8EE3C" aria-label="BiblioVerse" style="position:relative;height:36px;z-index:9000;background:#1F1E5B"><a href="https://biblioverse.org" style="color:#fff;line-height:36px;padding:0 14px;font-weight:700;text-decoration:none;font-family:sans-serif">BiblioVerse</a></nav>
 <a class="skip" href="#content">{t["skip"]}</a>
 <header class="topbar">
  <div class="wrap topbar-in">
@@ -546,7 +546,7 @@ def footer(L, pre):
               f"data-cf-beacon='{{\"token\": \"{CF_TOKEN}\"}}'></script>\n")
     recs = [("https://goat.biblioverse.org", "GOATs"),
             ("https://brasilnotopodomundo.biblioverse.org", "Brasil no Topo do Mundo"),
-            ("https://biggestclubs.biblioverse.org", "Biggest Clubs" if L == "en" else "Maiores Clubes")]
+            ("https://biggestclubs.biblioverse.org" + ("/en/" if L == "en" else ""), "Biggest Clubs" if L == "en" else "Maiores Clubes")]
     rec = "".join(f'<a href="{u}" target="_blank" rel="noopener">{n}</a>' for u, n in recs)
     credit = (f'{NAME} {t["credit"]} <a href="https://biblioverse.org" target="_blank" rel="noopener">BiblioVerse</a>. '
               f'© {UPDATED.year} BiblioVerse.')
