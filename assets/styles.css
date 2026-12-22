@@ -439,3 +439,22 @@ details.evs[open] summary::before { content: "▼ "; }
 /* BiblioVerse bar: lime counter with indigo ink (lime on white was unreadable); our .tag style must not leak into its panel */
 .bvbar .bvbar-count { background: #E8EE3C !important; color: #1E1C55 !important; }
 .bvbar-item .tag { background: none; border: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; color: #E8EE3C; }
+
+/* Instagram: square button in the header, icon + handle in the footer */
+.topbar a.icon-btn { color: var(--soft); text-decoration: none; }
+.topbar a.icon-btn:hover { color: var(--text); }
+.foot-ig { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; text-decoration: none; }
+.foot-ig svg { width: 20px; height: 20px; flex: none; }
+.foot-ig:hover span { text-decoration: underline; text-underline-offset: 3px; }
+
+/* phones: four buttons beside the logo, so everything in the bar gets a little tighter */
+@media (max-width: 430px) {
+  .topbar-in { gap: 8px; }
+  .top-actions { gap: 4px; }
+  .topbar .lang, .topbar .icon-btn { width: 34px; height: 34px; }
+  .topbar .icon-btn svg { width: 17px; height: 17px; }
+  .topbar .logo { gap: 7px; }
+  .topbar .logo-mark { width: 26px; height: 26px; }
+  .topbar .wordmark { font-size: 13px; letter-spacing: .02em; }
+}
+@media (max-width: 350px) { .topbar a.icon-btn { display: none; } }

@@ -27,7 +27,7 @@ STATIC = TOOLS / "static"
 NAME = "FPS Hall of Fame"            # the site name lives only here
 SITE = "https://fpshalloffame.biblioverse.org"
 UPDATED = datetime.date(2026, 12, 21)
-VERSION = "2026-12-22-r2"            # cache-busting ?v=
+VERSION = "2026-12-22-r4"            # cache-busting ?v=
 CF_TOKEN = ""                        # Cloudflare Web Analytics; empty = no beacon
 LINKEDIN = "https://www.linkedin.com/company/biblioverse.org"
 BAR_KEY = "fpshalloffame"
@@ -429,7 +429,9 @@ LOGO = ('<svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true"><circle c
         'stroke="currentColor" stroke-width="2.4"/><path d="M16 1v8M16 23v8M1 16h8M23 16h8" stroke="currentColor" '
         'stroke-width="2.4" stroke-linecap="round"/><path d="M16 11.2l1.5 3 3.3.5-2.4 2.3.6 3.3-3-1.6-3 1.6.6-3.3-2.4-2.3 3.3-.5z" '
         'fill="var(--gold)"/></svg>')
+INSTAGRAM = "https://www.instagram.com/viciadoemesportes/"
 ICO = {
+    "instagram": '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r="1.3" fill="currentColor" stroke="none"/></svg>',
     "moon": '<svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/></svg>',
     "sun": '<svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
     "menu": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
@@ -529,6 +531,7 @@ def topbar(L, pid, pre):
   <a class="logo" href="{href("home", L, pre)}" aria-label="{NAME}">{wordmark()}</a>
   <nav class="topnav" aria-label="{t["nav"]["home"]}">{links()}</nav>
   <div class="top-actions">
+   <a class="icon-btn" href="{INSTAGRAM}" target="_blank" rel="noopener" aria-label="Instagram: @viciadoemesportes">{ICO["instagram"]}</a>
    {lang_link}
    <button class="icon-btn" id="theme" type="button" aria-label="{t["theme"]}" aria-pressed="false">{ICO["sun"]}{ICO["moon"]}</button>
    <details class="mnav"><summary class="icon-btn" aria-label="{t["menu"]}">{ICO["menu"]}</summary><nav class="mnav-list">{mlinks()}</nav></details>
@@ -556,6 +559,7 @@ def footer(L, pre):
   <p><strong>{t["updated"]}:</strong> <time datetime="{UPDATED.isoformat()}">{fmt_date(UPDATED, L)}</time> · <a href="{href("about", L, pre)}">{t["about_sources"]}</a></p>
   <p class="muted">{t["review"]} <a href="{LINKEDIN}" target="_blank" rel="noopener">{t["tell"]}</a>.</p>
   <p class="foot-rec"><strong>{t["also"]}</strong> {rec}</p>
+  <p><a class="foot-ig" href="{INSTAGRAM}" target="_blank" rel="noopener" aria-label="Instagram: @viciadoemesportes">{ICO["instagram"]}<span>@viciadoemesportes</span></a></p>
   <p class="credit">{credit}</p>
  </div>
 </footer>
