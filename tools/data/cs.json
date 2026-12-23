@@ -1708,6 +1708,15 @@
    "stier": true
   },
   {
+   "event": "BLAST Rivals Fall 2026",
+   "page": "BLAST/Rivals/2026/Fall",
+   "date": "2026-11-15",
+   "player": "KSCERATO",
+   "team_key": "furia",
+   "major": false,
+   "stier": true
+  },
+  {
    "event": "IEM Beijing 2026",
    "page": "Intel Extreme Masters/2026/Beijing",
    "date": "2026-11-08",
@@ -1762,11 +1771,29 @@
    "stier": true
   },
   {
+   "event": "BLAST Open Fall 2026",
+   "page": "BLAST/Open/2026/Fall",
+   "date": "2026-09-06",
+   "player": "donk",
+   "team_key": "spirit",
+   "major": false,
+   "stier": true
+  },
+  {
    "event": "Esports World Cup 2026",
    "page": "Esports World Cup/2026",
    "date": "2026-08-23",
    "player": "donk",
    "team_key": "spirit",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BLAST Bounty Summer 2026",
+   "page": "BLAST/Bounty/2026/Summer",
+   "date": "2026-08-02",
+   "player": "Spinx",
+   "team_key": "mouz",
    "major": false,
    "stier": true
   },
@@ -1807,10 +1834,28 @@
    "stier": true
   },
   {
+   "event": "BLAST Rivals Spring 2026",
+   "page": "BLAST/Rivals/2026/Spring",
+   "date": "2026-05-03",
+   "player": "ZywOo",
+   "team_key": "vitality",
+   "major": false,
+   "stier": true
+  },
+  {
    "event": "IEM Rio 2026",
    "page": "Intel Extreme Masters/2026/Rio",
    "date": "2026-04-19",
    "player": "ZywOo",
+   "team_key": "vitality",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BLAST Open Spring 2026",
+   "page": "BLAST/Open/2026/Spring",
+   "date": "2026-03-29",
+   "player": "ropz",
    "team_key": "vitality",
    "major": false,
    "stier": true
@@ -1843,12 +1888,30 @@
    "stier": true
   },
   {
+   "event": "BLAST Bounty Winter 2026",
+   "page": "BLAST/Bounty/2026/Winter",
+   "date": "2026-01-25",
+   "player": "NiKo",
+   "team_key": "falcons",
+   "major": false,
+   "stier": true
+  },
+  {
    "event": "StarLadder Budapest Major 2025",
    "page": "StarLadder/2025/Major",
    "date": "2025-12-14",
    "player": "ZywOo",
    "team_key": "vit",
    "major": true,
+   "stier": true
+  },
+  {
+   "event": "BLAST Rivals Fall 2025",
+   "page": "BLAST/Rivals/2025/Fall",
+   "date": "2025-11-16",
+   "player": "m0NESY",
+   "team_key": "falcons",
+   "major": false,
    "stier": true
   },
   {
@@ -1879,11 +1942,29 @@
    "stier": true
   },
   {
+   "event": "BLAST Open Fall 2025",
+   "page": "BLAST/Open/2025/Fall",
+   "date": "2025-09-07",
+   "player": "HeavyGod",
+   "team_key": "g2",
+   "major": false,
+   "stier": true
+  },
+  {
    "event": "Esports World Cup 2025",
    "page": "Esports World Cup/2025",
    "date": "2025-08-24",
    "player": "Techno4K",
    "team_key": "mongolz",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BLAST Bounty Fall 2025",
+   "page": "BLAST/Bounty/2025/Fall",
+   "date": "2025-08-17",
+   "player": "donk",
+   "team_key": "spirit",
    "major": false,
    "stier": true
   },
@@ -1924,6 +2005,15 @@
    "stier": true
   },
   {
+   "event": "BLAST Rivals Spring 2025",
+   "page": "BLAST/Rivals/2025/Spring",
+   "date": "2025-05-04",
+   "player": "ZywOo",
+   "team_key": "vit",
+   "major": false,
+   "stier": true
+  },
+  {
    "event": "IEM Melbourne 2025",
    "page": "Intel Extreme Masters/2025/Melbourne",
    "date": "2025-04-27",
@@ -1938,6 +2028,15 @@
    "date": "2025-04-13",
    "player": "degster",
    "team_key": "falcons",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BLAST Open Spring 2025",
+   "page": "BLAST/Open/2025/Spring",
+   "date": "2025-03-30",
+   "player": "ZywOo",
+   "team_key": "vit",
    "major": false,
    "stier": true
   },
@@ -1965,6 +2064,15 @@
    "date": "2025-02-09",
    "player": "ZywOo",
    "team_key": "vit",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "BLAST Bounty Spring 2025",
+   "page": "BLAST/Bounty/2025/Spring",
+   "date": "2025-01-26",
+   "player": "donk",
+   "team_key": "spirit",
    "major": false,
    "stier": true
   },
@@ -2280,6 +2388,15 @@
    "date": "2022-07-17",
    "player": "s1mple",
    "team_key": "navi",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "Roobet Cup",
+   "page": "Roobet Cup",
+   "date": "2022-06-30",
+   "player": "syrsoN",
+   "team_key": "big",
    "major": false,
    "stier": true
   },
@@ -3040,6 +3157,15 @@
    "stier": true
   },
   {
+   "event": "SL i-League StarSeries Season 3 Finals",
+   "page": "StarLadder/i-League StarSeries/Season 3",
+   "date": "2017-04-09",
+   "player": "NiKo",
+   "team_key": "faze clan 2017",
+   "major": false,
+   "stier": true
+  },
+  {
    "event": "IEM Katowice 2017",
    "page": "Intel Extreme Masters/Season XI/World Championship",
    "date": "2017-03-05",
@@ -3139,6 +3265,15 @@
    "stier": true
   },
   {
+   "event": "SL i-League StarSeries Season 2 Finals",
+   "page": "StarLadder/i-League StarSeries/Season 2",
+   "date": "2016-09-11",
+   "player": "f0rest",
+   "team_key": "ninjas in pyjamas 2012",
+   "major": false,
+   "stier": true
+  },
+  {
    "event": "ELEAGUE Season 1",
    "page": "ELEAGUE/Season 1",
    "date": "2016-07-30",
@@ -3171,6 +3306,15 @@
    "date": "2016-06-20",
    "player": "felps",
    "team_key": "immortals orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "SL i-League Invitational #1",
+   "page": "StarLadder/i-League Invitational/1",
+   "date": "2016-05-22",
+   "player": "Snax",
+   "team_key": "virtus.pro 2012 2",
    "major": false,
    "stier": true
   },
@@ -3463,6 +3607,15 @@
    "stier": true
   },
   {
+   "event": "ESL Pro League I",
+   "page": "ESL/League/Pro/I",
+   "date": "2015-04-12",
+   "player": "GuardiaN",
+   "team_key": "natus vincere orig",
+   "major": false,
+   "stier": true
+  },
+  {
    "event": "StarLadder StarSeries XII",
    "page": "StarLadder/StarSeries/XII",
    "date": "2015-03-29",
@@ -3697,6 +3850,15 @@
    "stier": true
   },
   {
+   "event": "ESL Major Series One - Summer 2013",
+   "page": "ESL Major Series One/Summer/Main Event",
+   "date": "2013-06-30",
+   "player": "NBK-",
+   "team_key": "verygames",
+   "major": false,
+   "stier": true
+  },
+  {
    "event": "DreamHack Summer 2013",
    "page": "DreamHack/2013/Summer",
    "date": "2013-06-17",
@@ -3756,6 +3918,15 @@
    "date": "2012-03-10",
    "player": "pasha",
    "team_key": "esc gaming orig",
+   "major": false,
+   "stier": true
+  },
+  {
+   "event": "IEM VI Global Challenge Kiev",
+   "page": "Intel Extreme Masters/Season VI/Global Challenge Kiev",
+   "date": "2012-01-22",
+   "player": "Zeus",
+   "team_key": "natus vincere orig",
    "major": false,
    "stier": true
   },

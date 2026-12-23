@@ -38,7 +38,8 @@ SKIP_GAMES = {"cs": {"Source", "Condition Zero"}, "cod": {"Warzone", "Call of Du
 SKIP_NAMES = re.compile(r"Challengers|Regular Season|Game Changers", re.I)
 # One team under two Liquipedia pages (renamed organisation, or a page and its redirect).
 SAME_TEAM = {"Mousesports": "MOUZ", "FURIA Esports": "FURIA", "CompLexity Gaming": "Complexity Gaming",
-             "DarkZero": "DarkZero Esports"}
+             "DarkZero": "DarkZero Esports",
+             "Outsiders": "Virtus.pro"}  # the name Virtus.pro played under in 2022
 # Across games, teams count under one organisation when they carry its brand: renamed teams and
 # franchise teams named after the brand (Atlanta FaZe, OpTic Texas, Los Angeles Thieves).
 ORG = {"Atlanta FaZe": "FaZe Clan", "FaZe Vegas": "FaZe Clan", "OpTic Texas": "OpTic Gaming",

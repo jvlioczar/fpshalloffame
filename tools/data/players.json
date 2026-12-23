@@ -534,7 +534,7 @@
     "igl"
    ],
    "wp_en": "https://en.wikipedia.org/wiki/Aleksib",
-   "wp_pt": "https://pt.wikipedia.org/wiki/Natus_Vincere"
+   "wp_pt": ""
   },
   "allu": {
    "country": "fi",
@@ -1011,6 +1011,15 @@
    "wp_en": "https://en.wikipedia.org/wiki/Happy_(gamer)",
    "wp_pt": ""
   },
+  "heavygod": {
+   "country": "il",
+   "lp": "HeavyGod",
+   "pos": [
+    "rifler"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
   "hen1": {
    "country": "br",
    "lp": "HEN1",
@@ -1174,7 +1183,7 @@
     "rifler"
    ],
    "wp_en": "https://en.wikipedia.org/wiki/KRiMZ",
-   "wp_pt": "https://pt.wikipedia.org/wiki/Fnatic"
+   "wp_pt": ""
   },
   "kscerato": {
    "country": "br",
@@ -1323,13 +1332,6 @@
    "pos": [
     "rifler"
    ],
-   "wp_en": "",
-   "wp_pt": ""
-  },
-  "nbk": {
-   "country": "fr",
-   "lp": "NBK-",
-   "pos": [],
    "wp_en": "",
    "wp_pt": ""
   },
@@ -2110,6 +2112,15 @@
    "wp_en": "",
    "wp_pt": ""
   },
+  "heesang": {
+   "country": "kr",
+   "lp": "HeeSang",
+   "pos": [
+    "dps"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
   "izayaki": {
    "country": "kr",
    "lp": "Izayaki",
@@ -2126,6 +2137,15 @@
     "support"
    ],
    "wp_en": "https://en.wikipedia.org/wiki/JJonak",
+   "wp_pt": ""
+  },
+  "junbin": {
+   "country": "kr",
+   "lp": "JunBin",
+   "pos": [
+    "tank"
+   ],
+   "wp_en": "",
    "wp_pt": ""
   },
   "ksaa": {
@@ -2195,6 +2215,15 @@
   "mano": {
    "country": "kr",
    "lp": "Mano",
+   "pos": [
+    "tank"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "max": {
+   "country": "kr",
+   "lp": "MAX",
    "pos": [
     "tank"
    ],
@@ -2332,6 +2361,16 @@
    "lp": "Seicoe",
    "pos": [
     "dps"
+   ],
+   "wp_en": "",
+   "wp_pt": ""
+  },
+  "seonjun": {
+   "country": "kr",
+   "lp": "SeonJun",
+   "pos": [
+    "dps",
+    "tank"
    ],
    "wp_en": "",
    "wp_pt": ""
@@ -2477,6 +2516,15 @@
    ],
    "wp_en": "",
    "wp_pt": ""
+  },
+  "xqc": {
+   "country": "ca",
+   "lp": "XQc",
+   "pos": [
+    "tank"
+   ],
+   "wp_en": "https://en.wikipedia.org/wiki/XQc",
+   "wp_pt": "https://pt.wikipedia.org/wiki/XQc"
   },
   "youbi": {
    "country": "sa",
@@ -2873,13 +2921,6 @@
    "wp_pt": ""
   },
   "jnszki": {
-   "country": "fi",
-   "lp": "JNSzki",
-   "pos": [],
-   "wp_en": "",
-   "wp_pt": ""
-  },
-  "joonas": {
    "country": "fi",
    "lp": "JNSzki",
    "pos": [],

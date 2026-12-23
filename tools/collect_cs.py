@@ -14,7 +14,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from fetch import category, pages  # noqa: E402
+from fetch import category, pages, resolve  # noqa: E402
 from wikiparse import clean_link, norm_title, player_tpl  # noqa: E402
 
 W = "counterstrike"
@@ -107,6 +107,10 @@ def main():
                      "team_key": team.group(1).strip() if team else "",
                      "major": "valvemajor-highlighted" in row.split("\n")[0],
                      "stier": page in stier})
+    # events whose page was renamed: compare the page the title lands on
+    land = resolve(W, [x["page"] for x in mvps if not x["stier"]])
+    for x in mvps:
+        x["stier"] = x["stier"] or norm_title(land[x["page"]].split("#")[0]) in stier
     mvp_s = [x for x in mvps if x["stier"]]
 
     # ---- HLTV Top 20 ------------------------------------------------------

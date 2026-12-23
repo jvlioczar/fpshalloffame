@@ -1,4 +1,4 @@
-﻿"""FPS Hall of Fame: builds the whole site from tools/data/*.json.
+"""FPS Hall of Fame: builds the whole site from tools/data/*.json.
 
   python tools/build.py
 
@@ -26,8 +26,8 @@ STATIC = TOOLS / "static"
 
 NAME = "FPS Hall of Fame"            # the site name lives only here
 SITE = "https://fpshalloffame.biblioverse.org"
-UPDATED = datetime.date(2026, 12, 21)
-VERSION = "2026-12-22-r5"            # cache-busting ?v=
+UPDATED = datetime.date(2026, 12, 24)
+VERSION = "2026-12-24-r6"            # cache-busting ?v=
 CF_TOKEN = ""                        # Cloudflare Web Analytics; empty = no beacon
 LINKEDIN = "https://www.linkedin.com/company/biblioverse.org"
 BAR_KEY = "fpshalloffame"
@@ -167,6 +167,16 @@ CS_TEAMS = {
 }
 
 
+# Liquipedia's short team codes and loose spellings in the MVP awards -> one name per team
+MVP_TEAMS = {"fla": "Florida Mayhem", "shd": "Shanghai Dragons", "ldn": "London Spitfire", "sfs": "San Francisco Shock",
+             "dal": "Dallas Fuel", "canada": "Canada", "south korea": "South Korea", "usa": "United States",
+             "w7m": "w7m esports", "faze": "FaZe Clan", "faze clan": "FaZe Clan"}
+
+
+def mvp_team(name):
+    return MVP_TEAMS.get((name or "").strip().lower(), name or "")
+
+
 def cs_team(key):
     k = (key or "").lower().strip()
     k = re.sub(r"\s+(orig|updated|\d{4}(\s+\d+)?|nov \d{4}|esports1)$", "", k)
@@ -183,7 +193,7 @@ def load(name, default=None):
 
 
 NAMES = {}  # (game, key) -> {"name": shown name, "page": Liquipedia page hint}
-SAME_PLAYER = {"device": "dev1ce", "pasha": "pashabiceps", "o4": "04"}  # one person, two spellings in the sources
+SAME_PLAYER = {"device": "dev1ce", "pasha": "pashabiceps", "o4": "04", "nbk": "nbk-", "joonas": "jnszki"}  # one person, two spellings in the sources
 
 
 def YEAR_ORDER(p):
@@ -287,7 +297,7 @@ def build_model():
             for e in c["events"]:
                 for m in e["mvp"]:
                     lst.append({"player": m["player"], "event": e["name"], "year": e["year"],
-                                "date": e.get("date") or str(e["year"]), "team": m.get("team", ""), "comp": c["id"]})
+                                "date": e.get("date") or str(e["year"]), "team": mvp_team(m.get("team")), "comp": c["id"]})
         mvps[g] = {"list": sorted(lst, key=lambda x: x["date"], reverse=True)}
     for g, m in mvps.items():
         people = {}
@@ -1328,9 +1338,9 @@ def page_about(M, L, pre):
 <ul>
 <li><strong>Titles.</strong> Counter-Strike: the Valve Majors, from DreamHack Winter 2013 on. Valorant: Champions and Masters, the two international events of the VCT. Rainbow Six: the Six Invitational and the Majors. Call of Duty: the world championship, called Champs (Call of Duty Championship up to 2019, the Call of Duty League playoffs since 2020). Overwatch: the Overwatch League title (2018–2023), the Overwatch Champions Series World Finals (since 2024) and the Overwatch World Cup, played by national teams.</li>
 <li><strong>Only the biggest championship.</strong> A switch on the Titles and MVPs pages keeps only the top event of each game: the Valorant Champions, the Six Invitational (the Rainbow Six world championship, run by Ubisoft) and the league title in Overwatch (Overwatch League, then OWCS World Finals), leaving out the World Cup of national teams. On the MVPs page of Counter-Strike it keeps only the Majors. Counter-Strike titles and Call of Duty already count only one championship each, the Major and Champs, so they have no switch.</li>
-<li><strong>Teams.</strong> Every S-Tier event in Liquipedia's list for each game, counted once for the winning team as Liquipedia links it, so a renamed team keeps its titles under the organisation's page. Events of other games in the same lists are left out (Counter-Strike: Source and Condition Zero; Call of Duty: Warzone, Mobile and Online), and so are the Call of Duty Challengers circuit and regular-season standings. Counter-Strike counts from the first S-Tier events of 1.6, so world championships before the Majors, like ESWC, WCG and CPL, are in. Across games, a team counts for the organisation whose brand it carries: renamed teams (Team EnVyUs and ENVY), and franchise teams named after the brand (Atlanta FaZe and FaZe Vegas for FaZe Clan, OpTic Texas for OpTic Gaming, Los Angeles Thieves for 100 Thieves). Franchises with a city name of their own, like Dallas Fuel or Toronto Ultra, stay apart even when the owner also runs other teams.</li>
+<li><strong>Teams.</strong> Every S-Tier event in Liquipedia's list for each game, counted once for the winning team as Liquipedia links it, so a renamed team keeps its titles under the organisation's page. Events of other games in the same lists are left out (Counter-Strike: Source and Condition Zero; Call of Duty: Warzone, Mobile and Online), and so are the Call of Duty Challengers circuit and regular-season standings. Counter-Strike counts from the first S-Tier events of 1.6, so world championships before the Majors, like ESWC, WCG and CPL, are in. Across games, a team counts for the organisation whose brand it carries: renamed teams (Team EnVyUs and ENVY; Outsiders, the name Virtus.pro used in 2022), and franchise teams named after the brand (Atlanta FaZe and FaZe Vegas for FaZe Clan, OpTic Texas for OpTic Gaming, Los Angeles Thieves for 100 Thieves). Franchises with a city name of their own, like Dallas Fuel or Toronto Ultra, stay apart even when the owner also runs other teams.</li>
 <li><strong>Who gets the title.</strong> The players on the winning roster. Coaches, analysts and substitutes marked as not having played are left out.</li>
-<li><strong>MVPs.</strong> Counter-Strike uses HLTV's MVP award at every event that Liquipedia ranks as S-Tier, its highest level; Majors are marked in gold. For the other games, the official MVP award of each event in the Titles page; not every event gave one. Rainbow Six events name an MVP for every day and stage; only the whole-event MVP counts, and where there was none (events up to the 2021 Six Invitational, and the 2025 Major), SiegeGG's MVP of the event.</li>
+<li><strong>MVPs.</strong> Counter-Strike uses HLTV's MVP award at every event that Liquipedia ranks as S-Tier, its highest level; Majors are marked in gold. For the other games, the official MVP award of each event in the Titles page; not every event gave one. Rainbow Six events name an MVP for every day and stage; only the whole-event MVP counts, and where there was none (events up to the 2021 Six Invitational, and the 2025 Major), SiegeGG's MVP of the event. In Overwatch the award often carried a sponsor's name (T-Mobile MVP); it is the official one. For the 2016 Overwatch World Cup only Wikipedia records an MVP.</li>
 <li><strong>Best of the year.</strong> Counter-Strike: HLTV's Top 20 players (since 2010) and HLTV's world team ranking as it stood at the end of each year. Valorant: bo3.gg's year-end Top 20 (2024 and 2025), Sheep Esports' 2026 panel vote and Riot's VCT Players of the Year, one per league. Rainbow Six: SiegeGG's players of the year (Years 4–7 and 10) and SixStats' Top 20 of 2025. {{COD_EN}}Overwatch: the Overwatch League's season MVP (2018–2023). Only HLTV's lists carry the weight of a reference; each tab says what its lists are.</li>
 <li><strong>Players.</strong> Each name links to the player's page on Liquipedia; the small W links to Wikipedia, only when Wikipedia has a page about that player (found through Wikidata or a search that matches both the nickname and the real name). Positions come from the player's Liquipedia profile and list every position the player has had. In Valorant, where Liquipedia rarely gives one, the position is the agent class that makes up at least a quarter of the player's maps on VLR.gg, all time. In Call of Duty, where Liquipedia gives none, only the players in BreakingPoint's 2026 Top 20 have one, as BreakingPoint describes them.</li>
 <li><strong>Most watched.</strong> Peak viewers measured by Esports Charts, without Chinese platforms. Each row links to the page where the figure was read.</li>
@@ -1355,9 +1365,9 @@ def page_about(M, L, pre):
 <ul>
 <li><strong>Títulos.</strong> Counter-Strike: os Majors da Valve, a partir da DreamHack Winter 2013. Valorant: o Champions e os Masters, os dois eventos internacionais do VCT. Rainbow Six: o Six Invitational e os Majors. Call of Duty: o mundial, chamado Champs (Call of Duty Championship até 2019, playoffs da Call of Duty League desde 2020). Overwatch: o título da Overwatch League (2018–2023), as World Finals da Overwatch Champions Series (desde 2024) e a Copa do Mundo de Overwatch, disputada por seleções.</li>
 <li><strong>Só o maior campeonato.</strong> Um seletor nas páginas de Títulos e MVPs deixa só o principal evento de cada jogo: o Valorant Champions, o Six Invitational (o mundial de Rainbow Six, organizado pela Ubisoft) e o título da liga no Overwatch (Overwatch League, depois OWCS World Finals), sem a Copa do Mundo de seleções. Na página de MVPs do Counter-Strike ele deixa só os Majors. Os títulos de Counter-Strike e de Call of Duty já contam um campeonato só cada, o Major e o Champs, então não têm seletor.</li>
-<li><strong>Times.</strong> Todo evento Tier S da lista da Liquipedia de cada jogo, contado uma vez para o time campeão do jeito que a Liquipedia o liga, então um time que mudou de nome mantém os títulos na página da organização. Ficam de fora eventos de outros jogos que aparecem nas mesmas listas (Counter-Strike: Source e Condition Zero; Call of Duty: Warzone, Mobile e Online), o circuito Challengers do Call of Duty e as classificações de temporada regular. O Counter-Strike conta desde os primeiros eventos Tier S do 1.6, então os mundiais anteriores aos Majors, como ESWC, WCG e CPL, entram. Somando os jogos, um time conta para a organização cuja marca ele leva: times que mudaram de nome (Team EnVyUs e ENVY) e times de franquia com o nome da marca (Atlanta FaZe e FaZe Vegas para a FaZe Clan, OpTic Texas para a OpTic Gaming, Los Angeles Thieves para a 100 Thieves). Franquias com nome próprio de cidade, como Dallas Fuel ou Toronto Ultra, ficam à parte mesmo quando o dono também tem outros times.</li>
+<li><strong>Times.</strong> Todo evento Tier S da lista da Liquipedia de cada jogo, contado uma vez para o time campeão do jeito que a Liquipedia o liga, então um time que mudou de nome mantém os títulos na página da organização. Ficam de fora eventos de outros jogos que aparecem nas mesmas listas (Counter-Strike: Source e Condition Zero; Call of Duty: Warzone, Mobile e Online), o circuito Challengers do Call of Duty e as classificações de temporada regular. O Counter-Strike conta desde os primeiros eventos Tier S do 1.6, então os mundiais anteriores aos Majors, como ESWC, WCG e CPL, entram. Somando os jogos, um time conta para a organização cuja marca ele leva: times que mudaram de nome (Team EnVyUs e ENVY; Outsiders, o nome que a Virtus.pro usou em 2022) e times de franquia com o nome da marca (Atlanta FaZe e FaZe Vegas para a FaZe Clan, OpTic Texas para a OpTic Gaming, Los Angeles Thieves para a 100 Thieves). Franquias com nome próprio de cidade, como Dallas Fuel ou Toronto Ultra, ficam à parte mesmo quando o dono também tem outros times.</li>
 <li><strong>Quem leva o título.</strong> Os jogadores do elenco campeão. Técnicos, analistas e reservas marcados como quem não jogou ficam de fora.</li>
-<li><strong>MVPs.</strong> No Counter-Strike vale o prêmio de MVP da HLTV em todo evento que a Liquipedia classifica como Tier S, o nível mais alto; os Majors aparecem em dourado. Nos outros jogos, o prêmio oficial de MVP de cada evento da página de Títulos; nem todo evento deu um. Os eventos de Rainbow Six elegem um MVP por dia e por fase; só conta o MVP do evento inteiro e, onde não houve (eventos até o Six Invitational 2021 e o Major de 2025), o MVP do evento eleito pela SiegeGG.</li>
+<li><strong>MVPs.</strong> No Counter-Strike vale o prêmio de MVP da HLTV em todo evento que a Liquipedia classifica como Tier S, o nível mais alto; os Majors aparecem em dourado. Nos outros jogos, o prêmio oficial de MVP de cada evento da página de Títulos; nem todo evento deu um. Os eventos de Rainbow Six elegem um MVP por dia e por fase; só conta o MVP do evento inteiro e, onde não houve (eventos até o Six Invitational 2021 e o Major de 2025), o MVP do evento eleito pela SiegeGG. No Overwatch, o prêmio levou muitas vezes o nome do patrocinador (T-Mobile MVP); é o oficial. Na Copa do Mundo de Overwatch de 2016, só a Wikipedia registra um MVP.</li>
 <li><strong>Melhores do ano.</strong> Counter-Strike: o Top 20 de jogadores da HLTV (desde 2010) e o ranking mundial de times da HLTV como estava no fim de cada ano. Valorant: o Top 20 de fim de ano do bo3.gg (2024 e 2025), o voto do painel da Sheep Esports em 2026 e os jogadores do ano da VCT, da Riot, um por liga. Rainbow Six: os melhores do ano da SiegeGG (Anos 4 a 7 e 10) e o Top 20 de 2025 da SixStats. {{COD_PT}}Overwatch: o MVP da temporada da Overwatch League (2018–2023). Só as listas da HLTV têm peso de referência; cada aba diz o que são as suas listas.</li>
 <li><strong>Jogadores.</strong> Cada nome leva à página do jogador na Liquipedia; o W pequeno leva à Wikipedia, só quando a Wikipedia tem uma página sobre aquele jogador (achada pela Wikidata ou por uma busca que bate o apelido e o nome real). As posições vêm do perfil do jogador na Liquipedia e mostram todas as que ele já teve. No Valorant, onde a Liquipedia quase nunca informa, a posição é a classe de agente que soma pelo menos um quarto dos mapas do jogador na VLR.gg, em toda a carreira. No Call of Duty, onde a Liquipedia não informa, só os jogadores do Top 20 de 2026 da BreakingPoint têm posição, como a BreakingPoint os descreve.</li>
 <li><strong>Mais assistidos.</strong> Pico de audiência medido pela Esports Charts, sem as plataformas chinesas. Cada linha leva à página onde o número foi lido.</li>

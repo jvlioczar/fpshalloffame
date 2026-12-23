@@ -121,6 +121,25 @@ def final_title(wiki, title):
     return _titles(wiki).get(title, title)
 
 
+def resolve(wiki, titles):
+    """{title: page it lands on after redirects}, without downloading the text. Cached."""
+    f = CACHE / f"_redirects_{wiki}.json"
+    known = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    todo = sorted({t for t in titles if t not in known})
+    for i in range(0, len(todo), 50):
+        chunk = todo[i:i + 50]
+        q = urllib.parse.urlencode({"action": "query", "redirects": 1, "format": "json", "titles": "|".join(chunk)})
+        qy = _get(f"https://liquipedia.net/{wiki}/api.php?{q}")["query"]
+        step = {m["from"]: m["to"] for k in ("normalized", "redirects") for m in qy.get(k, [])}
+        for t in chunk:
+            cur, n = t, 0
+            while cur in step and n < 6:
+                cur, n = step[cur], n + 1
+            known[t] = cur
+        f.write_text(json.dumps(known, ensure_ascii=False, indent=0), encoding="utf-8")
+    return {t: known[t] for t in titles}
+
+
 def category(wiki, cat, refresh=False):
     """All page titles in a category (namespace 0), cached as JSON."""
     f = CACHE / (_slug(wiki, "Category_" + cat)[:-5] + ".json")

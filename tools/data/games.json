@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-21",
- "note": "Every number read on the linked page on 2026-12-21. Steam Charts dates all-time peaks by month. Player metrics differ by game (MAU, DAU, lifetime players, downloads) and are not ranked against each other.",
+ "note": "Every number read on the linked page on 2026-12-21. Steam Charts dates all-time peaks by month. Player metrics differ by game (MAU, DAU, lifetime players, downloads) and are not ranked against each other. The Steam 30-day averages were read again on 2026-12-24.",
  "games": [
   {
    "name": "Counter-Strike 2",
@@ -14,7 +14,7 @@
     "url": "https://steamcharts.com/app/730"
    },
    "steam_avg_recent": {
-    "value": 776890,
+    "value": 777124,
     "period": "last 30 days",
     "url": "https://steamcharts.com/app/730"
    },
@@ -63,7 +63,7 @@
     "url": "https://steamcharts.com/app/578080"
    },
    "steam_avg_recent": {
-    "value": 331261,
+    "value": 332147,
     "period": "last 30 days",
     "url": "https://steamcharts.com/app/578080"
    },
@@ -123,7 +123,7 @@
     "url": "https://steamcharts.com/app/1938090"
    },
    "steam_avg_recent": {
-    "value": 74521,
+    "value": 71767,
     "period": "last 30 days",
     "url": "https://steamcharts.com/app/1938090"
    },
@@ -157,7 +157,7 @@
     "url": "https://steamcharts.com/app/1172470"
    },
    "steam_avg_recent": {
-    "value": 97205,
+    "value": 95605,
     "period": "last 30 days",
     "url": "https://steamcharts.com/app/1172470"
    },
@@ -180,7 +180,7 @@
     "url": "https://steamcharts.com/app/359550"
    },
    "steam_avg_recent": {
-    "value": 55462,
+    "value": 55960,
     "period": "last 30 days",
     "url": "https://steamcharts.com/app/359550"
    },
@@ -205,7 +205,7 @@
     "url": "https://steamcharts.com/app/2507950"
    },
    "steam_avg_recent": {
-    "value": 46365,
+    "value": 45515,
     "period": "last 30 days",
     "url": "https://steamcharts.com/app/2507950"
    },
@@ -230,7 +230,7 @@
     "url": "https://steamcharts.com/app/2767030"
    },
    "steam_avg_recent": {
-    "value": 48444,
+    "value": 48860,
     "period": "last 30 days",
     "url": "https://steamcharts.com/app/2767030"
    },
@@ -253,7 +253,7 @@
     "url": "https://steamcharts.com/app/2807960"
    },
    "steam_avg_recent": {
-    "value": 22515,
+    "value": 22062,
     "period": "last 30 days",
     "url": "https://steamcharts.com/app/2807960"
    },
@@ -275,7 +275,7 @@
     "url": "https://steamcharts.com/app/2357570"
    },
    "steam_avg_recent": {
-    "value": 42254,
+    "value": 42018,
     "period": "last 30 days",
     "url": "https://steamcharts.com/app/2357570"
    },
@@ -324,7 +324,7 @@
     "url": "https://steamcharts.com/app/440"
    },
    "steam_avg_recent": {
-    "value": 99519,
+    "value": 100735,
     "period": "last 30 days",
     "url": "https://steamcharts.com/app/440"
    }
@@ -341,7 +341,7 @@
     "url": "https://steamcharts.com/app/1240440"
    },
    "steam_avg_recent": {
-    "value": 1108,
+    "value": 1096,
     "period": "last 30 days",
     "url": "https://steamcharts.com/app/1240440"
    },

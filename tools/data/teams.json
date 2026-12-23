@@ -1269,8 +1269,8 @@
     "lp": "https://liquipedia.net/counterstrike/Virtus.pro",
     "wp_en": "https://en.wikipedia.org/wiki/Virtus.pro",
     "wp_pt": "https://pt.wikipedia.org/wiki/Virtus.pro",
-    "n": 13,
-    "top": 1,
+    "n": 14,
+    "top": 2,
     "events": [
      {
       "name": "Intel Challenge Cup 2007",
@@ -1343,6 +1343,12 @@
       "date": "2020-12-06",
       "top": false,
       "as": "Virtus.pro"
+     },
+     {
+      "name": "Intel Extreme Masters Rio Major 2022",
+      "date": "2022-11-13",
+      "top": true,
+      "as": "Outsiders"
      },
      {
       "name": "Roobet Cup 2023",
@@ -2475,24 +2481,6 @@
     ],
     "name": "wNv Teamwork",
     "org": "WNv Teamwork"
-   },
-   {
-    "team": "Outsiders",
-    "lp": "https://liquipedia.net/counterstrike/Outsiders",
-    "wp_en": "",
-    "wp_pt": "",
-    "n": 1,
-    "top": 1,
-    "events": [
-     {
-      "name": "Intel Extreme Masters Rio Major 2022",
-      "date": "2022-11-13",
-      "top": true,
-      "as": "Outsiders"
-     }
-    ],
-    "name": "Outsiders",
-    "org": "Outsiders"
    },
    {
     "team": "AGAiN",

@@ -76,7 +76,7 @@ COMPETITIONS = {
             "worldcup": [
                 "Overwatch World Cup/2016", "Overwatch World Cup/2017",
                 "Overwatch World Cup/2018", "Overwatch World Cup/2019",
-                "Overwatch World Cup/2023",
+                "Overwatch World Cup/2023", "Overwatch World Cup/2026",
             ],
         },
     },

@@ -282,6 +282,10 @@ def main():
         for d in r.values():
             if d["wp_en"] and not d["wp_pt"]:
                 d["wp_pt"] = pt.get(title_of[d["wp_en"]], "")
+    for g, r in out.items():  # manual links win over the language links
+        for n, f in manual.get(g, {}).items() if not g.startswith("_") else ():
+            if build.pkey(n) in r:
+                r[build.pkey(n)].update({k: f[k] for k in ("wp_en", "wp_pt") if k in f})
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
     print(f"Portuguese pages from language links: {sum(1 for r in out.values() for d in r.values() if d['wp_pt'])}")
     (fetch.CACHE / "_wikipedia_found.txt").write_text("\n".join(found_by_search), encoding="utf-8")

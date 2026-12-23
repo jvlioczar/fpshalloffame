@@ -72,6 +72,9 @@ def mvp_html(h):
 
 MVP_ORDER = {  # award names in the prize pool, best first; per-day, per-stage and "most MVP wins" awards never count
     "r6": ["Tournament MVP", "MVP", "SiegeGG's MVP"],
+    # Overwatch sold the award's name to a sponsor: "T-Mobile MVP" is the official event MVP
+    "ow": ["Tournament MVP", "MVP", "T-Mobile MVP", "T-Mobile Playoffs MVP", "T-Mobile Grand Finals MVP", "Playoffs MVP",
+           "Grand Finals MVP", "Grand Final MVP"],
     "default": ["Tournament MVP", "MVP", "Grand Finals MVP", "Grand Final MVP"],
 }
 
@@ -98,6 +101,13 @@ def mvp_award(w, game):
             if k.strip() == "link" and v.strip():
                 d["page"] = v.strip()
         found[a] = d
+    # older pages: {{prize pool slot award|award=T-Mobile MVP|xQc|flag1=ca|team1=canada}}
+    for m in re.finditer(r"\{\{prize pool slot award\|award=([^|\n}]+)(?:\|[a-z]+\d*=[^|\n}]*)*\|([^|\n}=]+)(?=[|}])([^\n}]*)", w, re.I):
+        a, who = m.group(1).strip(), m.group(2).strip()
+        k = dict(p.split("=", 1) for p in m.group(3).split("|") if "=" in p)
+        if a not in found and who:
+            found[a] = {"player": who, "page": (k.get("link1") or who).strip(), "country": "", "flag": k.get("flag1", "").strip(),
+                        "team": k.get("team1", "").strip(), "award": a}
     for a in MVP_ORDER.get(game, MVP_ORDER["default"]):
         if a in found:
             return found[a]

@@ -1,5 +1,7 @@
 {
  "_note": "Fixes for single players. cod roles: Liquipedia gives no role for almost any Call of Duty player, so these come from the first sentence of each player's post in BreakingPoint's Top 20 Players of Black Ops 7 (2026), https://www.breakingpoint.gg/posts/1-simp-top-20-players-of-black-ops-7 and the 19 posts after it.",
+ "_note_cs": "The Portuguese language links of these two lead to the page of the team, not of the player.",
+ "cs": {"Aleksib": {"wp_pt": ""}, "KRIMZ": {"wp_pt": ""}},
  "cod": {
   "Simp": {"roles": ["smg"]}, "Dashy": {"roles": ["ar"]}, "Scrap": {"roles": ["ar"]}, "Mercules": {"roles": ["ar"]},
   "Shotzzy": {"roles": ["smg"]}, "HyDra": {"roles": ["smg"]}, "JoeDeceives": {"roles": ["smg"]}, "Abuzah": {"roles": ["ar"]},
