@@ -179,8 +179,13 @@ html:not(.js) .more { display: none; }
 .yr li:nth-child(3) .pos { background: var(--bronze); color: #111; }
 .yr .flag { margin-right: 7px; width: 17px; height: 13px; }
 
+/* 404: the Portuguese half */
+.intro .cta { margin-top: 20px; }
+.nf-pt { padding: 34px 0 80px; }
+.nf-pt .cta, .nf-pt .lead { margin-top: 14px; }
+
 /* games */
-.gcards { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; padding: 22px 0 70px; }
+.gcards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap: 16px; padding: 22px 0 70px; }
 .gcard { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; }
 .gcard h3 { font: 700 22px/1.1 var(--display); text-transform: uppercase; margin: 0 0 4px; }
 .gcard > p.muted { margin: 0 0 12px; font-size: 14px; }

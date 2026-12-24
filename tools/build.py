@@ -27,7 +27,7 @@ STATIC = TOOLS / "static"
 NAME = "FPS Hall of Fame"            # the site name lives only here
 SITE = "https://fpshalloffame.biblioverse.org"
 UPDATED = datetime.date(2026, 12, 24)
-VERSION = "2026-12-24-r6"            # cache-busting ?v=
+VERSION = "2026-12-24-r7"            # cache-busting ?v=
 CF_TOKEN = ""                        # Cloudflare Web Analytics; empty = no beacon
 LINKEDIN = "https://www.linkedin.com/company/biblioverse.org"
 BAR_KEY = "fpshalloffame"
@@ -400,6 +400,27 @@ def flag(cc, L):
     USED_FLAGS.add(cc)
     n = CT.name(cc, L)
     return f'<img class="flag" src="{{PRE}}assets/flags/{CT.FLAG_FILE.get(cc, cc)}.svg" alt="{esc(n)}" title="{esc(n)}" width="20" height="15" loading="lazy">'
+
+
+# Meta descriptions, 70 to 160 characters: what the page has, in plain words.
+DESC = {
+    "home": ("The greatest players and teams in Counter-Strike, Valorant, Rainbow Six, Call of Duty and Overwatch: world titles, MVP awards and yearly rankings.",
+             "Os maiores jogadores e times de Counter-Strike, Valorant, Rainbow Six, Call of Duty e Overwatch: títulos mundiais, MVPs e rankings do ano."),
+    "titles": ("Every world champion in Counter-Strike, Valorant, Rainbow Six, Call of Duty and Overwatch, event by event, and the players with the most titles.",
+               "Todos os campeões mundiais de Counter-Strike, Valorant, Rainbow Six, Call of Duty e Overwatch, evento por evento, e quem mais venceu."),
+    "mvps": ("Who has the most MVP awards in competitive shooters: HLTV awards in Counter-Strike and the official MVPs of world title events in the other games.",
+             "Quem tem mais prêmios de MVP nos shooters: os da HLTV no Counter-Strike e os MVPs oficiais dos mundiais nos outros jogos."),
+    "teams": ("The teams with the most top-tier titles in Counter-Strike, Valorant, Rainbow Six, Call of Duty and Overwatch, across all games and game by game.",
+              "Os times com mais títulos de elite em Counter-Strike, Valorant, Rainbow Six, Call of Duty e Overwatch, no total e jogo a jogo."),
+    "year": ("The end-of-year player rankings of Counter-Strike, Valorant, Rainbow Six, Call of Duty and Overwatch, and who made them most often.",
+             "Os rankings de fim de ano de Counter-Strike, Valorant, Rainbow Six, Call of Duty e Overwatch, e quem mais apareceu neles."),
+    "games": ("The most played shooters in the world: player figures from the publishers and Steam records for each game, with dates and sources.",
+              "Os shooters mais jogados do mundo: números de jogadores das publicadoras e recordes no Steam de cada jogo, com datas e fontes."),
+    "watched": ("The most watched shooter championships of all time, ranked by peak viewers, with hours watched where published. Data from Esports Charts.",
+                "Os campeonatos de shooter mais assistidos de todos os tempos, por pico de audiência, com as horas assistidas. Dados da Esports Charts."),
+    "about": ("How FPS Hall of Fame counts titles, MVP awards, teams and yearly rankings, which events are included and where the data comes from.",
+              "Como o FPS Hall of Fame conta títulos, MVPs, times e rankings do ano, quais eventos entram e de onde vêm os dados."),
+}
 
 
 def path_of(pid, L):
@@ -843,6 +864,7 @@ def mvps_panel(g, M, L):
 
 
 def page(L, pid, title, desc, body, pre):
+    desc = desc or DESC[pid][0 if L == "en" else 1]
     return (head(L, pid, title, desc, pre) + topbar(L, pid, pre) + f'<main id="content">{body}</main>' + footer(L, pre)).replace("{PRE}", pre)
 
 
@@ -872,8 +894,7 @@ def page_titles(M, L, pre):
                                         "no Overwatch, o título da liga e a Copa do Mundo. Contam só os jogadores do elenco campeão, não os técnicos. "
                                         "Quando o jogo tem mais de um, um seletor mostra só o maior campeonato.")
     body = intro(kick("titles", L), h1, lead) + f'<div class="wrap">{game_tabs(L, [g["id"] for g in GAMES], panels, h1)}</div>'
-    desc = lead.split(". ")[0] + "."
-    return page(L, "titles", f'{h1} · {NAME}', desc, body, pre)
+    return page(L, "titles", f'{h1} · {NAME}', "", body, pre)
 
 
 def page_mvps(M, L, pre):
@@ -888,7 +909,7 @@ def page_mvps(M, L, pre):
         lead = ("Counter-Strike: todos os prêmios de MVP da HLTV em eventos Tier S (o nível mais alto da Liquipedia), com os Majors em dourado. "
                 "Nos outros jogos: o MVP oficial de cada evento da página de Títulos, quando o evento escolheu um.")
     body = intro(kick("mvps", L), h1, lead) + f'<div class="wrap">{game_tabs(L, [g["id"] for g in GAMES], panels, h1)}</div>'
-    return page(L, "mvps", f'{h1} · {NAME}', lead.split(". ")[0] + ".", body, pre)
+    return page(L, "mvps", f'{h1} · {NAME}', "", body, pre)
 
 
 def page_year(M, L, pre):
@@ -1045,7 +1066,7 @@ def page_year(M, L, pre):
     else:
         h1, lead = "Melhores do ano", "Os rankings de fim de ano de cada jogo, ano a ano, e quantas vezes cada jogador entrou neles. A ordem é: mais vezes em 1º, depois mais vezes no Top 5, depois no Top 10, depois total de aparições."
     body = intro(kick("year", L), h1, lead) + f'<div class="wrap">{game_tabs(L, ["cs", "valorant", "r6", "cod", "ow"], panels, h1)}</div>'
-    return page(L, "year", f'{h1} · {NAME}', lead, body, pre)
+    return page(L, "year", f'{h1} · {NAME}', "", body, pre)
 
 
 def src_link(url, name=""):
@@ -1212,7 +1233,7 @@ def page_teams(M, L, pre):
     per_game = "By game" if L == "en" else "Por jogo"
     body = (intro(t["nav"]["teams"], h1, lead) + f'<div class="wrap">{orgs_section(M, L)}'
             f'<h2 class="sec">{per_game}</h2>{game_tabs(L, [g["id"] for g in GAMES], panels, h1)}</div>')
-    return page(L, "teams", f'{h1} · {NAME}', lead.split(". ")[0] + ".", body, pre)
+    return page(L, "teams", f'{h1} · {NAME}', "", body, pre)
 
 
 def page_watched(M, L, pre):
@@ -1263,7 +1284,7 @@ def page_watched(M, L, pre):
     body = intro(kick("watched", L), h1, lead) + (
         f'<div class="wrap"><div class="tabs" role="tablist" aria-label="{esc(h1)}">{tabs}</div>{panels}'
         f'<p class="note foot">{foot}</p></div>')
-    return page(L, "watched", f'{h1} · {NAME}', lead.split(": ")[0] + ".", body, pre)
+    return page(L, "watched", f'{h1} · {NAME}', "", body, pre)
 
 
 MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September",
@@ -1326,7 +1347,7 @@ def page_games(M, L, pre):
         lead = ("Não existe uma contagem pública única de jogadores para todos os jogos, então cada ficha mostra o que dá para conferir: "
                 "os números da própria publicadora e, nos jogos do Steam, o recorde e a média de jogadores simultâneos. Quem joga no console ou no celular não aparece no Steam.")
     body = intro(kick("games", L), h1, lead) + f'<div class="wrap"><div class="gcards">{"".join(cards)}</div></div>'
-    return page(L, "games", f'{h1} · {NAME}', lead.split(", so")[0].split(", então")[0] + ".", body, pre)
+    return page(L, "games", f'{h1} · {NAME}', "", body, pre)
 
 
 def page_about(M, L, pre):
@@ -1389,7 +1410,7 @@ def page_about(M, L, pre):
     body = (body.replace("{COD_EN}", cr.get("_about_en", "")).replace("{COD_PT}", cr.get("_about_pt", ""))
             .replace("{COD_SRC_EN}", cr.get("_src_en", "")).replace("{COD_SRC_PT}", cr.get("_src_pt", "")))
     html_ = intro(t["nav"]["about"], h1, "") .replace('<p class="lead"></p>', "") + f'<div class="wrap prose">{body}</div>'
-    return page(L, "about", f'{h1} · {NAME}', h1, html_, pre)
+    return page(L, "about", f'{h1} · {NAME}', "", html_, pre)
 
 
 def page_home(M, L, pre):
@@ -1476,7 +1497,26 @@ def page_home(M, L, pre):
 </div>{panel}</section>
 <section class="wrap hof-grid">{"".join(blocks)}{watched}</section>'''
     title = f'{NAME}: ' + ("the greatest players and teams in competitive shooters" if L == "en" else "os maiores jogadores e times dos shooters competitivos")
-    return page(L, "home", title, t["home_lead"], body, pre)
+    return page(L, "home", title, "", body, pre)
+
+
+def page_404():
+    """404.html at the root. GitHub Pages serves it at any address, so every path is absolute; English first, Portuguese below."""
+    pre = "/"
+    h = page("en", "home", f"Page not found · {NAME}", "This page does not exist.", "{BODY}", pre)
+    h = re.sub(r'<link rel="(?:canonical|alternate)"[^>]*>\n?|<meta property="og:url"[^>]*>\n|<script type="application/ld\+json">.*?</script>\n', "", h)
+    h = re.sub(r'<meta name="robots"[^>]*>', '<meta name="robots" content="noindex">', h)
+    h = h.replace(" aria-current=page", "")
+
+    def links(L):
+        return "".join(f'<a class="btn ghost" href="{href(p, L, pre)}">{T[L]["nav"][p]}</a>' for p in ("titles", "teams", "mvps", "year"))
+    body = (f'<section class="intro wrap"><p class="kicker">404</p><h1>Page not found</h1>'
+            f'<p class="lead">This page does not exist or has moved.</p>'
+            f'<div class="cta"><a class="btn" href="/">Home</a>{links("en")}</div></section>'
+            f'<section class="wrap nf-pt" lang="pt-BR"><h2 class="sec">Página não encontrada</h2>'
+            f'<p class="lead">Esta página não existe ou mudou de endereço.</p>'
+            f'<div class="cta"><a class="btn" href="/pt/">Início</a>{links("pt")}</div></section>')
+    return h.replace("{BODY}", body)
 
 
 # --------------------------------------------------------------------------
@@ -1522,6 +1562,7 @@ def main():
         write(path_of("watched", L), page_watched(M, L, pre_for("watched")))
         write(path_of("teams", L), page_teams(M, L, pre_for("teams")))
         write(path_of("about", L), page_about(M, L, pre_for("about")))
+    write("404.html", page_404())
     fetch_flags()
     urls = [SITE + "/" + path_of(p, L) for p in PAGES for L in LANGS]
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
