@@ -209,7 +209,7 @@ def main():
                 else:
                     mvps = [mvp_html(h)] if mvp_html(h) else ([mvp_award(w, game)] if mvp_award(w, game) else mvp_wiki(w))
                 evs.append({"page": t, "name": fix.get("name", name), "year": int(year) if year else None,
-                            "date": infobox(w, "edate"), "location": ", ".join(x for x in (infobox(w, "city"), infobox(w, "country")) if x),
+                            "date": infobox(w, "edate"), "location": fix.get("location") or ", ".join(x for x in (infobox(w, "city"), infobox(w, "country")) if x),
                             "winner": win, "roster": players, "excluded": [r for r in ros if r not in players],
                             "mvp": [m for m in (mvps or []) if m]})
             out[game][comp] = evs
